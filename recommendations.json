@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T16:20:17.994Z",
+  "generatedAt": "2026-11-29T22:44:35.086Z",
   "total": 400,
   "recommendations": [
     {
@@ -1849,48 +1849,6 @@
       "maxPlayers": 5,
       "playingTime": 45,
       "highResUrl": "https://cf.geekdo-images.com/0_KEDk4lCvryf1Ju3YQJxA__itemrep@2x/img/zaAgkPtqBZsFOCkKMlzb2Hbn2dY=/fit-in/492x600/filters:strip_icc()/pic3339551.jpg"
-    },
-    {
-      "objectId": "358690",
-      "name": "Mantis",
-      "yearPublished": "2022",
-      "bggRating": 6.63,
-      "bggRank": 2826,
-      "numVoters": 3196,
-      "numFans": 160,
-      "coverUrl": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__square100@2x/img/v-7tuhQ-wQ9cCv-fUvL3ySEs7GU=/0x0:1375x1375/200x200/filters:strip_icc()/pic6811649.png",
-      "thumbnail": "images/thumbnails/358690.png",
-      "image": "images/full/358690.png",
-      "description": "A colorfully cutthroat card game of RAINBOWS and REVENGE.",
-      "rawScore": 13.364907358708724,
-      "recommendedBy": [
-        {
-          "ownedId": "411404",
-          "ownedName": "Power Hungry Pets",
-          "userRating": 10,
-          "bggRecRank": 2,
-          "contributionScore": 7.07
-        },
-        {
-          "ownedId": "373778",
-          "ownedName": "Burger ASAP!",
-          "userRating": 7,
-          "bggRecRank": 2,
-          "contributionScore": 3.46
-        },
-        {
-          "ownedId": "380887",
-          "ownedName": "Deduckto",
-          "userRating": 7,
-          "bggRecRank": 3,
-          "contributionScore": 2.83
-        }
-      ],
-      "matchScore": 18.5,
-      "minPlayers": 2,
-      "maxPlayers": 6,
-      "playingTime": 10,
-      "highResUrl": "https://cf.geekdo-images.com/lEkzT07ZX_iDNBusFDS_jA__itemrep@2x/img/NX4pYYd47fb1p3u_VwDSR7_8NWg=/fit-in/492x600/filters:strip_icc()/pic6811649.png"
     },
     {
       "objectId": "422019",
@@ -13819,6 +13777,34 @@
       "maxPlayers": 5,
       "playingTime": 45,
       "highResUrl": "https://cf.geekdo-images.com/1bihoShOuqaCuZJXB3Q2gQ__itemrep@2x/img/sp3v24SR4tSru02vcXQsRYO9U2A=/fit-in/492x600/filters:strip_icc()/pic3936124.jpg"
+    },
+    {
+      "objectId": "414349",
+      "name": "Bebop",
+      "yearPublished": "2024",
+      "bggRating": 6.64,
+      "bggRank": 6923,
+      "numVoters": 455,
+      "numFans": 69,
+      "coverUrl": "https://cf.geekdo-images.com/hfJ3BnRyv-d6mPJw71rb9A__square100@2x/img/O8srF2rmSSCu1yGO5Vd-6yuDF7o=/0x0:2754x2754/200x200/filters:strip_icc()/pic8028108.png",
+      "thumbnail": "images/thumbnails/414349.png",
+      "image": "images/full/414349.png",
+      "description": "Earn the highest ratings and book the best seats for music fans at the jazz festival.",
+      "rawScore": 1.4682606967715954,
+      "recommendedBy": [
+        {
+          "ownedId": "400113",
+          "ownedName": "Panda Panda",
+          "userRating": 8,
+          "bggRecRank": 19,
+          "contributionScore": 1.47
+        }
+      ],
+      "matchScore": 1.4,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 60,
+      "highResUrl": "https://cf.geekdo-images.com/hfJ3BnRyv-d6mPJw71rb9A__itemrep@2x/img/TCFPNrgcdg4ijpkJVQoC6RzW3ZM=/fit-in/492x600/filters:strip_icc()/pic8028108.png"
     }
   ]
 }
