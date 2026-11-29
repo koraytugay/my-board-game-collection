@@ -1,9 +1,31 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="38" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="41" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="121512094" date="2026-11-28" quantity="1" length="45" incomplete="0" nowinstats="0" location="">
+			<item name="Cascadia" objecttype="thing" objectid="295947">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121516477" date="2026-11-28" quantity="2" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Chess" objecttype="thing" objectid="171">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="121496208" date="2026-11-28" quantity="1" length="20" incomplete="0" nowinstats="0" location="">
 			<item name="Next Station: Tokyo" objecttype="thing" objectid="380165">
 				<subtypes>
 										<subtype value="boardgame" />
 										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121512082" date="2026-11-28" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Point Galaxy" objecttype="thing" objectid="431998">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
 									</subtypes>
 			</item>
 								</play>
