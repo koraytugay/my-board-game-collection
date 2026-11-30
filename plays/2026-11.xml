@@ -1,9 +1,39 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="42" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="46" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="121572017" date="2026-11-29" quantity="3" length="60" incomplete="0" nowinstats="0" location="">
+			<item name="Cavern Shuffle: Maze of the Minotaur" objecttype="thing" objectid="421233">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121563049" date="2026-11-29" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="MANTIS: Grab &amp; Game" objecttype="thing" objectid="430592">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
 <play id="121551485" date="2026-11-29" quantity="3" length="15" incomplete="0" nowinstats="0" location="">
 			<item name="MANTIS: Grab &amp; Game" objecttype="thing" objectid="430592">
 				<subtypes>
 										<subtype value="boardgame" />
 										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121563035" date="2026-11-29" quantity="2" length="40" incomplete="0" nowinstats="0" location="">
+			<item name="Next Station: London" objecttype="thing" objectid="353545">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121568983" date="2026-11-29" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Sea Salt &amp; Paper" objecttype="thing" objectid="367220">
+				<subtypes>
+										<subtype value="boardgame" />
 									</subtypes>
 			</item>
 								</play>
