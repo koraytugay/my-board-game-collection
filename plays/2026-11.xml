@@ -1,6 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="47" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="48" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 <play id="121590980" date="2026-11-30" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
 			<item name="Captain Flip" objecttype="thing" objectid="393325">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121602278" date="2026-11-30" quantity="3" length="45" incomplete="0" nowinstats="0" location="">
+			<item name="Cavern Shuffle: Maze of the Minotaur" objecttype="thing" objectid="421233">
 				<subtypes>
 										<subtype value="boardgame" />
 									</subtypes>

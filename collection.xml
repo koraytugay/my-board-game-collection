@@ -3756,24 +3756,6 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-11-24 08:06:05" />
 	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="440022" subtype="boardgame" collid="146019021">
-	<name sortindex="1">Aliens Attack!</name>
-		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/Yhd2lam0EFXgmIg_NjEEPg__original/img/sKEi3_WTJ8kjfZyS6b3sAkCFU8s=/0x0/filters:format(jpeg)/pic8734441.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/Yhd2lam0EFXgmIg_NjEEPg__small/img/FIthN-Xtui9SbMGV418qYRHpZk8=/fit-in/200x150/filters:strip_icc()/pic8734441.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="2"																	minplaytime="15"																	maxplaytime="25"																	playingtime="25"																	numowned="172" >
-				<rating value="2">			<usersrated value="32" />			<average value="6.08437" />
-			<bayesaverage value="5.50802" />			<stddev value="1.30889" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="24351" bayesaverage="5.50802" />
-											</ranks>		</rating>
-			</stats>	<status own="1" prevowned="0" fortrade="1" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-19 21:52:57" />
-	<numplays>1</numplays>			<comment>Planetary Defence cards felt uninteresting to me, and the final battle seemed heavily luck-driven. I also found some of the rules during the final battle unclear. For example, what does &quot;teleport a ship to the end of the deck&quot; mean when you&#039;re fighting the Mothership? Or when &quot;The Mothership directs another enemy ship to move down 4 spaces,&quot; which ship is supposed to move?
-
-The idea behind the game is good, but the implementation didn&#039;t work for me. I also found the artwork tiring on the eyes, although that may just be a matter of personal taste.
-
-I was hoping for a nice light puzzle game with interesting decisions to make on a weekday evening, but it ended up feeling more like, &quot;Okay, fire this, flip this card, move two cards down...&quot;
-
-Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy it.</comment>				</item>
 <item objecttype="thing" objectid="103649" subtype="boardgame" collid="138548694">
 	<name sortindex="5">The City</name>
 		<yearpublished>2011</yearpublished>			<image>https://cf.geekdo-images.com/sSuL2M_3ukm0Nj3Z2jGaUA__original/img/iwlC3CzKcGd4V3Q8Nz8s2QyNNNI=/0x0/filters:format(png)/pic4495514.png</image>
@@ -4046,6 +4028,24 @@ Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy i
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-11-30 16:50:31" />
 	<numplays>10</numplays>							</item>
+<item objecttype="thing" objectid="440022" subtype="boardgame" collid="146019021">
+	<name sortindex="1">Aliens Attack!</name>
+		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/Yhd2lam0EFXgmIg_NjEEPg__original/img/sKEi3_WTJ8kjfZyS6b3sAkCFU8s=/0x0/filters:format(jpeg)/pic8734441.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/Yhd2lam0EFXgmIg_NjEEPg__small/img/FIthN-Xtui9SbMGV418qYRHpZk8=/fit-in/200x150/filters:strip_icc()/pic8734441.jpg</thumbnail>
+		<stats minplayers="1"																	maxplayers="2"																	minplaytime="15"																	maxplaytime="25"																	playingtime="25"																	numowned="172" >
+				<rating value="2">			<usersrated value="32" />			<average value="6.08437" />
+			<bayesaverage value="5.50802" />			<stddev value="1.30889" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="24351" bayesaverage="5.50802" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="1" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-11-30 19:27:40" />
+	<numplays>1</numplays>			<comment>Planetary Defence cards felt uninteresting to me, and the final battle seemed heavily luck-driven. I also found some of the rules during the final battle unclear. For example, what does &quot;teleport a ship to the end of the deck&quot; mean when you&#039;re fighting the Mothership? Or when &quot;The Mothership directs another enemy ship to move down 4 spaces,&quot; which ship is supposed to move?
+
+The idea behind the game is good, but the implementation didn&#039;t work for me. I also found the artwork tiring on the eyes, although that may just be a matter of personal taste.
+
+I was hoping for a nice light puzzle game with interesting decisions to make on a weekday evening, but it ended up feeling more like, &quot;Okay, fire this, flip this card, move two cards down...&quot;
+
+Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy it.</comment>				</item>
 <item objecttype="thing" objectid="140934" subtype="boardgame" collid="137662446">
 	<name sortindex="1">Arboretum</name>
 		<yearpublished>2015</yearpublished>			<image>https://cf.geekdo-images.com/XYOn10oXBrDqHySf0jvnyQ__original/img/RMi0pEsP8agfH-tgYkeRGilD3oo=/0x0/filters:format(png)/pic4172124.png</image>
@@ -4353,7 +4353,7 @@ Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy i
 																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="2568" bayesaverage="5.65512" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-11-29 21:56:58" />
-	<numplays>3</numplays>							</item>
+	<numplays>6</numplays>							</item>
 <item objecttype="thing" objectid="220193" subtype="boardgame" collid="137662692">
 	<name sortindex="1">Chemistry Fluxx</name>
 		<yearpublished>2017</yearpublished>			<image>https://cf.geekdo-images.com/VBy_uIOfEgngCXuWV6RPBQ__original/img/MrHbQKmaM230qDiohCRG9q2K43c=/0x0/filters:format(jpeg)/pic3408564.jpg</image>
