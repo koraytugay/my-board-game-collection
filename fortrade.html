@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ERQK5EYL8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5ERQK5EYL8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Trade - My Board Game Collection</title>
+    <link rel="stylesheet" href="https://koraytugay.github.io/kt-styles/dist/kt.min.css">
+</head>
+<body>
+    <div class="kt-container">
+        <header class="kt-page-header">
+            <h1 class="kt-page-title">For Trade List</h1>
+            <p class="kt-page-subtitle">Canadian BGG users who have my Want in Trade games up for trade</p>
+        </header>
+
+        <nav class="kt-nav"></nav>
+        <script src="nav.js"></script>
+
+        <div id="loading" class="kt-loading">
+            <div class="kt-spinner"></div>
+            <p>Loading Want in Trade games and Canadian traders...</p>
+        </div>
+
+        <div id="error" class="kt-alert kt-alert--danger kt-fs-sm" hidden></div>
+
+        <div id="controls" class="kt-toolbar" hidden>
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="sort-select">Sort by</label>
+                    <select class="kt-select" id="sort-select" onchange="sortGames(this.value)">
+                        <option value="name">Name</option>
+                        <option value="rating-desc">Rating (High to Low)</option>
+                        <option value="rating-asc">Rating (Low to High)</option>
+                        <option value="year-desc">Year (Newest First)</option>
+                        <option value="year-asc">Year (Oldest First)</option>
+                        <option value="traders-desc">Most Traders</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="view-mode">View</label>
+                    <select class="kt-select" id="view-mode" onchange="changeViewMode(this.value)">
+                        <option value="grid">Grid</option>
+                        <option value="compact">Compact</option>
+                        <option value="list">List</option>
+                    </select>
+                </div>
+
+                <label class="kt-check">
+                    <input type="checkbox" id="in-stock-only" onchange="applyFilters()">
+                    Has Canadian Traders
+                </label>
+
+                <label class="kt-check">
+                    <input type="checkbox" id="dark-mode" onchange="toggleDarkMode(this.checked)">
+                    Dark Mode
+                </label>
+            </div>
+
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="search-input">Search</label>
+                    <input type="text" class="kt-input" id="search-input" placeholder="Filter by name..." oninput="applyFilters()">
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="player-count">Players</label>
+                    <select class="kt-select" id="player-count" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="1">1</option>
+                        <option value="1-only">Solo Only</option>
+                        <option value="2">2</option>
+                        <option value="2-only">2 Player Only</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5+</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="rating-filter">Rating</label>
+                    <select class="kt-select" id="rating-filter" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="8+">8.0+</option>
+                        <option value="7+">7.0+</option>
+                        <option value="6+">6.0+</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="designer-filter">Designer</label>
+                    <select class="kt-select" id="designer-filter" onchange="applyFilters()">
+                        <option value="all">All Designers</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="seller-filter">Trader</label>
+                    <select class="kt-select" id="seller-filter" onchange="applyFilters()">
+                        <option value="all">All Traders</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div id="games-grid" class="kt-grid"></div>
+    </div>
+
+
+    <script src="store-registry.js"></script>
+    <script src="api.js"></script>
+    <script src="game-details.js"></script>
+    <script src="fortrade.js"></script>
+</body>
+</html>

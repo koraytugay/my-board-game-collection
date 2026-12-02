@@ -1,0 +1,57 @@
+name: Daily For Trade Crawl
+
+# Finds Canadian BGG users who have my "Want in Trade" games up for trade.
+# Kept separate from the main pipeline so it can run (and fail) on its own.
+on:
+  schedule:
+    # 5:45 AM Toronto Time (EDT: UTC-4), well after the 3:15 AM main pipeline has pushed collection.xml
+    - cron: "45 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-fortrade
+  cancel-in-progress: false
+
+jobs:
+  fortrade:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run For Trade Tests
+        run: node --test test/fortrade.test.js
+
+      - name: Crawl For Trade Listers
+        env:
+          BGG_USER: koraytugay
+          BGG_PASSWORD: ${{ secrets.BGG_PASSWORD }}
+        run: node fetch-fortrade.js
+
+      - name: Commit & Push For Trade Data
+        run: |
+          ./commit-and-push.sh "chore: update for trade listers ($(date -u +%F))" fortrade.json
+
+      - name: Send Failure Notification
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          node notify-run-status.js --workflow="Daily For Trade Crawl" --status="failure" --message="The For Trade crawl failed. Please check the run logs."
