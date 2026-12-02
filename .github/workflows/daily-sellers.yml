@@ -1,0 +1,65 @@
+name: Daily Seller Listings
+
+# Saves the GeekMarket listings of the sellers in tracked-sellers.json and emails what changed
+# (new listings, price changes, listings gone). Separate from the main pipeline.
+on:
+  schedule:
+    # 6:15 AM Toronto Time (EDT: UTC-4)
+    - cron: "15 10 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-sellers
+  cancel-in-progress: false
+
+jobs:
+  sellers:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run Seller Tests
+        run: node --test test/sellers.test.js test/notify-sellers.test.js
+
+      - name: Fetch Seller Listings
+        id: fetch
+        run: node fetch-sellers.js
+
+      - name: Email Listing Changes
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node notify-sellers.js
+
+      # Also runs when the email failed, so the page stays current. The snapshot is then unchanged
+      # and the same differences are emailed on the next run.
+      - name: Commit & Push Seller Data
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          ./commit-and-push.sh "chore: update seller listings ($(date -u +%F))" sellers.json seller-games.json last-notified-sellers.json
+
+      - name: Send Failure Notification
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          node notify-run-status.js --workflow="Daily Seller Listings" --status="failure" --message="Fetching or emailing seller listings failed. Please check the run logs."

@@ -15,6 +15,7 @@
             ['wanttoplay.html', 'Want to Play'],
             ['wantintrade.html', 'Want in Trade'],
             ['fortrade.html', 'For Trade'],
+            ['sellers.html', 'Sellers'],
             ['liketohave.html', 'Like to Have'],
             ['thinkingabout.html', 'Thinking About'],
             ['recommended.html', 'Recommended Games'],

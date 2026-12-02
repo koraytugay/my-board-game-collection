@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ERQK5EYL8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5ERQK5EYL8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sellers - My Board Game Collection</title>
+    <link rel="stylesheet" href="https://koraytugay.github.io/kt-styles/dist/kt.min.css">
+</head>
+<body>
+    <div class="kt-container">
+        <header class="kt-page-header">
+            <h1 class="kt-page-title">Sellers</h1>
+            <p class="kt-page-subtitle" id="subtitle">GeekMarket listings from sellers I follow, without games I own</p>
+        </header>
+
+        <nav class="kt-nav"></nav>
+        <script src="nav.js"></script>
+
+        <div id="loading" class="kt-loading">
+            <div class="kt-spinner"></div>
+            <p>Loading seller listings...</p>
+        </div>
+
+        <div id="error" class="kt-alert kt-alert--danger kt-fs-sm" hidden></div>
+
+        <div id="controls" class="kt-toolbar" hidden>
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="seller-filter">Seller</label>
+                    <select class="kt-select" id="seller-filter" onchange="applyFilters()">
+                        <option value="all">All Sellers</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="sort-select">Sort by</label>
+                    <select class="kt-select" id="sort-select" onchange="applyFilters()">
+                        <option value="name">Name</option>
+                        <option value="rating-desc">Rating (High to Low)</option>
+                        <option value="price-asc">Price (Low to High)</option>
+                        <option value="price-desc">Price (High to Low)</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="view-mode">View</label>
+                    <select class="kt-select" id="view-mode" onchange="changeViewMode(this.value)">
+                        <option value="grid">Grid</option>
+                        <option value="compact">Compact</option>
+                        <option value="list">List</option>
+                    </select>
+                </div>
+
+                <label class="kt-check">
+                    <input type="checkbox" id="dark-mode" onchange="toggleDarkMode(this.checked)">
+                    Dark Mode
+                </label>
+            </div>
+
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="search-input">Search</label>
+                    <input type="text" class="kt-input" id="search-input" placeholder="Filter by name..." oninput="applyFilters()">
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="player-count">Players</label>
+                    <select class="kt-select" id="player-count" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="1">1</option>
+                        <option value="1-only">Solo Only</option>
+                        <option value="2">2</option>
+                        <option value="2-only">2 Player Only</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5+</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="best-at-filter">Best At</label>
+                    <select class="kt-select" id="best-at-filter" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="Solo">Solo</option>
+                        <option value="2">2</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="play-time">Play Time</label>
+                    <select class="kt-select" id="play-time" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="0-30">Under 30 min</option>
+                        <option value="30-60">30-60 min</option>
+                        <option value="60-120">60-120 min</option>
+                        <option value="120-999">Over 120 min</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="rating-filter">Min Rating</label>
+                    <select class="kt-select" id="rating-filter" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="8">8.0+</option>
+                        <option value="7.5">7.5+</option>
+                        <option value="7">7.0+</option>
+                        <option value="6.5">6.5+</option>
+                        <option value="6">6.0+</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="condition-filter">Condition</label>
+                    <select class="kt-select" id="condition-filter" onchange="applyFilters()">
+                        <option value="all">All</option>
+                    </select>
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="list-filter">My Lists</label>
+                    <select class="kt-select" id="list-filter" onchange="applyFilters()">
+                        <option value="all">All Games</option>
+                        <option value="wanted">On Any Want List</option>
+                        <option value="buy">Want to Buy</option>
+                        <option value="trade">Want in Trade</option>
+                        <option value="play">Want to Play</option>
+                        <option value="wishlist">Wishlist</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <p id="result-count" class="kt-fs-sm"></p>
+
+        <div id="games-grid" class="kt-grid"></div>
+    </div>
+
+    <script src="sellers.js"></script>
+</body>
+</html>
