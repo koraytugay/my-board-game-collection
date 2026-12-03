@@ -8,7 +8,8 @@
             ['history.html', 'Play History'],
             ['stats.html', 'Statistics'],
             ['challenges.html', 'Collection Challenges'],
-            ['tournament.html', 'Game Tournament']
+            ['tournament.html', 'Game Tournament'],
+            ['meepletracker.html', 'MeepleTracker']
         ],
         [
             ['wanttobuy.html', 'Want to Buy'],
@@ -18,7 +19,7 @@
             ['sellers.html', 'Sellers'],
             ['liketohave.html', 'Like to Have'],
             ['thinkingabout.html', 'Thinking About'],
-            ['recommended.html', 'Recommended Games'],
+            ['recommended.html', 'Recommended'],
             ['stores.html', 'Stores'],
             ['smartbuy.html', 'Smart Buy'],
             ['wanttosell.html', 'Want to Sell']

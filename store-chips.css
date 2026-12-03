@@ -1,0 +1,22 @@
+/* Store and seller chips, colored by where you buy. Loaded after kt.min.css. */
+.kt-chip.store-chip--ca     { background: #e3f6e6; border-color: #9fd8aa; }
+.kt-chip.store-chip--bgg    { background: #f4e8da; border-color: #d3b28c; }
+.kt-chip.store-chip--abroad { background: #e5f0ff; border-color: #a8c8f5; }
+
+.kt-chip.store-chip--ca:hover     { background: #d3f0d9; border-color: #4fa862; }
+.kt-chip.store-chip--bgg:hover    { background: #ecdac4; border-color: #a97c4c; }
+.kt-chip.store-chip--abroad:hover { background: #d5e6ff; border-color: #4f8fe0; }
+
+body.dark-mode .kt-chip.store-chip--ca     { background: rgba(63, 185, 80, 0.18);   border-color: rgba(63, 185, 80, 0.45); }
+body.dark-mode .kt-chip.store-chip--bgg    { background: rgba(191, 135, 82, 0.22);  border-color: rgba(191, 135, 82, 0.55); }
+body.dark-mode .kt-chip.store-chip--abroad { background: rgba(88, 166, 255, 0.18);  border-color: rgba(88, 166, 255, 0.45); }
+
+body.dark-mode .kt-chip.store-chip--ca:hover     { background: rgba(63, 185, 80, 0.3); }
+body.dark-mode .kt-chip.store-chip--bgg:hover    { background: rgba(191, 135, 82, 0.35); }
+body.dark-mode .kt-chip.store-chip--abroad:hover { background: rgba(88, 166, 255, 0.3); }
+
+/* Old data keeps its color, faded; kt.min.css adds the dashed border. */
+.kt-chip.is-dimmed { opacity: 0.6; }
+
+/* A discount badge stays readable on a tinted chip. */
+.kt-chip[class*="store-chip--"] .kt-badge--soft-success { background: var(--kt-surface); }

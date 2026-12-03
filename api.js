@@ -283,6 +283,29 @@ function extractNumericPrice(priceStr) {
 }
 
 
+// --- Store Chip Colors (store-chips.css) ---
+// Classes for a chip: 'ca' Canadian store, 'bgg' BGG Market or BGG user, 'abroad' store outside Canada.
+function chipClassFor(kind) {
+    return `kt-chip store-chip--${kind}`;
+}
+
+function countryKind(countryCode) {
+    return countryCode === 'CA' ? 'ca' : 'abroad';
+}
+
+// 'CA' -> 🇨🇦
+function countryFlag(countryCode) {
+    const code = String(countryCode || '').toUpperCase();
+    if (!/^[A-Z]{2}$/.test(code)) return '';
+    return String.fromCodePoint(...[...code].map(letter => 0x1F1E6 + letter.charCodeAt(0) - 65));
+}
+
+// Kind of a store in store-registry.js.
+function storeKind(storeKey) {
+    if (storeKey === 'bggMarket') return 'bgg';
+    return STORE_REGISTRY.find(store => store.key === storeKey)?.flag === countryFlag('CA') ? 'ca' : 'abroad';
+}
+
 // --- Shared HTML & Stock Helpers ---
 function escapeHtml(str) {
     if (!str) return '';
@@ -331,7 +354,12 @@ function isGameInStockAtStore(game, storeKey) {
 }
 
 function isGameInStockAtAnyStore(game) {
-    return STORES.some(store => isGameInStockAtStore(game, store.key));
+    return STORES.some(store => isGameInStockAtStore(game, store.key)) || game.mtOffers?.length > 0;
+}
+
+// In stock at a store according to our own check or an added MeepleTracker offer.
+function hasStoreOffer(game, storeValue) {
+    return isGameInStockAtStore(game, storeValue) || Boolean(game.mtOffers?.some(offer => offer.value === storeValue));
 }
 
 // Biggest in-stock retail discount of 20% or more, or null.
@@ -356,6 +384,63 @@ function getGameDealInfo(game) {
 
 function hasGameMajorDeal(game) {
     return getGameDealInfo(game) !== null;
+}
+
+// --- Offer Order ---
+// Canadian stores first, then BGG listings, then stores outside Canada; cheapest first within each.
+const OFFER_KIND_ORDER = { ca: 0, bgg: 1, abroad: 2 };
+
+function compareOffers(a, b) {
+    return OFFER_KIND_ORDER[a.kind] - OFFER_KIND_ORDER[b.kind]
+        || (a.price ?? Number.MAX_VALUE) - (b.price ?? Number.MAX_VALUE);
+}
+
+// Joins chips ({ kind, price in CAD, html }) in offer order.
+function orderedChipsHtml(chips) {
+    return chips.filter(chip => chip.html).sort(compareOffers).map(chip => chip.html).join('');
+}
+
+// Our own checks' price strings as a CAD number, or null.
+function cadValue(price, storeKey) {
+    return extractNumericPrice(formatPrice(price, storeKey));
+}
+
+function meepleTrackerChip(offer) {
+    return { kind: countryKind(offer.country), price: offer.price, html: meepleTrackerChipHtml(offer) };
+}
+
+// --- MeepleTracker Offers (meepletracker.json, see fetch-meepletracker.js) ---
+// Added to pages next to our own store checks. They never count towards deals.
+async function loadMeepleTracker() {
+    return (await loadAvailabilityFile('meepletracker.json')).games || {};
+}
+
+// Key in store-registry.js for a MeepleTracker store name, or null for a store we don't check ourselves.
+function findStoreKey(storeName) {
+    return buildStoreKeyAliases()[String(storeName).toLowerCase().replace(/[^a-z0-9]/g, '')] || null;
+}
+
+// A game's offers, without the stores the page already shows (isAlreadyShown gets a store key).
+function getMeepleTrackerOffers(mtGames, gameId, isAlreadyShown = () => false) {
+    return (mtGames[gameId]?.offers || [])
+        .filter(offer => offer.price > 5)
+        .map(offer => {
+            const key = findStoreKey(offer.store);
+            return { ...offer, key, value: key || `mt:${offer.store}` };
+        })
+        .filter(offer => !(offer.key && isAlreadyShown(offer.key)));
+}
+
+function meepleTrackerChipHtml(offer) {
+    const stale = offer.stale || isStaleCheck(offer.lastSeen);
+    const title = [`From MeepleTracker: ${offer.title}`, 'price without shipping', offer.affiliate ? 'affiliate link' : '',
+        stale ? `seen ${formatCheckAge(offer.lastSeen)}, may be out of date` : ''].filter(Boolean).join(' · ');
+    return `
+        <a href="${escapeHtml(offer.url)}" target="_blank" rel="noopener" class="${chipClassFor(countryKind(offer.country))}${stale ? ' is-dimmed' : ''}" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
+            <span class="kt-truncate">${countryFlag(offer.country)} ${escapeHtml(offer.store)}</span>
+            <strong class="kt-ml-auto">$${offer.price.toFixed(2)}</strong>
+        </a>
+    `;
 }
 
 // --- Stock Data Freshness ---

@@ -175,7 +175,7 @@ function listingChip(listing) {
     const original = listing.currency === 'CAD' ? '' : `${listing.symbol}${listing.price.toFixed(2)} ${listing.currency}`;
     const title = [`View listing by ${listing.seller}`, listing.condition, listing.version, original].filter(Boolean).join(' - ');
     return `
-        <a href="${escapeHtml(listing.url)}" target="_blank" class="kt-chip" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
+        <a href="${escapeHtml(listing.url)}" target="_blank" class="kt-chip store-chip--bgg" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
             <span class="kt-truncate">🏷️ ${escapeHtml(listing.seller)}</span>
             <strong class="kt-ml-auto">$${listing.cad.toFixed(2)}</strong>
         </a>`;

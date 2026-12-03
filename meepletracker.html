@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5ERQK5EYL8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-5ERQK5EYL8');
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MeepleTracker - My Board Game Collection</title>
+    <link rel="stylesheet" href="https://koraytugay.github.io/kt-styles/dist/kt.min.css">
+    <link rel="stylesheet" href="store-chips.css">
+</head>
+<body>
+    <div class="kt-container">
+        <header class="kt-page-header">
+            <h1 class="kt-page-title">MeepleTracker</h1>
+            <p class="kt-page-subtitle">@koraytugay on BoardGameGeek</p>
+        </header>
+
+        <nav class="kt-nav"></nav>
+        <script src="nav.js"></script>
+
+        <div id="loading" class="kt-loading">
+            <div class="kt-spinner"></div>
+            <p>Loading MeepleTracker prices...</p>
+        </div>
+
+        <div id="error" class="kt-alert kt-alert--danger kt-fs-sm" hidden></div>
+
+        <div id="controls" class="kt-toolbar" hidden>
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="sort-select">Sort by</label>
+                    <select class="kt-select" id="sort-select" onchange="sortGames(this.value)">
+                        <option value="name">Name</option>
+                        <option value="price-asc">Price (Low to High)</option>
+                        <option value="price-desc">Price (High to Low)</option>
+                        <option value="rating-desc">Rating (High to Low)</option>
+                        <option value="year-desc">Year (Newest First)</option>
+                    </select>
+                </div>
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="view-mode">View</label>
+                    <select class="kt-select" id="view-mode" onchange="changeViewMode(this.value)">
+                        <option value="grid">Grid</option>
+                        <option value="compact">Compact</option>
+                        <option value="list">List</option>
+                    </select>
+                </div>
+                <label class="kt-check">
+                    <input type="checkbox" id="in-stock-only" onchange="applyFilters()">
+                    In Stock Only
+                </label>
+                <label class="kt-check">
+                    <input type="checkbox" id="canada-only" onchange="toggleCanadaOnly()" checked>
+                    Canadian Stores Only
+                </label>
+                <label class="kt-check">
+                    <input type="checkbox" id="dark-mode" onchange="toggleDarkMode(this.checked)">
+                    Dark Mode
+                </label>
+            </div>
+
+            <div class="kt-toolbar__row">
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="search-input">Search</label>
+                    <input type="text" class="kt-input" id="search-input" placeholder="Filter by name..." oninput="applyFilters()">
+                </div>
+
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="list-filter">List</label>
+                    <select class="kt-select" id="list-filter" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="wanttobuy">Want to Buy</option>
+                        <option value="thinkingabout">Thinking About</option>
+                        <option value="liketohave">Like to Have</option>
+                        <option value="wantintrade">Want in Trade</option>
+                    </select>
+                </div>
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="player-count">Players</label>
+                    <select class="kt-select" id="player-count" onchange="applyFilters()">
+                        <option value="all">All</option>
+                        <option value="1">1</option>
+                        <option value="1-only">Solo Only</option>
+                        <option value="2">2</option>
+                        <option value="2-only">2 Player Only</option>
+                        <option value="3">3</option>
+                        <option value="4">4</option>
+                        <option value="5">5+</option>
+                    </select>
+                </div>
+                <div class="kt-field kt-field--inline">
+                    <label class="kt-field__label" for="store-filter">Store</label>
+                    <select class="kt-select" id="store-filter" onchange="applyFilters()">
+                        <option value="all">All Stores</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <p class="kt-fs-sm kt-text-muted">Prices are item prices in CAD from <a href="https://meepletracker.com/ca" target="_blank" rel="noopener">MeepleTracker</a>, without shipping or import costs. French editions are filtered out where a listing can be recognised as French. Store links go through MeepleTracker, and some may be affiliate links.</p>
+        <p class="kt-fs-sm kt-fw-semibold" id="summary"></p>
+
+        <div id="games-grid" class="kt-grid"></div>
+    </div>
+
+    <script src="store-registry.js"></script>
+    <script src="api.js"></script>
+    <script src="game-details.js"></script>
+    <script src="meepletracker.js"></script>
+</body>
+</html>

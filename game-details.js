@@ -8,6 +8,7 @@ let gdCachedDesigners = null;
 let gdCachedPlays = null;
 let gdCachedAvailability = null;
 let gdCachedBestAt = null;
+let gdCachedMeeple = null;
 
 async function ensureDataLoaded() {
     const promises = [];
@@ -52,6 +53,12 @@ async function ensureDataLoaded() {
                 gdCachedBestAt = {};
             })
         );
+    }
+
+    if (!gdCachedMeeple) {
+        promises.push(loadMeepleTracker().then(games => {
+            gdCachedMeeple = games;
+        }));
     }
 
     await Promise.all(promises);
@@ -211,7 +218,7 @@ async function showGameDetails(objectId) {
 
     // Availability from availability.json if any
     const avail = gdCachedAvailability ? gdCachedAvailability[objectId] : null;
-    let storeChipsHtml = '';
+    const chips = [];
     if (avail) {
         const storeNames = Object.fromEntries(
             STORE_REGISTRY
@@ -223,12 +230,12 @@ async function showGameDetails(objectId) {
             const store = avail[key];
             if (store && store.available && store.url) {
                 const priceFormatted = typeof formatPrice === 'function' ? formatPrice(store.price, key) : store.price;
-                storeChipsHtml += `
-                    <a href="${store.url}" target="_blank" class="kt-chip" title="View on ${storeNames[key]}">
+                chips.push({ kind: storeKind(key), price: cadValue(store.price, key), html: `
+                    <a href="${store.url}" target="_blank" class="${chipClassFor(storeKind(key))}" title="View on ${storeNames[key]}">
                         <span class="kt-truncate">${storeNames[key]}</span>
                         ${priceFormatted ? `<strong class="kt-ml-auto">${priceFormatted}</strong>` : ''}
                     </a>
-                `;
+                ` });
             }
         });
 
@@ -241,16 +248,21 @@ async function showGameDetails(objectId) {
                 if (l && !l.ignored && l.url) {
                     const priceFormatted = typeof formatPrice === 'function' ? formatPrice(l.price, 'bggMarket') : l.price;
                     const sellerLabel = l.seller ? `🏷️ BGG Market (${l.seller})` : '🏷️ BGG Market';
-                    storeChipsHtml += `
-                        <a href="${l.url}" target="_blank" class="kt-chip" title="View BGG Market listing">
+                    chips.push({ kind: 'bgg', price: cadValue(l.price, 'bggMarket'), html: `
+                        <a href="${l.url}" target="_blank" class="${chipClassFor('bgg')}" title="View BGG Market listing">
                             <span class="kt-truncate">${escapeHtml(sellerLabel)}</span>
                             ${priceFormatted ? `<strong class="kt-ml-auto">${priceFormatted}</strong>` : ''}
                         </a>
-                    `;
+                    ` });
                 }
             });
         }
     }
+
+    // Stores MeepleTracker has that are not listed above
+    chips.push(...getMeepleTrackerOffers(gdCachedMeeple || {}, objectId, key => Boolean(avail?.[key]?.available && avail[key].url))
+        .map(meepleTrackerChip));
+    const storeChipsHtml = orderedChipsHtml(chips);
 
     const subtitle = [
         game.yearPublished && game.yearPublished !== 'N/A' ? game.yearPublished : '',

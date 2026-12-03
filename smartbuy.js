@@ -39,12 +39,14 @@ async function fetchSmartBuyData() {
             allCollection,
             storeAvail,
             likeToHaveAvail,
-            designersRes
+            designersRes,
+            mtGames
         ] = await Promise.all([
             getCollection(false).catch(err => { console.warn('Collection load error:', err); return []; }),
             loadAvailabilityFile('availability.json'),
             loadAvailabilityFile('availability-liketohave.json'),
-            fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({}))
+            fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
+            loadMeepleTracker()
         ]);
 
         // Target: Want to Buy, Want in Trade, Like to Have
@@ -118,6 +120,8 @@ async function fetchSmartBuyData() {
             }
         });
 
+        addMeepleTrackerOffers(parsedGames, mtGames);
+
         // Calculate cross-store best prices and differences for each game
         const gameBestPrices = {};
         allStoreGroups.forEach(group => {
@@ -179,8 +183,13 @@ async function fetchSmartBuyData() {
             });
         });
 
-        // Sort stores by games count descending (most in-stock games first)
-        allStoreGroups.sort((a, b) => b.games.length - a.games.length);
+        // Rows cheapest first. Canadian stores come first, each part by games count (most in-stock games first).
+        allStoreGroups.forEach(group => {
+            group.games.sort((a, b) => a.cadPrice - b.cadPrice || a.game.name.localeCompare(b.game.name));
+            storeSortStates[group.key] = { column: 'price', direction: 'asc' };
+        });
+        const isAbroad = group => (group.kind || storeKind(group.key)) === 'abroad';
+        allStoreGroups.sort((a, b) => isAbroad(a) - isAbroad(b) || b.games.length - a.games.length);
         filteredStoreGroups = [...allStoreGroups];
 
         renderSmartBuyUI();
@@ -197,6 +206,41 @@ async function fetchSmartBuyData() {
         errorEl.hidden = false;
         errorEl.textContent = `Error loading Smart Buy: ${err.message}`;
     }
+}
+
+// Adds MeepleTracker offers for stores our own check doesn't show for a game. Stores we check ourselves share
+// their table; others get their own. MeepleTracker prices are already in CAD.
+function addMeepleTrackerOffers(games, mtGames) {
+    games.forEach(game => {
+        getMeepleTrackerOffers(mtGames, game.objectId).forEach(offer => {
+            const storeKey = offer.key || `mt-${offer.store.toLowerCase().replace(/[^a-z0-9]/g, '')}`;
+            let group = allStoreGroups.find(g => g.key === storeKey);
+            if (group?.games.some(item => item.game.objectId === game.objectId)) return;
+            if (!group) {
+                const registered = STORES.find(s => s.key === offer.key);
+                group = {
+                    key: storeKey,
+                    name: registered?.name || `${countryFlag(offer.country)} ${offer.store}`,
+                    url: registered?.url || null,
+                    kind: countryKind(offer.country),
+                    games: []
+                };
+                allStoreGroups.push(group);
+                storeSelections[storeKey] = new Set();
+            }
+            const rowKey = `${game.objectId}-${storeKey}`;
+            group.games.push({
+                rowKey: rowKey,
+                game: game,
+                url: offer.url,
+                rawPrice: offer.price,
+                cadPrice: offer.price,
+                deal: null,
+                fromMeepleTracker: true
+            });
+            storeSelections[storeKey].add(rowKey);
+        });
+    });
 }
 
 function calculateStoreTotal(storeKey, gamesList) {
@@ -220,7 +264,7 @@ function renderSmartBuyUI() {
             let pillsHtml = '';
             filteredStoreGroups.forEach(group => {
                 pillsHtml += `
-                    <a href="#store-${group.key}" class="kt-chip" title="Jump to ${escapeHtml(group.name)}">
+                    <a href="#store-${group.key}" class="${chipClassFor(group.kind || storeKind(group.key))}" title="Jump to ${escapeHtml(group.name)}">
                         <span>${escapeHtml(group.name)}</span>
                         <span class="kt-chip__meta">${group.games.length}</span>
                     </a>
@@ -261,10 +305,12 @@ function renderStoreCard(group) {
     card.id = `store-${storeKey}`;
 
     // Header HTML: store name as link and calculated total
-    const storeUrl = group.url || '#';
+    const titleHtml = group.url
+        ? `<a href="${escapeHtml(group.url)}" target="_blank" rel="noopener noreferrer" class="kt-card__title">${escapeHtml(group.name)}</a>`
+        : `<span class="kt-card__title">${escapeHtml(group.name)}</span>`;
     const headerHtml = `
         <div class="kt-card__header">
-            <a href="${escapeHtml(storeUrl)}" target="_blank" rel="noopener noreferrer" class="kt-card__title">${escapeHtml(group.name)}</a>
+            ${titleHtml}
             <strong class="kt-card__actions kt-fs-md kt-num" id="total-amount-${storeKey}">$${totalCad.toFixed(2)} CAD</strong>
         </div>
     `;
@@ -335,7 +381,7 @@ function renderStoreCard(group) {
                 </td>
                 <td class="kt-num">${diffHtml}</td>
                 <td class="kt-num">
-                    <a href="${item.url}" target="_blank" class="kt-btn kt-btn--sm" title="Open product page on ${escapeHtml(group.name)}">
+                    <a href="${escapeHtml(item.url)}" target="_blank" rel="noopener" class="kt-btn kt-btn--sm" title="Open product page on ${escapeHtml(group.name)}${item.fromMeepleTracker ? ' (from MeepleTracker, price without shipping)' : ''}">
                         Store ↗
                     </a>
                 </td>
@@ -359,7 +405,7 @@ function renderStoreCard(group) {
                         <th id="th-${storeKey}-year" aria-sort="none" onclick="sortStoreTable('${storeKey}', 'year')" title="Sort by Year">Year</th>
                         <th>Designers</th>
                         <th id="th-${storeKey}-list" aria-sort="none" onclick="sortStoreTable('${storeKey}', 'list')" title="Sort by List">List</th>
-                        <th class="kt-num" id="th-${storeKey}-price" aria-sort="none" onclick="sortStoreTable('${storeKey}', 'price')" title="Sort by Price">Price</th>
+                        <th class="kt-num" id="th-${storeKey}-price" aria-sort="${storeSortStates[storeKey]?.column === 'price' ? 'ascending' : 'none'}" onclick="sortStoreTable('${storeKey}', 'price')" title="Sort by Price">Price</th>
                         <th class="kt-num" id="th-${storeKey}-diff" aria-sort="none" onclick="sortStoreTable('${storeKey}', 'diff')" title="Sort by Difference from Lowest Price">vs Lowest</th>
                         <th class="kt-num">Link</th>
                     </tr>

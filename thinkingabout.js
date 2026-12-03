@@ -1,4 +1,4 @@
-// thinkingabout.js - Thinking About Games (No stock checking)
+// thinkingabout.js - Thinking About Games (no stock checking of our own; offers come from MeepleTracker)
 
 let allGames = [];
 let filteredGames = [];
@@ -11,14 +11,16 @@ async function fetchCollection() {
     const controlsEl = document.getElementById("controls");
 
     try {
-        const [collection, designersRes] = await Promise.all([
+        const [collection, designersRes, mtGames] = await Promise.all([
             getCollection("thinkingabout"),
-            fetch("designers.json").then(res => res.ok ? res.json() : {}).catch(() => ({}))
+            fetch("designers.json").then(res => res.ok ? res.json() : {}).catch(() => ({})),
+            loadMeepleTracker()
         ]);
 
         allGames = collection.map(game => ({
             ...game,
-            designers: designersRes[game.objectId]?.designers || []
+            designers: designersRes[game.objectId]?.designers || [],
+            mtOffers: getMeepleTrackerOffers(mtGames, game.objectId)
         }));
 
         populateDesignerFilter();
@@ -88,7 +90,11 @@ function applyFilters() {
     const minRating = ratingFilter ? ratingFilter.value : "all";
     const selectedDesigner = designerFilter ? designerFilter.value : "all";
 
+    const inStockOnly = document.getElementById("in-stock-only")?.checked;
+
     filteredGames = allGames.filter(game => {
+        if (inStockOnly && game.mtOffers.length === 0) return false;
+
         if (searchTerm && !game.name.toLowerCase().includes(searchTerm)) {
             return false;
         }
@@ -191,6 +197,8 @@ function createGameCard(game) {
     };
 
     let badgesHtml = "";
+    if (game.mtOffers.length > 0) badgesHtml += "<span class=\"kt-badge kt-badge--success\">In Stock</span>";
+    const storeHtml = game.mtOffers.length > 0 ? `<div class="kt-stack kt-gap-1 kt-mt-2">${orderedChipsHtml(game.mtOffers.map(meepleTrackerChip))}</div>` : "";
     if (game.minPlayers <= 1) badgesHtml += "<span class=\"kt-badge kt-badge--dark\">Solo</span>";
     if (game.rating >= 8) badgesHtml += "<span class=\"kt-badge kt-badge--dark\">Highly Rated</span>";
 
@@ -215,6 +223,7 @@ function createGameCard(game) {
                 ${myRatingHtml}
             </div>
             ${commentHtml}
+            ${storeHtml}
         </div>
     `;
     return card;

@@ -56,7 +56,7 @@ function populateStoreFilter() {
 
     const storesWithStock = [];
     STORES.forEach(store => {
-        const inStockCount = allGames.filter(game => isGameInStockAtStore(game, store.key)).length;
+        const inStockCount = allGames.filter(game => hasStoreOffer(game, store.key)).length;
         if (inStockCount > 0) {
             storesWithStock.push({
                 ...store,
@@ -64,6 +64,15 @@ function populateStoreFilter() {
             });
         }
     });
+
+    // Stores only MeepleTracker knows about
+    const otherStores = new Map();
+    allGames.forEach(game => (game.mtOffers || []).filter(offer => !offer.key).forEach(offer => {
+        const entry = otherStores.get(offer.value) || { key: offer.value, name: `${countryFlag(offer.country)} ${offer.store}`, count: 0 };
+        entry.count++;
+        otherStores.set(offer.value, entry);
+    }));
+    storesWithStock.push(...otherStores.values());
 
     storesWithStock.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
 
@@ -173,9 +182,10 @@ async function fetchCollection() {
 
     try {
         // Fetch BGG collection, availability, and designers in parallel
-        const [collection, designersRes, ...availabilityResults] = await Promise.all([
+        const [collection, designersRes, mtGames, ...availabilityResults] = await Promise.all([
             getCollection(wishlistConfig.collection),
             fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
+            loadMeepleTracker(),
             ...wishlistConfig.availabilityFiles.map(loadAvailabilityFile)
         ]);
 
@@ -185,6 +195,9 @@ async function fetchCollection() {
             ...game,
             designers: designersRes[game.objectId]?.designers || [],
             availability: availabilityMap[game.objectId] || null
+        })).map(game => ({
+            ...game,
+            mtOffers: getMeepleTrackerOffers(mtGames, game.objectId, key => isGameInStockAtStore(game, key))
         }));
 
         populateStoreFilter();
@@ -302,7 +315,7 @@ function applyFilters() {
 
         let matchesStore = true;
         if (storeVal !== 'all') {
-            matchesStore = isGameInStockAtStore(game, storeVal);
+            matchesStore = hasStoreOffer(game, storeVal);
         }
 
         let matchesSeller = true;
@@ -391,7 +404,7 @@ function createGameCard(game) {
     };
 
     // Build store availability HTML (only for stores / sellers that are in stock)
-    let storeButtonsHtml = '';
+    const chips = [];
     const activeBggListings = getActiveBggListings(game);
 
     const renderStoreChip = (store, name, storeKey = null, isBggMarket = false) => {
@@ -400,7 +413,7 @@ function createGameCard(game) {
         const hasDeal = store.deal && store.deal.discountPercent >= 20;
         const prevPriceText = hasDeal ? formatPrice(store.deal.previousPrice, storeKey) : '';
         const stale = isStaleCheck(store.lastChecked);
-        const chipClass = 'kt-chip' + (stale ? ' is-dimmed' : '');
+        const chipClass = chipClassFor(isBggMarket ? 'bgg' : storeKind(storeKey)) + (stale ? ' is-dimmed' : '');
         const dealBadge = hasDeal ? `<span class="kt-badge kt-badge--soft-success">-${store.deal.discountPercent}%</span>` : '';
         const staleNote = stale ? ` · as of ${formatCheckDate(store.lastChecked)}, may be out of date` : '';
         return `
@@ -413,21 +426,23 @@ function createGameCard(game) {
 
     STORES.filter(s => s.key !== 'bggMarket').forEach(storeDef => {
         const storeData = game.availability?.[storeDef.key];
-        storeButtonsHtml += renderStoreChip(storeData, storeDef.name, storeDef.key);
+        chips.push({ kind: storeKind(storeDef.key), price: cadValue(storeData?.price, storeDef.key), html: renderStoreChip(storeData, storeDef.name, storeDef.key) });
     });
+    chips.push(...(game.mtOffers || []).map(meepleTrackerChip));
 
     if (activeBggListings.length > 0) {
         activeBggListings.forEach(listing => {
             const label = listing.seller ? `🏷️ ${listing.seller}` : '🏷️ BGG Market';
-            storeButtonsHtml += renderStoreChip({
+            chips.push({ kind: 'bgg', price: cadValue(listing.price, 'bggMarket'), html: renderStoreChip({
                 available: true,
                 price: listing.price,
                 url: listing.url,
                 lastChecked: game.availability?.bggMarket?.lastChecked
-            }, label, 'bggMarket', true);
+            }, label, 'bggMarket', true) });
         });
     }
 
+    const storeButtonsHtml = orderedChipsHtml(chips);
     let storeHtml = '';
     if (storeButtonsHtml.trim()) {
         storeHtml = `

@@ -9,17 +9,19 @@ async function fetchCollection() {
     const controlsEl = document.getElementById('controls');
 
     try {
-        const [collection, availabilityRes, likeToHaveAvailRes, designersRes] = await Promise.all([
+        const [collection, availabilityRes, likeToHaveAvailRes, designersRes, mtGames] = await Promise.all([
             getCollection('wantintrade'),
             loadAvailabilityFile('availability.json'),
             loadAvailabilityFile('availability-liketohave.json'),
-            fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({}))
+            fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
+            loadMeepleTracker()
         ]);
         
         allGames = collection.map(game => ({
             ...game,
             availability: { ...(availabilityRes[game.objectId] || {}), ...(likeToHaveAvailRes[game.objectId] || {}) },
-            designers: designersRes[game.objectId]?.designers || []
+            designers: designersRes[game.objectId]?.designers || [],
+            mtOffers: getMeepleTrackerOffers(mtGames, game.objectId)
         }));
         
         populateDesignerFilter();
@@ -190,7 +192,7 @@ function applyFilters() {
 
         let matchesStock = true;
         if (inStockOnly) {
-            matchesStock = activeListings.length > 0;
+            matchesStock = activeListings.length > 0 || game.mtOffers.length > 0;
         }
 
         let matchesSeller = true;
@@ -232,6 +234,17 @@ function renderGames() {
     });
 }
 
+function ownStoreChipHtml(storeKey, data) {
+    const name = STORES.find(store => store.key === storeKey).name;
+    const stale = isStaleCheck(data.lastChecked);
+    return `
+        <a href="${data.url}" target="_blank" class="${chipClassFor(storeKind(storeKey))}${stale ? ' is-dimmed' : ''}" title="View on ${name}" onclick="event.stopPropagation()">
+            <span class="kt-truncate">${name}</span>
+            <strong class="kt-ml-auto">${formatPrice(data.price, storeKey)}</strong>
+        </a>
+    `;
+}
+
 function createGameCard(game) {
     const card = document.createElement('div');
     card.className = 'kt-media-card kt-media-card--top kt-media-card--interactive kt-media-card--flow';
@@ -244,7 +257,7 @@ function createGameCard(game) {
     };
 
     const activeBggListings = getActiveBggListings(game);
-    const isInStock = activeBggListings.length > 0;
+    const isInStock = activeBggListings.length > 0 || game.mtOffers.length > 0;
 
     let badgesHtml = '';
     if (isInStock) {
@@ -254,19 +267,25 @@ function createGameCard(game) {
     if (game.rating >= 8) badgesHtml += '<span class="kt-badge kt-badge--dark">Highly Rated</span>';
 
     // Store availability / BGG Market chips
-    let storeButtonsHtml = '';
+    const chips = [];
     if (activeBggListings.length > 0) {
         activeBggListings.forEach(listing => {
             const label = listing.seller ? `🏷️ ${listing.seller}` : '🏷️ BGG Market';
             const priceText = formatPrice(listing.price, 'bggMarket');
-            storeButtonsHtml += `
-                <a href="${listing.url}" target="_blank" class="kt-chip" title="View listing by ${listing.seller || 'BGG Market'}" onclick="event.stopPropagation()">
+            chips.push({ kind: 'bgg', price: cadValue(listing.price, 'bggMarket'), html: `
+                <a href="${listing.url}" target="_blank" class="${chipClassFor('bgg')}" title="View listing by ${listing.seller || 'BGG Market'}" onclick="event.stopPropagation()">
                     <span class="kt-truncate">${label}</span>
                     ${priceText ? `<strong class="kt-ml-auto">${priceText}</strong>` : ''}
                 </a>
-            `;
+            ` });
         });
     }
+
+    // Retail stores from MeepleTracker; where our own check has the same store in stock, ours is shown instead.
+    chips.push(...game.mtOffers.map(offer => offer.key && isGameInStockAtStore(game, offer.key)
+        ? { kind: storeKind(offer.key), price: cadValue(game.availability[offer.key].price, offer.key), html: ownStoreChipHtml(offer.key, game.availability[offer.key]) }
+        : meepleTrackerChip(offer)));
+    const storeButtonsHtml = orderedChipsHtml(chips);
 
     let storeHtml = '';
     if (storeButtonsHtml.trim()) {

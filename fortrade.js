@@ -260,7 +260,7 @@ function createGameCard(game) {
         const place = [t.city, t.state].filter(Boolean).join(', ');
         const title = [`Trader ${t.username}`, place, t.condition, t.comment].filter(Boolean).join(' - ');
         storeButtonsHtml += `
-            <a href="https://boardgamegeek.com/user/${encodeURIComponent(t.username)}" target="_blank" class="kt-chip" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
+            <a href="https://boardgamegeek.com/user/${encodeURIComponent(t.username)}" target="_blank" class="${chipClassFor('bgg')}" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
                 <span class="kt-truncate">${escapeHtml(t.username)}</span>
                 ${place ? `<span class="kt-ml-auto kt-truncate">${escapeHtml(place)}</span>` : ''}
             </a>

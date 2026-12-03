@@ -406,7 +406,7 @@ function createGameCard(game) {
     if (game.rating >= 8) badgesHtml += '<span class="kt-badge kt-badge--dark">Highly Rated</span>';
 
     // Store availability chips
-    let storeButtonsHtml = '';
+    const chips = [];
     const activeBggListings = getActiveBggListings(game);
 
     const renderStoreChip = (store, name, storeKey = null, isBggMarket = false) => {
@@ -415,7 +415,7 @@ function createGameCard(game) {
         const hasDeal = store.deal && store.deal.discountPercent >= 20;
         const prevPriceText = hasDeal ? formatPrice(store.deal.previousPrice, storeKey) : '';
         const stale = isStaleCheck(store.lastChecked);
-        const chipClass = 'kt-chip' + (stale ? ' is-dimmed' : '');
+        const chipClass = chipClassFor(isBggMarket ? 'bgg' : storeKind(storeKey)) + (stale ? ' is-dimmed' : '');
         const dealBadge = hasDeal ? `<span class="kt-badge kt-badge--soft-success">-${store.deal.discountPercent}%</span>` : '';
         const staleNote = stale ? ` · as of ${formatCheckDate(store.lastChecked)}, may be out of date` : '';
         return `
@@ -428,21 +428,22 @@ function createGameCard(game) {
 
     STORES.filter(s => s.key !== 'bggMarket').forEach(storeDef => {
         const storeData = game.availability?.[storeDef.key];
-        storeButtonsHtml += renderStoreChip(storeData, storeDef.name, storeDef.key);
+        chips.push({ kind: storeKind(storeDef.key), price: cadValue(storeData?.price, storeDef.key), html: renderStoreChip(storeData, storeDef.name, storeDef.key) });
     });
 
     if (activeBggListings.length > 0) {
         activeBggListings.forEach(listing => {
             const label = listing.seller ? `🏷️ ${listing.seller}` : '🏷️ BGG Market';
-            storeButtonsHtml += renderStoreChip({
+            chips.push({ kind: 'bgg', price: cadValue(listing.price, 'bggMarket'), html: renderStoreChip({
                 available: true,
                 price: listing.price,
                 url: listing.url,
                 lastChecked: game.availability?.bggMarket?.lastChecked
-            }, label, 'bggMarket', true);
+            }, label, 'bggMarket', true) });
         });
     }
 
+    const storeButtonsHtml = orderedChipsHtml(chips);
     let storeHtml = '';
     if (storeButtonsHtml.trim()) {
         storeHtml = `

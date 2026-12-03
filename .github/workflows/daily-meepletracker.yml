@@ -1,0 +1,68 @@
+name: Daily MeepleTracker Prices
+
+# Saves MeepleTracker's in-stock offers for the Want to Buy, Thinking About, Like to Have and Want in Trade
+# games and emails what changed in Canada (newly in stock, price down 10% or more; not for games that are only
+# on Like to Have). Separate from the main pipeline.
+on:
+  schedule:
+    # 8:45 AM Toronto Time (EDT: UTC-4)
+    - cron: "45 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-meepletracker
+  cancel-in-progress: false
+
+jobs:
+  meepletracker:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Dependencies
+        run: npm ci
+
+      - name: Run MeepleTracker Tests
+        run: node --test test/meepletracker.test.js
+
+      - name: Fetch MeepleTracker Prices
+        id: fetch
+        run: node fetch-meepletracker.js
+
+      - name: Email Changes
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+        run: node notify-meepletracker.js
+
+      # Also runs when the email failed, so the page stays current. The snapshot is then unchanged
+      # and the same differences are emailed on the next run.
+      - name: Commit & Push MeepleTracker Data
+        if: always() && steps.fetch.outcome == 'success'
+        run: |
+          files="meepletracker.json"
+          [ -f last-notified-meepletracker.json ] && files="$files last-notified-meepletracker.json"
+          ./commit-and-push.sh "chore: update meepletracker prices ($(date -u +%F))" $files
+
+      - name: Send Failure Notification
+        if: failure()
+        env:
+          ICLOUD_EMAIL: ${{ secrets.ICLOUD_EMAIL }}
+          ICLOUD_APP_PASSWORD: ${{ secrets.ICLOUD_APP_PASSWORD }}
+          NOTIFICATION_EMAIL: ${{ secrets.NOTIFICATION_EMAIL }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          node notify-run-status.js --workflow="Daily MeepleTracker Prices" --status="failure" --message="Fetching or emailing MeepleTracker prices failed. Please check the run logs."
