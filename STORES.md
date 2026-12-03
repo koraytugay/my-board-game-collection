@@ -69,6 +69,8 @@ The following stores were evaluated, tracked, and permanently removed due to hav
    - Reason: Evaluated locally (2026-11-23), never added. Carried 5 of 47 tracked games (Skara Brae, A Gentle Rain, Hadrian's Wall, Tiwanaku, Legacy of Yu), 0 in stock, with no price advantage. Mostly Warhammer and miniatures, so search results are noisy. Shopify, checker works.
 14. **Boardgames4us** (https://boardgames4us.ca - 🇨🇦)
    - Reason: Evaluated locally (2026-11-23), never added. Carried 0 of 47 tracked games. Small catalog (~250 items) of jigsaw puzzles, dice and Warhammer, plus a few mainstream board games (Twilight Imperium, Clank! Catacombs). Shopify, checker works.
+15. **Rain City Games** (https://www.raincity.games - 🇨🇦)
+   - Reason: Evaluated locally (2026-11-29), never added. Only 1 real hit across 18 tracked games (Sleeping Gods: Distant Skies, in stock at $143.99), plus a false positive (Blink matched a Magic singles card at $0.66). Mostly an MTG store (~1,800 board game items against a huge singles catalog), so short titles produce search noise. Shopify, checker works. **Never add back.**
 
 
 ## Candidate Stores (To Add / Remove Later)
