@@ -15,8 +15,5 @@ body.dark-mode .kt-chip.store-chip--ca:hover     { background: rgba(63, 185, 80,
 body.dark-mode .kt-chip.store-chip--bgg:hover    { background: rgba(191, 135, 82, 0.35); }
 body.dark-mode .kt-chip.store-chip--abroad:hover { background: rgba(88, 166, 255, 0.3); }
 
-/* Old data keeps its color, faded; kt.min.css adds the dashed border. */
-.kt-chip.is-dimmed { opacity: 0.6; }
-
 /* A discount badge stays readable on a tinted chip. */
 .kt-chip[class*="store-chip--"] .kt-badge--soft-success { background: var(--kt-surface); }

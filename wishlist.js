@@ -413,7 +413,7 @@ function createGameCard(game) {
         const hasDeal = store.deal && store.deal.discountPercent >= 20;
         const prevPriceText = hasDeal ? formatPrice(store.deal.previousPrice, storeKey) : '';
         const stale = isStaleCheck(store.lastChecked);
-        const chipClass = chipClassFor(isBggMarket ? 'bgg' : storeKind(storeKey)) + (stale ? ' is-dimmed' : '');
+        const chipClass = chipClassFor(isBggMarket ? 'bgg' : storeKind(storeKey));
         const dealBadge = hasDeal ? `<span class="kt-badge kt-badge--soft-success">-${store.deal.discountPercent}%</span>` : '';
         const staleNote = stale ? ` · as of ${formatCheckDate(store.lastChecked)}, may be out of date` : '';
         return `

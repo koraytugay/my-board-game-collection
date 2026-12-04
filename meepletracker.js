@@ -144,10 +144,9 @@ function renderGames() {
 }
 
 function offerChipHtml(offer) {
-    const stale = offer.stale || isStaleCheck(offer.lastSeen);
     const notes = [offer.title, offer.affiliate ? 'affiliate link' : '', `seen ${formatCheckAge(offer.lastSeen)}`].filter(Boolean).join(' · ');
     return `
-        <a href="${escapeHtml(offer.url)}" target="_blank" rel="noopener" class="${chipClassFor(countryKind(offer.country))}${stale ? ' is-dimmed' : ''}" title="${escapeHtml(notes)}">
+        <a href="${escapeHtml(offer.url)}" target="_blank" rel="noopener" class="${chipClassFor(countryKind(offer.country))}" title="${escapeHtml(notes)}">
             <span class="kt-truncate">${countryFlag(offer.country)} ${escapeHtml(offer.store)}</span>
             <strong class="kt-ml-auto">$${offer.price.toFixed(2)}</strong>
         </a>`;

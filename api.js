@@ -436,7 +436,7 @@ function meepleTrackerChipHtml(offer) {
     const title = [`From MeepleTracker: ${offer.title}`, 'price without shipping', offer.affiliate ? 'affiliate link' : '',
         stale ? `seen ${formatCheckAge(offer.lastSeen)}, may be out of date` : ''].filter(Boolean).join(' · ');
     return `
-        <a href="${escapeHtml(offer.url)}" target="_blank" rel="noopener" class="${chipClassFor(countryKind(offer.country))}${stale ? ' is-dimmed' : ''}" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
+        <a href="${escapeHtml(offer.url)}" target="_blank" rel="noopener" class="${chipClassFor(countryKind(offer.country))}" title="${escapeHtml(title)}" onclick="event.stopPropagation()">
             <span class="kt-truncate">${countryFlag(offer.country)} ${escapeHtml(offer.store)}</span>
             <strong class="kt-ml-auto">$${offer.price.toFixed(2)}</strong>
         </a>

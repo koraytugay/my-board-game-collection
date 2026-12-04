@@ -236,9 +236,8 @@ function renderGames() {
 
 function ownStoreChipHtml(storeKey, data) {
     const name = STORES.find(store => store.key === storeKey).name;
-    const stale = isStaleCheck(data.lastChecked);
     return `
-        <a href="${data.url}" target="_blank" class="${chipClassFor(storeKind(storeKey))}${stale ? ' is-dimmed' : ''}" title="View on ${name}" onclick="event.stopPropagation()">
+        <a href="${data.url}" target="_blank" class="${chipClassFor(storeKind(storeKey))}" title="View on ${name}" onclick="event.stopPropagation()">
             <span class="kt-truncate">${name}</span>
             <strong class="kt-ml-auto">${formatPrice(data.price, storeKey)}</strong>
         </a>
