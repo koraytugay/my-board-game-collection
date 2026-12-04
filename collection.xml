@@ -483,20 +483,6 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-20 20:12:02" />
 	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="402024" subtype="boardgame" collid="148110914">
-	<name sortindex="1">Conservas</name>
-		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/ShmrX5D3QG7RqG60HoNLIA__original/img/YyReaGm9eE1CClEF5BFXBvyIxl0=/0x0/filters:format(png)/pic7884933.png</image>
-		<thumbnail>https://cf.geekdo-images.com/ShmrX5D3QG7RqG60HoNLIA__small/img/FIjh0MigQQjLRGg2rJ6GqKtGhTg=/fit-in/200x150/filters:strip_icc()/pic7884933.png</thumbnail>
-		<stats minplayers="1"																	maxplayers="1"																	minplaytime="25"																	maxplaytime="40"																	playingtime="40"																	numowned="5338" >
-				<rating value="N/A">			<usersrated value="2084" />			<average value="7.42257" />
-			<bayesaverage value="6.35289" />			<stddev value="1.21194" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1731" bayesaverage="6.35289" />
-																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="924" bayesaverage="6.48834" />
-								<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="472" bayesaverage="6.51497" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-03 16:19:18" />
-	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="402283" subtype="boardgame" collid="148111007">
 	<name sortindex="1">Courtisans</name>
 		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/JK1HbIGtiVfsIbnw3Q543w__original/img/kPNCItrb8GwoIwV9R-vjczIkJR4=/0x0/filters:format(jpeg)/pic8004908.jpg</image>
@@ -3416,6 +3402,20 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-11-21 12:02:10" />
 	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="402024" subtype="boardgame" collid="148110914">
+	<name sortindex="1">Conservas</name>
+		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/ShmrX5D3QG7RqG60HoNLIA__original/img/YyReaGm9eE1CClEF5BFXBvyIxl0=/0x0/filters:format(png)/pic7884933.png</image>
+		<thumbnail>https://cf.geekdo-images.com/ShmrX5D3QG7RqG60HoNLIA__small/img/FIjh0MigQQjLRGg2rJ6GqKtGhTg=/fit-in/200x150/filters:strip_icc()/pic7884933.png</thumbnail>
+		<stats minplayers="1"																	maxplayers="1"																	minplaytime="25"																	maxplaytime="40"																	playingtime="40"																	numowned="5338" >
+				<rating value="N/A">			<usersrated value="2084" />			<average value="7.42257" />
+			<bayesaverage value="6.35289" />			<stddev value="1.21194" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1731" bayesaverage="6.35289" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="924" bayesaverage="6.48834" />
+								<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="472" bayesaverage="6.51497" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-03 15:58:25" />
+	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="389593" subtype="boardgame" collid="147266229">
 	<name sortindex="5">The Crows of Coppershell Bay</name>
 		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/_jEbuh-dutUq33TGluxwag__original/img/WdgVD-cnJGGD6uZaMQNQG9Af2qA=/0x0/filters:format(jpeg)/pic7972174.jpg</image>
@@ -3439,18 +3439,6 @@
 												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.56646" />
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-02 13:18:31" />
-	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="303835" subtype="boardgame" collid="152293021">
-	<name sortindex="1">Destinies: Bound By Fate</name>
-		<yearpublished>2020</yearpublished>			<image>https://cf.geekdo-images.com/oBZOSeIk64onU137mTVtVg__original/img/cDoLfkn5SMI3m4Ikeq_t48QWAiA=/0x0/filters:format(jpeg)/pic5269316.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/oBZOSeIk64onU137mTVtVg__small/img/EZJgCcHHxbckS0mHORHO9im5YK4=/fit-in/200x150/filters:strip_icc()/pic5269316.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="4"																	minplaytime="90"																	maxplaytime="150"																	playingtime="150"																	numowned="2799" >
-				<rating value="N/A">			<usersrated value="202" />			<average value="7.52832" />
-			<bayesaverage value="5.63938" />			<stddev value="1.60111" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.63938" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-02 13:17:53" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="373548" subtype="boardgame" collid="152293042">
 	<name sortindex="1">Destinies: Character Traits Module</name>
@@ -4593,6 +4581,19 @@ Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy i
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-02 20:31:47" />
 	<numplays>4</numplays>							</item>
+<item objecttype="thing" objectid="370210" subtype="boardgame" collid="152328980">
+	<name sortindex="1">Diatoms</name>
+		<yearpublished>2025</yearpublished>			<image>https://cf.geekdo-images.com/ZzSmYZD8Iix-QuHtSWaHbw__original/img/ubwbNAaem1IJZvcKnPyYiQhUuRU=/0x0/filters:format(png)/pic8518419.png</image>
+		<thumbnail>https://cf.geekdo-images.com/ZzSmYZD8Iix-QuHtSWaHbw__small/img/liLlPBAA9x_KvRDCJ3c0TaVTkHY=/fit-in/200x150/filters:strip_icc()/pic8518419.png</thumbnail>
+		<stats minplayers="1"																	maxplayers="4"																	minplaytime="30"																	maxplaytime="45"																	playingtime="45"																	numowned="1175" >
+				<rating value="N/A">			<usersrated value="457" />			<average value="7.54438" />
+			<bayesaverage value="5.79749" />			<stddev value="1.36247" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="4918" bayesaverage="5.79749" />
+																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="1548" bayesaverage="5.88448" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-03 16:18:15" />
+	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="463085" subtype="boardgame" collid="147266587">
 	<name sortindex="1">Dice Horde</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/RI65YpqKmDaTyDbZfsUc9Q__original/img/b0U7zPRy1KKFiXbfbONlxHlIPBM=/0x0/filters:format(jpeg)/pic9369051.jpg</image>
@@ -5218,7 +5219,7 @@ Overall: a mediocre experience for me. Nice theme and artwork, but too long, too
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="328" bayesaverage="6.6881" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-21 12:39:03" />
-	<numplays>13</numplays>							</item>
+	<numplays>15</numplays>							</item>
 <item objecttype="thing" objectid="459101" subtype="boardgame" collid="139659423">
 	<name sortindex="1">Marvel: Remix the Cosmos</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/dyYNJxW7uGLPeNk1TpN1zQ__original/img/XKeume0b9nZ_afOi6E1inVe2dhY=/0x0/filters:format(jpeg)/pic9277257.jpg</image>
@@ -6070,7 +6071,7 @@ I can&#039;t comment on the multiplayer experience, but as a solo game, I found 
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="1096" bayesaverage="6.07876" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-19 21:53:50" />
-	<numplays>2</numplays>							</item>
+	<numplays>3</numplays>							</item>
 <item objecttype="thing" objectid="401240" subtype="boardgame" collid="149227490">
 	<name sortindex="1">Vitreum</name>
 		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/pDYW2ei_vJesRjtpjqSjxA__original/img/hNsZ5DNc0iiSlicFeSK9pxwvmLU=/0x0/filters:format(jpeg)/pic7732014.jpg</image>
