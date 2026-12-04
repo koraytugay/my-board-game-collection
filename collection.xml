@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><items totalitems="474"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
+<?xml version="1.0" encoding="utf-8"?><items totalitems="475"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
 	<name sortindex="1">3 Chapters</name>
 		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__original/img/aagzL4ORPemw2xi3FL4575gKYhA=/0x0/filters:format(png)/pic8940639.png</image>
 		<thumbnail>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__small/img/bCpN5Ool_-QFKQbPlAfmIfFUdRI=/fit-in/200x150/filters:strip_icc()/pic8940639.png</thumbnail>
@@ -2898,19 +2898,6 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-03 16:19:28" />
 	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="265736" subtype="boardgame" collid="148676765">
-	<name sortindex="1">Tiny Towns</name>
-		<yearpublished>2019</yearpublished>			<image>https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__original/img/-GDAsvmQ3wkuHaZ8h9G5Gk_nvVA=/0x0/filters:format(jpeg)/pic4460401.jpg</image>
-		<thumbnail>https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg</thumbnail>
-		<stats minplayers="1"																	maxplayers="6"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="37179" >
-				<rating value="N/A">			<usersrated value="22988" />			<average value="7.16815" />
-			<bayesaverage value="6.9723" />			<stddev value="1.21125" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="543" bayesaverage="6.9723" />
-																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="133" bayesaverage="7.00996" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-19 11:48:15" />
-	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="463437" subtype="boardgame" collid="147628440">
 	<name sortindex="1">Tippi Toppi: Hoch Hinaus!</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/VOiN0V76sH39SsZGt0Js1w__original/img/GpDTxnCpNDhKtBJOAdSv36O0py0=/0x0/filters:format(jpeg)/pic9400878.jpg</image>
@@ -3416,6 +3403,19 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-03 15:58:25" />
 	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="396895" subtype="boardgame" collid="152357541">
+	<name sortindex="1">Corps of Discovery: A Game Set in the World of Manifest Destiny</name>
+		<yearpublished>2025</yearpublished>			<image>https://cf.geekdo-images.com/GbluwCXXLn2Y3MtRykBdbg__original/img/VKJ-sdVPegg-jhYiBlgVwBOVHug=/0x0/filters:format(jpeg)/pic7884208.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/GbluwCXXLn2Y3MtRykBdbg__small/img/Y6xFkP7g2AFTkJyrE9F2_EPYGtI=/fit-in/200x150/filters:strip_icc()/pic7884208.jpg</thumbnail>
+		<stats minplayers="1"																	maxplayers="4"																	minplaytime="60"																	maxplaytime="90"																	playingtime="90"																	numowned="4288" >
+				<rating value="N/A">			<usersrated value="1559" />			<average value="7.6343" />
+			<bayesaverage value="6.30444" />			<stddev value="1.34607" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="1906" bayesaverage="6.30444" />
+																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="953" bayesaverage="6.47272" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="1" wishlist="0"  preordered="0" lastmodified="2026-12-04 14:41:14" />
+	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="389593" subtype="boardgame" collid="147266229">
 	<name sortindex="5">The Crows of Coppershell Bay</name>
 		<yearpublished>2023</yearpublished>			<image>https://cf.geekdo-images.com/_jEbuh-dutUq33TGluxwag__original/img/WdgVD-cnJGGD6uZaMQNQG9Af2qA=/0x0/filters:format(jpeg)/pic7972174.jpg</image>
@@ -3777,6 +3777,19 @@
 												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="Not Ranked" />
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-24 17:15:30" />
+	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="265736" subtype="boardgame" collid="143261379">
+	<name sortindex="1">Tiny Towns</name>
+		<yearpublished>2019</yearpublished>			<image>https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__original/img/-GDAsvmQ3wkuHaZ8h9G5Gk_nvVA=/0x0/filters:format(jpeg)/pic4460401.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/aE1EoOzr530gQin8bj8QDA__small/img/AI-Ro3wLJtpyZLmCMNywOlpz0S8=/fit-in/200x150/filters:strip_icc()/pic4460401.jpg</thumbnail>
+		<stats minplayers="1"																	maxplayers="6"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="37179" >
+				<rating value="N/A">			<usersrated value="22988" />			<average value="7.16815" />
+			<bayesaverage value="6.9723" />			<stddev value="1.21125" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="543" bayesaverage="6.9723" />
+																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="133" bayesaverage="7.00996" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-04 12:17:33" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="267979" subtype="boardgame" collid="148678072">
 	<name sortindex="1">Tiwanaku</name>
@@ -4744,7 +4757,7 @@ Sorry if this sounds harsh. You may end up loving it, I just didn&#039;t enjoy i
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="53" bayesaverage="7.29376" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-19 21:38:39" />
-	<numplays>7</numplays>							</item>
+	<numplays>8</numplays>							</item>
 <item objecttype="thing" objectid="428664" subtype="boardgame" collid="142725573">
 	<name sortindex="1">Fantasy Realms: Greek Legends</name>
 		<yearpublished>2025</yearpublished>			<image>https://cf.geekdo-images.com/sz9h3Hb8uSDh1SMocGXmWA__original/img/d79kvFZFAld1WTfJ3TxPz-2J_8M=/0x0/filters:format(jpeg)/pic8428299.jpg</image>
@@ -4895,7 +4908,7 @@ Overall: a mediocre experience for me. Nice theme and artwork, but too long, too
 																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="464" bayesaverage="6.92425" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-09 20:52:14" />
-	<numplays>8</numplays>							</item>
+	<numplays>9</numplays>							</item>
 <item objecttype="thing" objectid="171273" subtype="boardgame" collid="148682949">
 	<name sortindex="1">FUSE</name>
 		<yearpublished>2015</yearpublished>			<image>https://cf.geekdo-images.com/q6V72bfqeoKi3bfThY3XfQ__original/img/WpL6_RxwhMEZJrS3Z4-DztN78l0=/0x0/filters:format(jpeg)/pic5172335.jpg</image>
@@ -5219,7 +5232,7 @@ Overall: a mediocre experience for me. Nice theme and artwork, but too long, too
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="328" bayesaverage="6.6881" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-21 12:39:03" />
-	<numplays>15</numplays>							</item>
+	<numplays>16</numplays>							</item>
 <item objecttype="thing" objectid="459101" subtype="boardgame" collid="139659423">
 	<name sortindex="1">Marvel: Remix the Cosmos</name>
 		<yearpublished>2026</yearpublished>			<image>https://cf.geekdo-images.com/dyYNJxW7uGLPeNk1TpN1zQ__original/img/XKeume0b9nZ_afOi6E1inVe2dhY=/0x0/filters:format(jpeg)/pic9277257.jpg</image>
@@ -5549,7 +5562,7 @@ I can&#039;t comment on the multiplayer experience, but as a solo game, I found 
 																<rank type="family" id="5497" name="strategygames" friendlyname="Strategy Game Rank" value="2346" bayesaverage="5.7259" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-10-24 19:45:04" />
-	<numplays>7</numplays>							</item>
+	<numplays>9</numplays>							</item>
 <item objecttype="thing" objectid="131260" subtype="boardgame" collid="137662225">
 	<name sortindex="1">Qwixx</name>
 		<yearpublished>2012</yearpublished>			<image>https://cf.geekdo-images.com/aOt-bT9nDzZdWl0dUqLy4w__original/img/BBC0kwf7JPYMxYGnsSDRaZ_BRF4=/0x0/filters:format(jpeg)/pic1950487.jpg</image>
@@ -5825,7 +5838,7 @@ I can&#039;t comment on the multiplayer experience, but as a solo game, I found 
 																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="206" bayesaverage="6.86946" />
 											</ranks>		</rating>
 			</stats>	<status own="1" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2025-10-25 13:51:59" />
-	<numplays>10</numplays>							</item>
+	<numplays>11</numplays>							</item>
 <item objecttype="thing" objectid="355737" subtype="boardgame" collid="137662283">
 	<name sortindex="1">Sweet &amp; Spicy</name>
 		<yearpublished>2022</yearpublished>			<image>https://cf.geekdo-images.com/16eiz9vR_Ddncb_DMLSUbA__original/img/ZqgPc2TrI3_NtUMAWWe_OHJeQnM=/0x0/filters:format(png)/pic6650853.png</image>
