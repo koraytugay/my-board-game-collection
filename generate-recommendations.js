@@ -231,7 +231,7 @@ async function generateRecommendations() {
         }
         for (let recIdx = 0; recIdx < recs.length; recIdx++) {
             const r = recs[recIdx];
-            const item = r.item || {};
+            const item = (r && r.item) || {}; // BGG sometimes returns null entries in recs
             const recId = String(item.id || '');
             const recName = item.name || '';
             const normRecName = normalizeTitle(recName);
