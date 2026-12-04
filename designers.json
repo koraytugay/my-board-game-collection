@@ -56,19 +56,19 @@
     ],
     "lastUpdated": "2026-10-05T16:06:35.001Z"
   },
+  "115": {
+    "name": "I'm the Boss!",
+    "designers": [
+      "Sid Sackson"
+    ],
+    "lastUpdated": "2026-12-04T23:53:54.343Z"
+  },
   "118": {
     "name": "Modern Art",
     "designers": [
       "Reiner Knizia"
     ],
     "lastUpdated": "2026-08-22T17:56:29.313Z"
-  },
-  "150": {
-    "name": "PitchCar",
-    "designers": [
-      "Jean du Poël"
-    ],
-    "lastUpdated": "2026-11-04T21:56:41.252Z"
   },
   "171": {
     "name": "Chess",
@@ -99,12 +99,19 @@
     ],
     "lastUpdated": "2026-08-22T17:56:17.330Z"
   },
-  "223": {
-    "name": "Expeditions: Around the World",
+  "199": {
+    "name": "Manhattan",
     "designers": [
-      "Wolfgang Kramer"
+      "Andreas Seyfarth"
     ],
-    "lastUpdated": "2026-10-05T16:06:48.196Z"
+    "lastUpdated": "2026-12-04T23:53:59.836Z"
+  },
+  "220": {
+    "name": "High Society",
+    "designers": [
+      "Reiner Knizia"
+    ],
+    "lastUpdated": "2026-12-04T23:53:56.590Z"
   },
   "372": {
     "name": "Schotten Totten",
@@ -119,13 +126,6 @@
       "Wolfgang Kramer"
     ],
     "lastUpdated": "2026-08-22T17:01:41.809Z"
-  },
-  "463": {
-    "name": "Magic: The Gathering",
-    "designers": [
-      "Richard Garfield"
-    ],
-    "lastUpdated": "2026-11-04T21:56:49.765Z"
   },
   "624": {
     "name": "Quoridor",
@@ -256,13 +256,6 @@
     ],
     "lastUpdated": "2026-08-22T17:01:09.220Z"
   },
-  "2653": {
-    "name": "Survive: Escape from Atlantis!",
-    "designers": [
-      "Julian Courtland-Smith"
-    ],
-    "lastUpdated": "2026-11-04T21:56:44.499Z"
-  },
   "2719": {
     "name": "Connect Four",
     "designers": [
@@ -270,6 +263,13 @@
       "Howard Wexler"
     ],
     "lastUpdated": "2026-08-22T17:00:52.317Z"
+  },
+  "2944": {
+    "name": "Halli Galli",
+    "designers": [
+      "Haim Shafir"
+    ],
+    "lastUpdated": "2026-12-04T23:54:10.345Z"
   },
   "3076": {
     "name": "Puerto Rico",
@@ -299,35 +299,12 @@
     ],
     "lastUpdated": "2026-08-22T17:55:31.559Z"
   },
-  "6887": {
-    "name": "Hearts",
-    "designers": [
-      "(Uncredited)"
-    ],
-    "lastUpdated": "2026-10-05T16:06:37.188Z"
-  },
-  "7717": {
-    "name": "Carcassonne: The Castle",
-    "designers": [
-      "Reiner Knizia",
-      "Klaus-Jürgen Wrede"
-    ],
-    "lastUpdated": "2026-10-05T16:06:48.633Z"
-  },
   "7803": {
     "name": "ONO 99",
     "designers": [
       "(Uncredited)"
     ],
     "lastUpdated": "2026-08-22T17:01:21.784Z"
-  },
-  "7866": {
-    "name": "10 Days in the USA",
-    "designers": [
-      "Alan R. Moon",
-      "Aaron Weissblum"
-    ],
-    "lastUpdated": "2026-11-04T21:56:45.798Z"
   },
   "8203": {
     "name": "Hey, That's My Fish!",
@@ -336,6 +313,14 @@
       "Alvydas Jakeliunas"
     ],
     "lastUpdated": "2026-08-22T17:55:09.780Z"
+  },
+  "8946": {
+    "name": "Da Vinci Code",
+    "designers": [
+      "Hiroaki Suzuki",
+      "Eiji Wakasugi"
+    ],
+    "lastUpdated": "2026-12-04T23:54:03.072Z"
   },
   "9209": {
     "name": "Ticket to Ride",
@@ -358,13 +343,6 @@
     ],
     "lastUpdated": "2026-11-04T21:56:38.491Z"
   },
-  "11901": {
-    "name": "Tic-Tac-Toe",
-    "designers": [
-      "(Uncredited)"
-    ],
-    "lastUpdated": "2026-09-05T18:21:37.747Z"
-  },
   "11971": {
     "name": "Cockroach Poker",
     "designers": [
@@ -378,6 +356,13 @@
       "Thorsten Gimmler"
     ],
     "lastUpdated": "2026-08-22T17:54:35.766Z"
+  },
+  "13230": {
+    "name": "Gobblers",
+    "designers": [
+      "Thierry Denoual"
+    ],
+    "lastUpdated": "2026-12-04T23:53:58.446Z"
   },
   "15512": {
     "name": "Diamant",
@@ -393,6 +378,13 @@
       "Reiner Knizia"
     ],
     "lastUpdated": "2026-08-22T17:55:11.508Z"
+  },
+  "16395": {
+    "name": "Blokus Duo",
+    "designers": [
+      "Bernard Tavitian"
+    ],
+    "lastUpdated": "2026-12-04T23:53:57.520Z"
   },
   "16747": {
     "name": "Tumblin' Dice",
@@ -439,13 +431,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:25.468Z"
   },
-  "24068": {
-    "name": "Shadow Hunters",
-    "designers": [
-      "Yasutaka Ikeda"
-    ],
-    "lastUpdated": "2026-11-04T21:56:57.901Z"
-  },
   "25314": {
     "name": "Bowling Solitaire",
     "designers": [
@@ -467,19 +452,33 @@
     ],
     "lastUpdated": "2026-08-22T17:54:33.127Z"
   },
+  "31260": {
+    "name": "Agricola",
+    "designers": [
+      "Uwe Rosenberg"
+    ],
+    "lastUpdated": "2026-12-04T23:54:07.567Z"
+  },
+  "31627": {
+    "name": "Ticket to Ride: Nordic Countries",
+    "designers": [
+      "Alan R. Moon"
+    ],
+    "lastUpdated": "2026-12-04T23:54:01.225Z"
+  },
+  "34373": {
+    "name": "Tiki Topple",
+    "designers": [
+      "Keith Meyers"
+    ],
+    "lastUpdated": "2026-12-04T23:53:43.202Z"
+  },
   "34635": {
     "name": "Stone Age",
     "designers": [
       "Bernd Brunnhofer"
     ],
     "lastUpdated": "2026-08-22T17:01:36.695Z"
-  },
-  "34819": {
-    "name": "Pengoloo",
-    "designers": [
-      "Thierry Denoual"
-    ],
-    "lastUpdated": "2026-11-04T21:56:52.966Z"
   },
   "36235": {
     "name": "The Duke",
@@ -496,13 +495,6 @@
       "Peter Sarrett"
     ],
     "lastUpdated": "2026-11-05T15:33:19.737Z"
-  },
-  "40398": {
-    "name": "Monopoly Deal Card Game",
-    "designers": [
-      "Katharine Chapman"
-    ],
-    "lastUpdated": "2026-08-22T17:55:36.951Z"
   },
   "42215": {
     "name": "Tobago",
@@ -532,12 +524,26 @@
     ],
     "lastUpdated": "2026-08-22T17:01:08.784Z"
   },
+  "56692": {
+    "name": "Parade",
+    "designers": [
+      "Naoki Homma"
+    ],
+    "lastUpdated": "2026-12-04T23:53:49.219Z"
+  },
   "63975": {
     "name": "Mountain Goats",
     "designers": [
       "Stefan Risthaus"
     ],
     "lastUpdated": "2026-08-22T17:01:17.813Z"
+  },
+  "67877": {
+    "name": "Anomia",
+    "designers": [
+      "Andrew Innes"
+    ],
+    "lastUpdated": "2026-12-04T23:54:10.815Z"
   },
   "70919": {
     "name": "Takenoko",
@@ -554,12 +560,12 @@
     ],
     "lastUpdated": "2026-08-22T17:55:18.871Z"
   },
-  "75223": {
-    "name": "Utopia Engine",
+  "73761": {
+    "name": "K2",
     "designers": [
-      "Nick Hayes"
+      "Adam Kałuża"
     ],
-    "lastUpdated": "2026-08-22T17:56:02.086Z"
+    "lastUpdated": "2026-12-04T23:53:43.667Z"
   },
   "83195": {
     "name": "Ghost Blitz",
@@ -567,6 +573,14 @@
       "Jacques Zeimet"
     ],
     "lastUpdated": "2026-10-11T01:52:05.404Z"
+  },
+  "90009": {
+    "name": "Eselsbrücke",
+    "designers": [
+      "Stefan Dorra",
+      "Ralf zur Linde"
+    ],
+    "lastUpdated": "2026-12-04T23:53:39.476Z"
   },
   "92415": {
     "name": "Skull",
@@ -590,19 +604,12 @@
     ],
     "lastUpdated": "2026-08-22T17:01:39.074Z"
   },
-  "100901": {
-    "name": "Flash Point: Fire Rescue",
+  "102794": {
+    "name": "Caverna: The Cave Farmers",
     "designers": [
-      "Kevin Lanzing"
+      "Uwe Rosenberg"
     ],
-    "lastUpdated": "2026-11-09T17:35:57.669Z"
-  },
-  "102181": {
-    "name": "In a Grove",
-    "designers": [
-      "Jun Sasaki"
-    ],
-    "lastUpdated": "2026-08-22T18:14:07.163Z"
+    "lastUpdated": "2026-12-04T23:54:08.036Z"
   },
   "103649": {
     "name": "The City",
@@ -640,13 +647,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:44.437Z"
   },
-  "119890": {
-    "name": "Agricola: All Creatures Big and Small",
-    "designers": [
-      "Uwe Rosenberg"
-    ],
-    "lastUpdated": "2026-08-22T18:14:04.078Z"
-  },
   "120580": {
     "name": "Battleship: Card Game",
     "designers": [
@@ -668,6 +668,13 @@
     ],
     "lastUpdated": "2026-11-21T15:26:40.664Z"
   },
+  "125311": {
+    "name": "Okiya",
+    "designers": [
+      "Bruno Cathala"
+    ],
+    "lastUpdated": "2026-12-04T23:54:09.881Z"
+  },
   "126163": {
     "name": "Tzolk'in: The Mayan Calendar",
     "designers": [
@@ -675,6 +682,21 @@
       "Daniele Tascini"
     ],
     "lastUpdated": "2026-08-22T17:58:45.177Z"
+  },
+  "127784": {
+    "name": "Suspend",
+    "designers": [
+      "(Uncredited)"
+    ],
+    "lastUpdated": "2026-12-04T23:54:00.297Z"
+  },
+  "128621": {
+    "name": "Viticulture",
+    "designers": [
+      "Jamey Stegmaier",
+      "Alan Stone"
+    ],
+    "lastUpdated": "2026-12-04T23:54:07.098Z"
   },
   "128664": {
     "name": "Timeline",
@@ -696,13 +718,6 @@
       "NPD Partnership Ltd. (NPD Toys)"
     ],
     "lastUpdated": "2026-09-25T12:48:41.186Z"
-  },
-  "129736": {
-    "name": "Cockroach Poker Royal",
-    "designers": [
-      "Jacques Zeimet"
-    ],
-    "lastUpdated": "2026-11-04T21:56:36.007Z"
   },
   "131260": {
     "name": "Qwixx",
@@ -732,13 +747,6 @@
     ],
     "lastUpdated": "2026-08-22T17:00:39.082Z"
   },
-  "143404": {
-    "name": "Castellion",
-    "designers": [
-      "Shadi Torbey"
-    ],
-    "lastUpdated": "2026-08-22T17:55:04.590Z"
-  },
   "143884": {
     "name": "Machi Koro",
     "designers": [
@@ -752,6 +760,21 @@
       "Luca Bellini"
     ],
     "lastUpdated": "2026-11-10T15:39:34.590Z"
+  },
+  "147151": {
+    "name": "Concept",
+    "designers": [
+      "Gaëtan Beaujannot",
+      "Alain Rivollet"
+    ],
+    "lastUpdated": "2026-12-04T23:53:42.734Z"
+  },
+  "148203": {
+    "name": "Dutch Blitz",
+    "designers": [
+      "Werner Ernst George Muller"
+    ],
+    "lastUpdated": "2026-12-04T23:53:57.980Z"
   },
   "148228": {
     "name": "Splendor",
@@ -847,6 +870,21 @@
     ],
     "lastUpdated": "2026-08-15T13:36:05.876Z"
   },
+  "158899": {
+    "name": "Colt Express",
+    "designers": [
+      "Christophe Raimbault"
+    ],
+    "lastUpdated": "2026-12-04T23:53:52.024Z"
+  },
+  "159581": {
+    "name": "Maskmen",
+    "designers": [
+      "Jun Sasaki",
+      "新澤 大樹 (Taiki Shinzawa)"
+    ],
+    "lastUpdated": "2026-12-04T23:54:11.738Z"
+  },
   "160477": {
     "name": "Onitama",
     "designers": [
@@ -927,12 +965,12 @@
     ],
     "lastUpdated": "2026-08-22T17:54:53.555Z"
   },
-  "173441": {
-    "name": "Bring Your Own Book",
+  "175117": {
+    "name": "Celestia",
     "designers": [
-      "Matthew Moore"
+      "Aaron Weissblum"
     ],
-    "lastUpdated": "2026-11-04T21:56:53.480Z"
+    "lastUpdated": "2026-12-04T23:53:40.407Z"
   },
   "176494": {
     "name": "Isle of Skye: From Chieftain to King",
@@ -965,6 +1003,13 @@
     ],
     "lastUpdated": "2026-08-22T17:54:50.808Z"
   },
+  "181345": {
+    "name": "Dr. Eureka",
+    "designers": [
+      "Roberto Fraga"
+    ],
+    "lastUpdated": "2026-12-04T23:53:44.131Z"
+  },
   "183006": {
     "name": "Qwinto",
     "designers": [
@@ -980,12 +1025,27 @@
     ],
     "lastUpdated": "2026-11-05T15:33:09.799Z"
   },
-  "188018": {
-    "name": "Nine Tiles",
+  "184921": {
+    "name": "Bunny Kingdom",
     "designers": [
-      "Jean-Claude Pellin"
+      "Richard Garfield"
     ],
-    "lastUpdated": "2026-10-05T16:06:41.047Z"
+    "lastUpdated": "2026-12-04T23:53:44.600Z"
+  },
+  "187617": {
+    "name": "Nemo's War (Second Edition)",
+    "designers": [
+      "Chris Taylor (I)",
+      "Alan Emrich"
+    ],
+    "lastUpdated": "2026-12-04T23:53:40.871Z"
+  },
+  "188465": {
+    "name": "Otrio",
+    "designers": [
+      "Brady Peterson"
+    ],
+    "lastUpdated": "2026-12-04T23:53:53.878Z"
   },
   "191095": {
     "name": "Scoundrel",
@@ -1024,13 +1084,6 @@
       "Martin Nedergaard Andersen"
     ],
     "lastUpdated": "2026-08-22T17:00:41.234Z"
-  },
-  "194594": {
-    "name": "Dice Forge",
-    "designers": [
-      "Régis Bonnessée"
-    ],
-    "lastUpdated": "2026-08-22T17:55:47.190Z"
   },
   "194626": {
     "name": "Happy Salmon",
@@ -1072,13 +1125,12 @@
     ],
     "lastUpdated": "2026-08-22T17:54:47.902Z"
   },
-  "199242": {
-    "name": "Mini Rogue: A Roguelike Microgame",
+  "200853": {
+    "name": "Habitats",
     "designers": [
-      "Paolo Di Stefano",
-      "Gabriel Gendron"
+      "Corné van Moorsel"
     ],
-    "lastUpdated": "2026-12-03T00:32:24.964Z"
+    "lastUpdated": "2026-12-04T23:53:45.061Z"
   },
   "201808": {
     "name": "Clank!: A Deck-Building Adventure",
@@ -1086,6 +1138,13 @@
       "Paul Dennen"
     ],
     "lastUpdated": "2026-08-22T17:54:36.638Z"
+  },
+  "202670": {
+    "name": "Ticket to Ride: Rails & Sails",
+    "designers": [
+      "Alan R. Moon"
+    ],
+    "lastUpdated": "2026-12-04T23:53:39.939Z"
   },
   "202723": {
     "name": "The Bogey",
@@ -1151,13 +1210,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:48.938Z"
   },
-  "207830": {
-    "name": "5-Minute Dungeon",
-    "designers": [
-      "Connor Reid"
-    ],
-    "lastUpdated": "2026-10-14T20:14:03.601Z"
-  },
   "208895": {
     "name": "New York Slice",
     "designers": [
@@ -1179,13 +1231,6 @@
       "Elan Lee"
     ],
     "lastUpdated": "2026-09-05T18:21:25.948Z"
-  },
-  "216403": {
-    "name": "Element",
-    "designers": [
-      "Mike Richie"
-    ],
-    "lastUpdated": "2026-11-04T21:57:00.910Z"
   },
   "216439": {
     "name": "Trash Pandas",
@@ -1269,6 +1314,13 @@
     ],
     "lastUpdated": "2026-08-22T17:54:37.944Z"
   },
+  "225244": {
+    "name": "Ticket to Ride: Germany",
+    "designers": [
+      "Alan R. Moon"
+    ],
+    "lastUpdated": "2026-12-04T23:54:01.688Z"
+  },
   "225694": {
     "name": "Decrypto",
     "designers": [
@@ -1306,6 +1358,13 @@
     ],
     "lastUpdated": "2026-08-22T17:00:47.772Z"
   },
+  "228570": {
+    "name": "Raging Bulls",
+    "designers": [
+      "Mark Tuck"
+    ],
+    "lastUpdated": "2026-12-04T23:54:00.759Z"
+  },
   "228855": {
     "name": "Set a Watch",
     "designers": [
@@ -1327,6 +1386,13 @@
       "John Kean"
     ],
     "lastUpdated": "2026-08-15T13:35:53.581Z"
+  },
+  "231748": {
+    "name": "Time Bomb Evolution",
+    "designers": [
+      "佐藤 雄介 (Yusuke Sato)"
+    ],
+    "lastUpdated": "2026-12-04T23:54:08.496Z"
   },
   "232832": {
     "name": "Century: Golem Edition",
@@ -1433,19 +1499,12 @@
     ],
     "lastUpdated": "2026-08-22T17:54:37.072Z"
   },
-  "248861": {
-    "name": "Metro X",
+  "247367": {
+    "name": "Air, Land, & Sea",
     "designers": [
-      "Hisashi Hayashi"
+      "Jon Perry"
     ],
-    "lastUpdated": "2026-11-05T15:33:08.887Z"
-  },
-  "251219": {
-    "name": "Istanbul: Big Box",
-    "designers": [
-      "Rüdiger Dorn"
-    ],
-    "lastUpdated": "2026-11-04T21:56:59.322Z"
+    "lastUpdated": "2026-12-04T23:53:57.054Z"
   },
   "251412": {
     "name": "On Tour",
@@ -1547,14 +1606,6 @@
     ],
     "lastUpdated": "2026-08-22T17:00:57.226Z"
   },
-  "260428": {
-    "name": "Fall of Rome",
-    "designers": [
-      "Matt Leacock",
-      "Paolo Mori"
-    ],
-    "lastUpdated": "2026-10-09T20:57:24.405Z"
-  },
   "262543": {
     "name": "Wavelength",
     "designers": [
@@ -1613,20 +1664,19 @@
     ],
     "lastUpdated": "2026-08-22T17:56:47.814Z"
   },
+  "265736": {
+    "name": "Tiny Towns",
+    "designers": [
+      "Peter McPherson"
+    ],
+    "lastUpdated": "2026-12-04T23:53:39.014Z"
+  },
   "266083": {
     "name": "L.L.A.M.A.",
     "designers": [
       "Reiner Knizia"
     ],
     "lastUpdated": "2026-08-22T17:01:11.130Z"
-  },
-  "266507": {
-    "name": "Clank! Legacy: Acquisitions Incorporated",
-    "designers": [
-      "Andy Clautice",
-      "Paul Dennen"
-    ],
-    "lastUpdated": "2026-11-04T21:56:44.947Z"
   },
   "266722": {
     "name": "Rumble Nation",
@@ -1664,13 +1714,6 @@
       "Pierluca Zizzi"
     ],
     "lastUpdated": "2026-08-22T17:01:32.579Z"
-  },
-  "269144": {
-    "name": "Hadara",
-    "designers": [
-      "Benjamin Schwer"
-    ],
-    "lastUpdated": "2026-11-21T15:26:41.120Z"
   },
   "269207": {
     "name": "The Taverns of Tiefenthal",
@@ -1741,13 +1784,6 @@
     ],
     "lastUpdated": "2026-08-15T13:36:15.384Z"
   },
-  "276498": {
-    "name": "Paris: La Cité de la Lumière",
-    "designers": [
-      "José Antonio Abascal Acebo"
-    ],
-    "lastUpdated": "2026-11-04T21:56:36.902Z"
-  },
   "277085": {
     "name": "Love Letter",
     "designers": [
@@ -1773,20 +1809,19 @@
     ],
     "lastUpdated": "2026-08-22T17:54:53.990Z"
   },
-  "279869": {
-    "name": "Nine Tiles Panic",
-    "designers": [
-      "Jens Merkl",
-      "Jean-Claude Pellin"
-    ],
-    "lastUpdated": "2026-08-22T18:14:07.602Z"
-  },
   "280191": {
     "name": "Machi Koro: The Harbor &amp; Millionaire&#039;s Row Expansions",
     "designers": [
       "Masao Suganuma"
     ],
     "lastUpdated": "2026-08-22T17:00:34.273Z"
+  },
+  "281132": {
+    "name": "Cover Your Kingdom",
+    "designers": [
+      "Jeffrey Beck"
+    ],
+    "lastUpdated": "2026-12-04T23:54:02.610Z"
   },
   "281549": {
     "name": "Beast",
@@ -1796,6 +1831,14 @@
       "Assar Pettersson"
     ],
     "lastUpdated": "2026-11-05T15:33:07.981Z"
+  },
+  "282524": {
+    "name": "Horrified",
+    "designers": [
+      "Prospero Hall",
+      "Peter Lee"
+    ],
+    "lastUpdated": "2026-12-04T23:53:52.488Z"
   },
   "283155": {
     "name": "Calico",
@@ -1827,14 +1870,6 @@
     ],
     "lastUpdated": "2026-11-04T21:56:50.212Z"
   },
-  "285894": {
-    "name": "Bravo!",
-    "designers": [
-      "Inka Brand",
-      "Markus Brand"
-    ],
-    "lastUpdated": "2026-10-05T16:06:36.749Z"
-  },
   "287322": {
     "name": "Mystic Market",
     "designers": [
@@ -1848,6 +1883,13 @@
       "Michael Kiesling"
     ],
     "lastUpdated": "2026-08-22T17:54:31.785Z"
+  },
+  "288169": {
+    "name": "The Fox in the Forest Duet",
+    "designers": [
+      "(Uncredited)"
+    ],
+    "lastUpdated": "2026-12-04T23:54:04.465Z"
   },
   "288454": {
     "name": "Gridcannon",
@@ -1871,6 +1913,13 @@
       "Kei Kajino (梶野 桂)"
     ],
     "lastUpdated": "2026-08-22T17:01:30.457Z"
+  },
+  "294702": {
+    "name": "Tenpenny Parks",
+    "designers": [
+      "Nate Linhart"
+    ],
+    "lastUpdated": "2026-12-04T23:53:45.983Z"
   },
   "295192": {
     "name": "Tinderblox",
@@ -1952,13 +2001,6 @@
     ],
     "lastUpdated": "2026-08-22T17:00:40.533Z"
   },
-  "299592": {
-    "name": "Beez",
-    "designers": [
-      "Dan Halstad"
-    ],
-    "lastUpdated": "2026-11-04T21:56:57.034Z"
-  },
   "300531": {
     "name": "Paleo",
     "designers": [
@@ -1973,14 +2015,6 @@
       "Frédéric Guérard"
     ],
     "lastUpdated": "2026-08-22T17:58:21.007Z"
-  },
-  "301255": {
-    "name": "Whistle Mountain",
-    "designers": [
-      "Scott Caputo",
-      "Luke Laurie"
-    ],
-    "lastUpdated": "2026-10-05T16:06:49.594Z"
   },
   "301767": {
     "name": "Mysterium Park",
@@ -2021,19 +2055,19 @@
     ],
     "lastUpdated": "2026-08-22T17:01:07.916Z"
   },
+  "304679": {
+    "name": "Ctrl",
+    "designers": [
+      "Julio E. Nazario"
+    ],
+    "lastUpdated": "2026-12-04T23:53:51.527Z"
+  },
   "304783": {
     "name": "Hadrian's Wall",
     "designers": [
       "Bobby Hill"
     ],
     "lastUpdated": "2026-08-22T17:54:56.183Z"
-  },
-  "305986": {
-    "name": "Sequoia",
-    "designers": [
-      "Chad DeShon"
-    ],
-    "lastUpdated": "2026-08-22T17:56:42.332Z"
   },
   "306735": {
     "name": "Under Falling Skies",
@@ -2120,13 +2154,6 @@
     ],
     "lastUpdated": "2026-08-22T18:14:15.126Z"
   },
-  "316287": {
-    "name": "Quest",
-    "designers": [
-      "Don Eskridge"
-    ],
-    "lastUpdated": "2026-11-04T21:56:49.306Z"
-  },
   "317311": {
     "name": "Switch & Signal",
     "designers": [
@@ -2195,13 +2222,6 @@
     ],
     "lastUpdated": "2026-08-22T17:56:51.605Z"
   },
-  "322010": {
-    "name": "Enchanted Plumes",
-    "designers": [
-      "Brendan Hansen"
-    ],
-    "lastUpdated": "2026-11-04T21:56:51.174Z"
-  },
   "322703": {
     "name": "Death Valley",
     "designers": [
@@ -2245,6 +2265,21 @@
     ],
     "lastUpdated": "2026-08-22T17:54:53.120Z"
   },
+  "328565": {
+    "name": "Caper: Europe",
+    "designers": [
+      "Unai Rubio"
+    ],
+    "lastUpdated": "2026-12-04T23:54:11.276Z"
+  },
+  "329465": {
+    "name": "Red Rising",
+    "designers": [
+      "Alexander Schmidt (II)",
+      "Jamey Stegmaier"
+    ],
+    "lastUpdated": "2026-12-04T23:54:03.535Z"
+  },
   "329483": {
     "name": "Clear the Dungeon",
     "designers": [
@@ -2280,6 +2315,13 @@
     ],
     "lastUpdated": "2026-08-22T17:01:50.186Z"
   },
+  "332170": {
+    "name": "Donut Shop",
+    "designers": [
+      "Jeffrey D. Allers"
+    ],
+    "lastUpdated": "2026-12-04T23:53:45.523Z"
+  },
   "332944": {
     "name": "Sobek: 2 Players",
     "designers": [
@@ -2302,20 +2344,12 @@
     ],
     "lastUpdated": "2026-08-22T17:01:03.752Z"
   },
-  "335869": {
-    "name": "A Little Wordy",
+  "336131": {
+    "name": "Halls of Hegra",
     "designers": [
-      "Ian Clayman",
-      "Matthew Inman"
+      "Petter Schanke Olsen"
     ],
-    "lastUpdated": "2026-11-04T21:56:46.793Z"
-  },
-  "336755": {
-    "name": "King of Tokyo: Monster Box",
-    "designers": [
-      "Richard Garfield"
-    ],
-    "lastUpdated": "2026-08-22T17:58:38.498Z"
+    "lastUpdated": "2026-12-04T23:54:09.420Z"
   },
   "336794": {
     "name": "Galaxy Trucker (Second Edition)",
@@ -2345,13 +2379,6 @@
     ],
     "lastUpdated": "2026-11-13T22:00:22.330Z"
   },
-  "338628": {
-    "name": "Trails",
-    "designers": [
-      "Henry Audubon"
-    ],
-    "lastUpdated": "2026-08-22T17:58:26.834Z"
-  },
   "339484": {
     "name": "Savannah Park",
     "designers": [
@@ -2368,6 +2395,15 @@
     ],
     "lastUpdated": "2026-08-22T17:54:52.680Z"
   },
+  "340420": {
+    "name": "Throw Throw Avocado",
+    "designers": [
+      "Matthew Inman",
+      "Elan Lee",
+      "Brian S. Spence"
+    ],
+    "lastUpdated": "2026-12-04T23:53:42.264Z"
+  },
   "341164": {
     "name": "Exploding Minions",
     "designers": [
@@ -2383,6 +2419,13 @@
     ],
     "lastUpdated": "2026-08-22T17:54:47.022Z"
   },
+  "341876": {
+    "name": "Taco Back Goat Cheese Pizza",
+    "designers": [
+      "Dave Campbell (II)"
+    ],
+    "lastUpdated": "2026-12-04T23:53:41.339Z"
+  },
   "342562": {
     "name": "ROVE: Results-Oriented Versatile Explorer",
     "designers": [
@@ -2390,6 +2433,13 @@
       "Milan Zivkovic"
     ],
     "lastUpdated": "2026-08-22T17:01:28.663Z"
+  },
+  "342942": {
+    "name": "Ark Nova",
+    "designers": [
+      "Mathias Wigge"
+    ],
+    "lastUpdated": "2026-12-04T23:54:04.004Z"
   },
   "343745": {
     "name": "Deckula!",
@@ -2478,20 +2528,6 @@
     ],
     "lastUpdated": "2026-08-22T17:56:22.532Z"
   },
-  "347883": {
-    "name": "Dandelions",
-    "designers": [
-      "Takashi Sakaue"
-    ],
-    "lastUpdated": "2026-08-22T18:14:09.547Z"
-  },
-  "348096": {
-    "name": "Kites",
-    "designers": [
-      "Kevin Hamano"
-    ],
-    "lastUpdated": "2026-08-22T17:57:54.487Z"
-  },
   "349463": {
     "name": "Dungeons, Dice &amp; Danger",
     "designers": [
@@ -2527,13 +2563,6 @@
       "Reiner Knizia"
     ],
     "lastUpdated": "2026-08-22T17:55:49.904Z"
-  },
-  "351605": {
-    "name": "Bohnanza: 25th Anniversary Edition",
-    "designers": [
-      "Uwe Rosenberg"
-    ],
-    "lastUpdated": "2026-11-04T21:56:58.346Z"
   },
   "352179": {
     "name": "Astro Knights",
@@ -2625,12 +2654,26 @@
     ],
     "lastUpdated": "2026-08-22T17:01:18.943Z"
   },
+  "353942": {
+    "name": "Santa's Workshop (Second Edition)",
+    "designers": [
+      "Keith Ferguson"
+    ],
+    "lastUpdated": "2026-12-04T23:53:53.415Z"
+  },
   "354934": {
     "name": "Legacy of Yu",
     "designers": [
       "Shem Phillips"
     ],
     "lastUpdated": "2026-08-15T13:36:13.021Z"
+  },
+  "355208": {
+    "name": "Q-Less",
+    "designers": [
+      "Tom Sturdevant"
+    ],
+    "lastUpdated": "2026-12-04T23:54:06.630Z"
   },
   "355737": {
     "name": "Sweet &amp; Spicy",
@@ -2662,6 +2705,13 @@
     ],
     "lastUpdated": "2026-08-22T17:58:34.487Z"
   },
+  "358080": {
+    "name": "Skyway",
+    "designers": [
+      "Wilhelm Su"
+    ],
+    "lastUpdated": "2026-12-04T23:53:56.127Z"
+  },
   "358081": {
     "name": "Loot the Loop",
     "designers": [
@@ -2675,6 +2725,14 @@
       "Ryan Laukat"
     ],
     "lastUpdated": "2026-11-28T14:30:48.947Z"
+  },
+  "358557": {
+    "name": "The Search for Lost Species",
+    "designers": [
+      "Matthew O'Malley",
+      "Ben Rosset"
+    ],
+    "lastUpdated": "2026-12-04T23:53:41.802Z"
   },
   "358816": {
     "name": "Rear Window",
@@ -2697,6 +2755,14 @@
       "Philippe Attali"
     ],
     "lastUpdated": "2026-11-28T22:32:29.196Z"
+  },
+  "359878": {
+    "name": "Splito",
+    "designers": [
+      "Romaric Galonnier",
+      "Luc Rémond"
+    ],
+    "lastUpdated": "2026-12-04T23:54:08.960Z"
   },
   "359893": {
     "name": "Sounds Fishy",
@@ -2735,27 +2801,19 @@
     ],
     "lastUpdated": "2026-11-04T21:56:52.387Z"
   },
+  "361387": {
+    "name": "Weavlings in the Wilds",
+    "designers": [
+      "Jonathan Flike"
+    ],
+    "lastUpdated": "2026-12-04T23:54:06.170Z"
+  },
   "361598": {
     "name": "At the Helm",
     "designers": [
       "Ted Heidersdorf"
     ],
     "lastUpdated": "2026-08-15T13:35:50.541Z"
-  },
-  "361788": {
-    "name": "First in Flight",
-    "designers": [
-      "Matthew O'Malley",
-      "Ben Rosset"
-    ],
-    "lastUpdated": "2026-08-22T17:55:41.047Z"
-  },
-  "361850": {
-    "name": "Nimalia",
-    "designers": [
-      "William Liévin"
-    ],
-    "lastUpdated": "2026-11-04T21:56:35.073Z"
   },
   "362020": {
     "name": "Cosmoctopus",
@@ -2814,6 +2872,14 @@
     ],
     "lastUpdated": "2026-08-22T17:55:10.345Z"
   },
+  "366456": {
+    "name": "My Shelfie",
+    "designers": [
+      "Matthew Dunstan",
+      "Phil Walker-Harding"
+    ],
+    "lastUpdated": "2026-12-04T23:53:50.605Z"
+  },
   "367059": {
     "name": "Unsurmountable: Expansion Collection",
     "designers": [
@@ -2859,20 +2925,12 @@
     ],
     "lastUpdated": "2026-08-22T17:56:43.345Z"
   },
-  "368432": {
-    "name": "The Fox Experiment",
+  "368517": {
+    "name": "Dice Manor",
     "designers": [
-      "Jeff Fraser",
-      "Elizabeth Hargrave"
+      "Garrett Herdter"
     ],
-    "lastUpdated": "2026-08-22T17:55:58.251Z"
-  },
-  "370164": {
-    "name": "Fun Facts",
-    "designers": [
-      "Kasper Lapp"
-    ],
-    "lastUpdated": "2026-08-22T18:14:01.812Z"
+    "lastUpdated": "2026-12-04T23:53:52.949Z"
   },
   "370193": {
     "name": "Roll to the Top: Journeys",
@@ -2903,12 +2961,12 @@
     ],
     "lastUpdated": "2026-08-22T17:54:51.798Z"
   },
-  "371535": {
-    "name": "Chicken!",
+  "371140": {
+    "name": "Ticket to Ride: Northern Lights",
     "designers": [
-      "Scott Almes"
+      "Alan R. Moon"
     ],
-    "lastUpdated": "2026-11-04T21:57:01.802Z"
+    "lastUpdated": "2026-12-04T23:53:46.907Z"
   },
   "372559": {
     "name": "Spots",
@@ -2953,13 +3011,6 @@
       "ましう (Mashiu)"
     ],
     "lastUpdated": "2026-08-22T17:00:43.314Z"
-  },
-  "373828": {
-    "name": "Galdor's Grip",
-    "designers": [
-      "Gregg Jewell"
-    ],
-    "lastUpdated": "2026-10-05T16:06:46.169Z"
   },
   "374145": {
     "name": "Dungeon Pages: Core Set",
@@ -3012,13 +3063,6 @@
       "Nao Shimamura (シマムラナオ)"
     ],
     "lastUpdated": "2026-08-22T17:55:59.150Z"
-  },
-  "377449": {
-    "name": "Chomp",
-    "designers": [
-      "Clarence Simpson"
-    ],
-    "lastUpdated": "2026-08-22T17:58:43.131Z"
   },
   "377470": {
     "name": "Sail",
@@ -3098,12 +3142,12 @@
     ],
     "lastUpdated": "2026-08-15T13:36:37.853Z"
   },
-  "385331": {
-    "name": "Creature Caravan",
+  "385582": {
+    "name": "Dead Center",
     "designers": [
-      "Ryan Laukat"
+      "Wilhelm Su"
     ],
-    "lastUpdated": "2026-08-22T17:58:43.573Z"
+    "lastUpdated": "2026-12-04T23:53:54.961Z"
   },
   "387378": {
     "name": "MLEM: Space Agency",
@@ -3147,13 +3191,6 @@
     ],
     "lastUpdated": "2026-08-22T17:55:19.744Z"
   },
-  "391886": {
-    "name": "Canopy: Evergreen",
-    "designers": [
-      "Tim Eisner"
-    ],
-    "lastUpdated": "2026-08-22T17:58:24.897Z"
-  },
   "392023": {
     "name": "Mycelia",
     "designers": [
@@ -3185,14 +3222,6 @@
     ],
     "lastUpdated": "2026-08-22T17:00:44.812Z"
   },
-  "394325": {
-    "name": "Fruitoplay",
-    "designers": [
-      "Romaric Galonnier",
-      "Luc Rémond"
-    ],
-    "lastUpdated": "2026-11-04T21:56:59.834Z"
-  },
   "394889": {
     "name": "Snailed It!",
     "designers": [
@@ -3223,13 +3252,6 @@
     ],
     "lastUpdated": "2026-09-05T18:21:25.080Z"
   },
-  "396542": {
-    "name": "The Same Game",
-    "designers": [
-      "Wolfgang Warsch"
-    ],
-    "lastUpdated": "2026-11-04T21:57:00.339Z"
-  },
   "396545": {
     "name": "Sea Salt &amp; Paper: Extra Salt",
     "designers": [
@@ -3259,6 +3281,14 @@
       "Kasper Lapp"
     ],
     "lastUpdated": "2026-08-22T17:00:30.452Z"
+  },
+  "396895": {
+    "name": "Corps of Discovery: A Game Set in the World of Manifest Destiny",
+    "designers": [
+      "Jay Cormier",
+      "Sen-Foong Lim"
+    ],
+    "lastUpdated": "2026-12-04T23:53:38.548Z"
   },
   "397931": {
     "name": "Deep Regrets",
@@ -3407,13 +3437,6 @@
     ],
     "lastUpdated": "2026-08-22T17:01:19.659Z"
   },
-  "403221": {
-    "name": "Ticket to Ride: Paris",
-    "designers": [
-      "Alan R. Moon"
-    ],
-    "lastUpdated": "2026-08-22T17:58:15.316Z"
-  },
   "404538": {
     "name": "Kinfire Delve: Scorn's Stockade",
     "designers": [
@@ -3466,6 +3489,13 @@
     ],
     "lastUpdated": "2026-08-30T00:20:39.768Z"
   },
+  "406652": {
+    "name": "Compile: Main 1",
+    "designers": [
+      "Michael Yang"
+    ],
+    "lastUpdated": "2026-12-04T23:53:58.909Z"
+  },
   "406660": {
     "name": "Seaside",
     "designers": [
@@ -3488,13 +3518,6 @@
       "Gary Kim"
     ],
     "lastUpdated": "2026-08-22T17:55:27.656Z"
-  },
-  "407233": {
-    "name": "Tenby",
-    "designers": [
-      "Benjie Talbott"
-    ],
-    "lastUpdated": "2026-08-22T17:58:25.487Z"
   },
   "407805": {
     "name": "Caution Signs",
@@ -3548,20 +3571,6 @@
       "Scott Almes"
     ],
     "lastUpdated": "2026-08-22T17:55:20.204Z"
-  },
-  "408840": {
-    "name": "Glass Garden",
-    "designers": [
-      "Roshni Patel"
-    ],
-    "lastUpdated": "2026-08-22T17:56:01.576Z"
-  },
-  "409581": {
-    "name": "Rivages",
-    "designers": [
-      "Joachim Thôme"
-    ],
-    "lastUpdated": "2026-08-22T17:55:38.869Z"
   },
   "410238": {
     "name": "Logic & Lore",
@@ -3653,19 +3662,12 @@
     ],
     "lastUpdated": "2026-08-22T17:01:16.287Z"
   },
-  "414174": {
-    "name": "Big Sur",
+  "413364": {
+    "name": "Bottle Imp",
     "designers": [
-      "Mondo Davis"
+      "Günter Cornett"
     ],
-    "lastUpdated": "2026-11-04T21:56:36.452Z"
-  },
-  "414302": {
-    "name": "Xylotar",
-    "designers": [
-      "Christopher Wray"
-    ],
-    "lastUpdated": "2026-08-22T17:58:00.858Z"
+    "lastUpdated": "2026-12-04T23:53:55.420Z"
   },
   "414317": {
     "name": "Harmonies",
@@ -3674,19 +3676,19 @@
     ],
     "lastUpdated": "2026-08-22T17:01:07.321Z"
   },
-  "414349": {
-    "name": "Bebop",
-    "designers": [
-      "Robert Hovakimyan"
-    ],
-    "lastUpdated": "2026-11-29T22:44:35.707Z"
-  },
   "414864": {
     "name": "Phanerozoic",
     "designers": [
       "Pepijn van Loon"
     ],
     "lastUpdated": "2026-08-22T17:01:23.495Z"
+  },
+  "415054": {
+    "name": "Piña Coladice",
+    "designers": [
+      "Yann Dupont"
+    ],
+    "lastUpdated": "2026-12-04T23:53:48.294Z"
   },
   "415090": {
     "name": "Rainbow",
@@ -3776,6 +3778,14 @@
     ],
     "lastUpdated": "2026-08-22T17:55:30.677Z"
   },
+  "419130": {
+    "name": "Hutan: Life in the Rainforest",
+    "designers": [
+      "Asger Aleksandrov Granerud",
+      "Daniel Skjold Pedersen"
+    ],
+    "lastUpdated": "2026-12-04T23:53:47.370Z"
+  },
   "419195": {
     "name": "Fishing",
     "designers": [
@@ -3832,6 +3842,13 @@
     ],
     "lastUpdated": "2026-11-30T04:19:48.602Z"
   },
+  "421630": {
+    "name": "Moose Match Mayhem",
+    "designers": [
+      "Dave Campbell (II)"
+    ],
+    "lastUpdated": "2026-12-04T23:53:50.140Z"
+  },
   "422019": {
     "name": "Duck & Cover",
     "designers": [
@@ -3860,14 +3877,6 @@
       "John D. Clair"
     ],
     "lastUpdated": "2026-09-05T18:21:50.578Z"
-  },
-  "423648": {
-    "name": "Naishi",
-    "designers": [
-      "Mathieu Bieri",
-      "Alex Fortineau"
-    ],
-    "lastUpdated": "2026-08-22T17:58:24.457Z"
   },
   "424152": {
     "name": "Orapa Mine",
@@ -3899,19 +3908,19 @@
     ],
     "lastUpdated": "2026-08-22T17:00:39.518Z"
   },
-  "424816": {
-    "name": "Jungo",
-    "designers": [
-      "荒尾 俊樹 (Toshiki Arao)"
-    ],
-    "lastUpdated": "2026-08-31T00:38:21.496Z"
-  },
   "424981": {
     "name": "Eternal Decks",
     "designers": [
       "Hiroken"
     ],
     "lastUpdated": "2026-11-28T22:32:27.537Z"
+  },
+  "425428": {
+    "name": "Survive The Island",
+    "designers": [
+      "Julian Courtland-Smith"
+    ],
+    "lastUpdated": "2026-12-04T23:53:51.067Z"
   },
   "425532": {
     "name": "Otter",
@@ -4022,12 +4031,12 @@
     ],
     "lastUpdated": "2026-08-22T17:57:55.367Z"
   },
-  "431290": {
-    "name": "LINKX",
+  "430856": {
+    "name": "Gachapon Trick",
     "designers": [
-      "Robert E. C. Coleman"
+      "Daniel Newman"
     ],
-    "lastUpdated": "2026-11-04T21:56:55.616Z"
+    "lastUpdated": "2026-12-04T23:54:05.385Z"
   },
   "431566": {
     "name": "Chronicles of Civilization",
@@ -4060,13 +4069,6 @@
     ],
     "lastUpdated": "2026-10-29T21:10:59.034Z"
   },
-  "433205": {
-    "name": "Torchlit",
-    "designers": [
-      "David Spalinski"
-    ],
-    "lastUpdated": "2026-10-05T16:06:32.808Z"
-  },
   "434654": {
     "name": "Toy Battle",
     "designers": [
@@ -4083,6 +4085,14 @@
     ],
     "lastUpdated": "2026-08-22T17:55:33.949Z"
   },
+  "434860": {
+    "name": "Dionysia",
+    "designers": [
+      "Franco De Joya",
+      "Joebyn Sewell"
+    ],
+    "lastUpdated": "2026-12-04T23:53:46.444Z"
+  },
   "434862": {
     "name": "Embers",
     "designers": [
@@ -4096,6 +4106,14 @@
       "Scott Almes"
     ],
     "lastUpdated": "2026-11-04T21:56:39.468Z"
+  },
+  "434906": {
+    "name": "Tag Team",
+    "designers": [
+      "Gricha German",
+      "Corentin Lebrat"
+    ],
+    "lastUpdated": "2026-12-04T23:53:48.756Z"
   },
   "435330": {
     "name": "Pondscape",
@@ -4189,6 +4207,14 @@
       "Carter Scott"
     ],
     "lastUpdated": "2026-11-05T15:33:20.439Z"
+  },
+  "439742": {
+    "name": "Dewan",
+    "designers": [
+      "Johannes Goupy",
+      "Yoann Levet"
+    ],
+    "lastUpdated": "2026-12-04T23:53:49.680Z"
   },
   "439803": {
     "name": "L'oaf",
@@ -4302,13 +4328,6 @@
     ],
     "lastUpdated": "2026-08-22T17:56:01.076Z"
   },
-  "447002": {
-    "name": "Sanibel",
-    "designers": [
-      "Elizabeth Hargrave"
-    ],
-    "lastUpdated": "2026-11-04T21:56:50.658Z"
-  },
   "447174": {
     "name": "A Wild Venture",
     "designers": [
@@ -4324,13 +4343,6 @@
     ],
     "lastUpdated": "2026-08-22T17:00:28.243Z"
   },
-  "447575": {
-    "name": "Spirits of the Wild: Awakening",
-    "designers": [
-      "Nick Hayes"
-    ],
-    "lastUpdated": "2026-11-04T21:56:40.806Z"
-  },
   "447583": {
     "name": "Viva Catrina",
     "designers": [
@@ -4339,12 +4351,26 @@
     ],
     "lastUpdated": "2026-11-04T21:57:02.246Z"
   },
+  "447707": {
+    "name": "3 Witches",
+    "designers": [
+      "Corey Young"
+    ],
+    "lastUpdated": "2026-12-04T23:53:59.371Z"
+  },
   "447952": {
     "name": "The Siege of Shaddis Horne",
     "designers": [
       "Paul Stapleton"
     ],
     "lastUpdated": "2026-08-15T13:36:29.986Z"
+  },
+  "448116": {
+    "name": "Borealis: Arctic Expeditions",
+    "designers": [
+      "Dariusz Mindur"
+    ],
+    "lastUpdated": "2026-12-04T23:54:02.150Z"
   },
   "448271": {
     "name": "The Lord of the Rings: The Two Towers – Trick-Taking Game",
@@ -4368,6 +4394,14 @@
     ],
     "lastUpdated": "2026-08-20T11:52:21.817Z"
   },
+  "448756": {
+    "name": "Oh My Socks!",
+    "designers": [
+      "Antoine Bauza",
+      "Théo Rivière"
+    ],
+    "lastUpdated": "2026-12-04T23:53:47.832Z"
+  },
   "449185": {
     "name": "FlipToons",
     "designers": [
@@ -4382,6 +4416,14 @@
       "Hep Sosing"
     ],
     "lastUpdated": "2026-10-24T18:51:03.781Z"
+  },
+  "449974": {
+    "name": "Space Lab",
+    "designers": [
+      "Johannes Goupy",
+      "Corentin Lebrat"
+    ],
+    "lastUpdated": "2026-12-04T23:54:04.925Z"
   },
   "450281": {
     "name": "Insurrection",
@@ -4519,14 +4561,6 @@
     ],
     "lastUpdated": "2026-08-22T17:01:15.010Z"
   },
-  "462464": {
-    "name": "First Giants",
-    "designers": [
-      "Matthew Dunstan",
-      "Brett J. Gilbert"
-    ],
-    "lastUpdated": "2026-10-05T16:06:33.685Z"
-  },
   "463085": {
     "name": "Dice Horde",
     "designers": [
@@ -4562,22 +4596,6 @@
       "Cameron Reid"
     ],
     "lastUpdated": "2026-11-05T15:33:10.245Z"
-  },
-  "463717": {
-    "name": "The Happiest Cat in the World",
-    "designers": [
-      "Olivier Cipière",
-      "Oussama Khelifati"
-    ],
-    "lastUpdated": "2026-11-04T21:56:51.896Z"
-  },
-  "464056": {
-    "name": "Spooky Tower",
-    "designers": [
-      "Jonathan Favre-Godal",
-      "Corentin Lebrat"
-    ],
-    "lastUpdated": "2026-10-05T16:06:35.438Z"
   },
   "464164": {
     "name": "BYTE:SHIFT",

@@ -60,6 +60,13 @@
     ],
     "lastUpdated": "2026-10-05T16:07:02.984Z"
   },
+  "115": {
+    "name": "I'm the Boss!",
+    "bestAt": [
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:24.842Z"
+  },
   "118": {
     "name": "Modern Art",
     "bestAt": [
@@ -67,14 +74,6 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:05:32.126Z"
-  },
-  "150": {
-    "name": "PitchCar",
-    "bestAt": [
-      "5",
-      "6"
-    ],
-    "lastUpdated": "2026-11-04T21:57:18.596Z"
   },
   "171": {
     "name": "Chess",
@@ -104,13 +103,20 @@
     ],
     "lastUpdated": "2026-09-03T03:04:59.637Z"
   },
-  "223": {
-    "name": "Expeditions: Around the World",
+  "199": {
+    "name": "Manhattan",
     "bestAt": [
-      "3",
       "4"
     ],
-    "lastUpdated": "2026-10-05T16:07:13.403Z"
+    "lastUpdated": "2026-12-04T23:54:29.050Z"
+  },
+  "220": {
+    "name": "High Society",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-04T23:54:26.435Z"
   },
   "372": {
     "name": "Schotten Totten",
@@ -126,13 +132,6 @@
       "6"
     ],
     "lastUpdated": "2026-09-03T03:01:38.116Z"
-  },
-  "463": {
-    "name": "Magic: The Gathering",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-04T21:57:24.323Z"
   },
   "624": {
     "name": "Quoridor",
@@ -266,19 +265,20 @@
     ],
     "lastUpdated": "2026-09-03T03:01:16.404Z"
   },
-  "2653": {
-    "name": "Survive: Escape from Atlantis!",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:20.565Z"
-  },
   "2719": {
     "name": "Connect Four",
     "bestAt": [
       "2"
     ],
     "lastUpdated": "2026-09-03T03:01:06.940Z"
+  },
+  "2944": {
+    "name": "Halli Galli",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-04T23:54:37.180Z"
   },
   "3076": {
     "name": "Puerto Rico",
@@ -308,20 +308,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:47.738Z"
   },
-  "6887": {
-    "name": "Hearts",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-10-05T16:07:04.710Z"
-  },
-  "7717": {
-    "name": "Carcassonne: The Castle",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-10-05T16:07:13.704Z"
-  },
   "7803": {
     "name": "ONO 99",
     "bestAt": [
@@ -330,19 +316,19 @@
     ],
     "lastUpdated": "2026-09-03T03:01:24.617Z"
   },
-  "7866": {
-    "name": "10 Days in the USA",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-04T21:57:21.270Z"
-  },
   "8203": {
     "name": "Hey, That's My Fish!",
     "bestAt": [
       "3"
     ],
     "lastUpdated": "2026-09-03T03:04:34.927Z"
+  },
+  "8946": {
+    "name": "Da Vinci Code",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:31.561Z"
   },
   "9209": {
     "name": "Ticket to Ride",
@@ -366,13 +352,6 @@
     ],
     "lastUpdated": "2026-11-04T21:57:16.170Z"
   },
-  "11901": {
-    "name": "Tic-Tac-Toe",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-05T18:22:09.836Z"
-  },
   "11971": {
     "name": "Cockroach Poker",
     "bestAt": [
@@ -387,6 +366,13 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:04:07.722Z"
+  },
+  "13230": {
+    "name": "Gobblers",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:28.033Z"
   },
   "15512": {
     "name": "Diamant",
@@ -404,6 +390,13 @@
       "4"
     ],
     "lastUpdated": "2026-09-03T03:04:36.059Z"
+  },
+  "16395": {
+    "name": "Blokus Duo",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:27.107Z"
   },
   "16747": {
     "name": "Tumblin' Dice",
@@ -451,14 +444,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:44.826Z"
   },
-  "24068": {
-    "name": "Shadow Hunters",
-    "bestAt": [
-      "7",
-      "8"
-    ],
-    "lastUpdated": "2026-11-04T21:57:29.642Z"
-  },
   "25314": {
     "name": "Bowling Solitaire",
     "bestAt": [
@@ -480,20 +465,34 @@
     ],
     "lastUpdated": "2026-09-03T03:04:05.013Z"
   },
+  "31260": {
+    "name": "Agricola",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:35.113Z"
+  },
+  "31627": {
+    "name": "Ticket to Ride: Nordic Countries",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:30.150Z"
+  },
+  "34373": {
+    "name": "Tiki Topple",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:15.965Z"
+  },
   "34635": {
     "name": "Stone Age",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-09-03T03:01:35.895Z"
-  },
-  "34819": {
-    "name": "Pengoloo",
-    "bestAt": [
-      "2",
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:26.407Z"
   },
   "36235": {
     "name": "The Duke",
@@ -508,13 +507,6 @@
       "6"
     ],
     "lastUpdated": "2026-11-05T15:33:33.725Z"
-  },
-  "40398": {
-    "name": "Monopoly Deal Card Game",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-09-03T03:04:51.151Z"
   },
   "42215": {
     "name": "Tobago",
@@ -544,12 +536,27 @@
     ],
     "lastUpdated": "2026-09-03T03:01:15.941Z"
   },
+  "56692": {
+    "name": "Parade",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:20.832Z"
+  },
   "63975": {
     "name": "Mountain Goats",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-09-03T03:01:21.595Z"
+  },
+  "67877": {
+    "name": "Anomia",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:37.540Z"
   },
   "70919": {
     "name": "Takenoko",
@@ -565,12 +572,13 @@
     ],
     "lastUpdated": "2026-09-03T03:04:40.928Z"
   },
-  "75223": {
-    "name": "Utopia Engine",
+  "73761": {
+    "name": "K2",
     "bestAt": [
-      "Solo"
+      "3",
+      "4"
     ],
-    "lastUpdated": "2026-09-03T03:05:09.490Z"
+    "lastUpdated": "2026-12-04T23:54:16.278Z"
   },
   "83195": {
     "name": "Ghost Blitz",
@@ -579,6 +587,13 @@
       "5"
     ],
     "lastUpdated": "2026-10-11T01:52:05.968Z"
+  },
+  "90009": {
+    "name": "Eselsbrücke",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:13.059Z"
   },
   "92415": {
     "name": "Skull",
@@ -604,20 +619,12 @@
     ],
     "lastUpdated": "2026-09-03T03:01:37.399Z"
   },
-  "100901": {
-    "name": "Flash Point: Fire Rescue",
+  "102794": {
+    "name": "Caverna: The Cave Farmers",
     "bestAt": [
       "4"
     ],
-    "lastUpdated": "2026-11-09T17:35:58.172Z"
-  },
-  "102181": {
-    "name": "In a Grove",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-09-03T03:06:40.982Z"
+    "lastUpdated": "2026-12-04T23:54:35.423Z"
   },
   "103649": {
     "name": "The City",
@@ -656,13 +663,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:57.877Z"
   },
-  "119890": {
-    "name": "Agricola: All Creatures Big and Small",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-03T03:06:38.655Z"
-  },
   "120580": {
     "name": "Battleship: Card Game",
     "bestAt": [
@@ -684,12 +684,35 @@
     ],
     "lastUpdated": "2026-11-21T15:26:42.524Z"
   },
+  "125311": {
+    "name": "Okiya",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:36.776Z"
+  },
   "126163": {
     "name": "Tzolk'in: The Mayan Calendar",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-09-03T03:06:26.349Z"
+  },
+  "127784": {
+    "name": "Suspend",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:29.403Z"
+  },
+  "128621": {
+    "name": "Viticulture",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:34.731Z"
   },
   "128664": {
     "name": "Timeline",
@@ -714,14 +737,6 @@
       "6"
     ],
     "lastUpdated": "2026-09-25T12:48:44.860Z"
-  },
-  "129736": {
-    "name": "Cockroach Poker Royal",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-11-04T21:57:14.714Z"
   },
   "131260": {
     "name": "Qwixx",
@@ -752,13 +767,6 @@
     ],
     "lastUpdated": "2026-09-03T03:00:59.419Z"
   },
-  "143404": {
-    "name": "Castellion",
-    "bestAt": [
-      "Solo"
-    ],
-    "lastUpdated": "2026-09-03T03:06:28.113Z"
-  },
   "143884": {
     "name": "Machi Koro",
     "bestAt": [
@@ -773,6 +781,20 @@
       "5"
     ],
     "lastUpdated": "2026-11-10T15:39:35.096Z"
+  },
+  "147151": {
+    "name": "Concept",
+    "bestAt": [
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:15.654Z"
+  },
+  "148203": {
+    "name": "Dutch Blitz",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:27.418Z"
   },
   "148228": {
     "name": "Splendor",
@@ -868,6 +890,21 @@
     ],
     "lastUpdated": "2026-09-03T03:03:29.522Z"
   },
+  "158899": {
+    "name": "Colt Express",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:23.043Z"
+  },
+  "159581": {
+    "name": "Maskmen",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:38.162Z"
+  },
   "160477": {
     "name": "Onitama",
     "bestAt": [
@@ -946,13 +983,13 @@
     ],
     "lastUpdated": "2026-09-03T03:04:22.933Z"
   },
-  "173441": {
-    "name": "Bring Your Own Book",
+  "175117": {
+    "name": "Celestia",
     "bestAt": [
       "5",
       "6"
     ],
-    "lastUpdated": "2026-11-04T21:57:26.934Z"
+    "lastUpdated": "2026-12-04T23:54:13.739Z"
   },
   "176494": {
     "name": "Isle of Skye: From Chieftain to King",
@@ -984,6 +1021,14 @@
     ],
     "lastUpdated": "2026-09-03T03:04:20.263Z"
   },
+  "181345": {
+    "name": "Dr. Eureka",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:16.590Z"
+  },
   "183006": {
     "name": "Qwinto",
     "bestAt": [
@@ -999,12 +1044,27 @@
     ],
     "lastUpdated": "2026-11-05T15:33:26.000Z"
   },
-  "188018": {
-    "name": "Nine Tiles",
+  "184921": {
+    "name": "Bunny Kingdom",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:17.063Z"
+  },
+  "187617": {
+    "name": "Nemo's War (Second Edition)",
+    "bestAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-04T23:54:14.051Z"
+  },
+  "188465": {
+    "name": "Otrio",
     "bestAt": [
       "4"
     ],
-    "lastUpdated": "2026-10-05T16:07:07.508Z"
+    "lastUpdated": "2026-12-04T23:54:24.532Z"
   },
   "191095": {
     "name": "Scoundrel",
@@ -1040,13 +1100,6 @@
       "2"
     ],
     "lastUpdated": "2026-09-03T03:01:00.803Z"
-  },
-  "194594": {
-    "name": "Dice Forge",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-09-03T03:05:00.261Z"
   },
   "194626": {
     "name": "Happy Salmon",
@@ -1086,12 +1139,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:18.697Z"
   },
-  "199242": {
-    "name": "Mini Rogue: A Roguelike Microgame",
+  "200853": {
+    "name": "Habitats",
     "bestAt": [
-      "Solo"
+      "3"
     ],
-    "lastUpdated": "2026-12-03T00:32:28.592Z"
+    "lastUpdated": "2026-12-04T23:54:17.487Z"
   },
   "201808": {
     "name": "Clank!: A Deck-Building Adventure",
@@ -1099,6 +1152,13 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:04:08.551Z"
+  },
+  "202670": {
+    "name": "Ticket to Ride: Rails & Sails",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:13.428Z"
   },
   "202723": {
     "name": "The Bogey",
@@ -1166,14 +1226,6 @@
     ],
     "lastUpdated": "2026-09-03T03:05:01.830Z"
   },
-  "207830": {
-    "name": "5-Minute Dungeon",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-10-14T20:14:05.816Z"
-  },
   "208895": {
     "name": "New York Slice",
     "bestAt": [
@@ -1195,14 +1247,6 @@
       "4"
     ],
     "lastUpdated": "2026-09-05T18:22:01.973Z"
-  },
-  "216403": {
-    "name": "Element",
-    "bestAt": [
-      "2",
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:32.046Z"
   },
   "216439": {
     "name": "Trash Pandas",
@@ -1286,6 +1330,13 @@
     ],
     "lastUpdated": "2026-09-03T03:04:10.242Z"
   },
+  "225244": {
+    "name": "Ticket to Ride: Germany",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:30.460Z"
+  },
   "225694": {
     "name": "Decrypto",
     "bestAt": [
@@ -1323,6 +1374,13 @@
     ],
     "lastUpdated": "2026-09-03T03:01:05.333Z"
   },
+  "228570": {
+    "name": "Raging Bulls",
+    "bestAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-04T23:54:29.839Z"
+  },
   "228855": {
     "name": "Set a Watch",
     "bestAt": [
@@ -1343,6 +1401,13 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:25.720Z"
+  },
+  "231748": {
+    "name": "Time Bomb Evolution",
+    "bestAt": [
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:35.778Z"
   },
   "232832": {
     "name": "Century: Golem Edition",
@@ -1447,20 +1512,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:08.899Z"
   },
-  "248861": {
-    "name": "Metro X",
+  "247367": {
+    "name": "Air, Land, & Sea",
     "bestAt": [
-      "Solo",
       "2"
     ],
-    "lastUpdated": "2026-11-05T15:33:25.167Z"
-  },
-  "251219": {
-    "name": "Istanbul: Big Box",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:30.522Z"
+    "lastUpdated": "2026-12-04T23:54:26.745Z"
   },
   "251412": {
     "name": "On Tour",
@@ -1560,13 +1617,6 @@
     ],
     "lastUpdated": "2026-09-03T03:01:09.802Z"
   },
-  "260428": {
-    "name": "Fall of Rome",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-10-09T20:57:26.263Z"
-  },
   "262543": {
     "name": "Wavelength",
     "bestAt": [
@@ -1618,6 +1668,13 @@
     ],
     "lastUpdated": "2026-09-03T03:05:44.362Z"
   },
+  "265736": {
+    "name": "Tiny Towns",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:12.697Z"
+  },
   "266083": {
     "name": "L.L.A.M.A.",
     "bestAt": [
@@ -1625,13 +1682,6 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:01:17.619Z"
-  },
-  "266507": {
-    "name": "Clank! Legacy: Acquisitions Incorporated",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:20.915Z"
   },
   "266722": {
     "name": "Rumble Nation",
@@ -1669,14 +1719,6 @@
       "4"
     ],
     "lastUpdated": "2026-09-03T03:01:32.557Z"
-  },
-  "269144": {
-    "name": "Hadara",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-11-21T15:26:42.866Z"
   },
   "269207": {
     "name": "The Taverns of Tiefenthal",
@@ -1747,13 +1789,6 @@
     ],
     "lastUpdated": "2026-09-03T03:03:34.277Z"
   },
-  "276498": {
-    "name": "Paris: La Cité de la Lumière",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-04T21:57:15.407Z"
-  },
   "277085": {
     "name": "Love Letter",
     "bestAt": [
@@ -1776,14 +1811,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:23.218Z"
   },
-  "279869": {
-    "name": "Nine Tiles Panic",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-09-03T03:06:41.338Z"
-  },
   "280191": {
     "name": "Machi Koro: The Harbor &amp; Millionaire&#039;s Row Expansions",
     "bestAt": [
@@ -1792,12 +1819,26 @@
     ],
     "lastUpdated": "2026-09-03T03:03:42.796Z"
   },
+  "281132": {
+    "name": "Cover Your Kingdom",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:31.210Z"
+  },
   "281549": {
     "name": "Beast",
     "bestAt": [
       "3"
     ],
     "lastUpdated": "2026-11-05T15:33:24.538Z"
+  },
+  "282524": {
+    "name": "Horrified",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:23.356Z"
   },
   "283155": {
     "name": "Calico",
@@ -1830,13 +1871,6 @@
     ],
     "lastUpdated": "2026-11-04T21:57:24.658Z"
   },
-  "285894": {
-    "name": "Bravo!",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-10-05T16:07:04.409Z"
-  },
   "287322": {
     "name": "Mystic Market",
     "bestAt": [
@@ -1851,6 +1885,13 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:04:04.344Z"
+  },
+  "288169": {
+    "name": "The Fox in the Forest Duet",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:32.565Z"
   },
   "288454": {
     "name": "Gridcannon",
@@ -1873,6 +1914,13 @@
       "4"
     ],
     "lastUpdated": "2026-09-03T03:01:31.281Z"
+  },
+  "294702": {
+    "name": "Tenpenny Parks",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:18.203Z"
   },
   "295192": {
     "name": "Tinderblox",
@@ -1955,13 +2003,6 @@
     ],
     "lastUpdated": "2026-09-03T03:01:00.442Z"
   },
-  "299592": {
-    "name": "Beez",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-04T21:57:29.276Z"
-  },
   "300531": {
     "name": "Paleo",
     "bestAt": [
@@ -1976,13 +2017,6 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:06:11.434Z"
-  },
-  "301255": {
-    "name": "Whistle Mountain",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-10-05T16:07:14.006Z"
   },
   "301767": {
     "name": "Mysterium Park",
@@ -2020,20 +2054,19 @@
     ],
     "lastUpdated": "2026-09-03T03:01:15.299Z"
   },
+  "304679": {
+    "name": "Ctrl",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:22.732Z"
+  },
   "304783": {
     "name": "Hadrian&#039;s Wall",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:31.463Z"
-  },
-  "305986": {
-    "name": "Sequoia",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-09-03T03:05:40.127Z"
   },
   "306735": {
     "name": "Under Falling Skies",
@@ -2112,14 +2145,6 @@
     ],
     "lastUpdated": "2026-09-03T03:06:46.697Z"
   },
-  "316287": {
-    "name": "Quest",
-    "bestAt": [
-      "6",
-      "8"
-    ],
-    "lastUpdated": "2026-11-04T21:57:23.883Z"
-  },
   "317311": {
     "name": "Switch & Signal",
     "bestAt": [
@@ -2189,13 +2214,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:44.326Z"
   },
-  "322010": {
-    "name": "Enchanted Plumes",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-04T21:57:25.371Z"
-  },
   "322703": {
     "name": "Death Valley",
     "bestAt": [
@@ -2239,6 +2257,20 @@
     ],
     "lastUpdated": "2026-09-03T03:04:22.573Z"
   },
+  "328565": {
+    "name": "Caper: Europe",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:37.851Z"
+  },
+  "329465": {
+    "name": "Red Rising",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:31.943Z"
+  },
   "329483": {
     "name": "Clear the Dungeon",
     "bestAt": [
@@ -2276,6 +2308,13 @@
     ],
     "lastUpdated": "2026-09-03T03:01:43.398Z"
   },
+  "332170": {
+    "name": "Donut Shop",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:17.892Z"
+  },
   "332944": {
     "name": "Sobek: 2 Players",
     "bestAt": [
@@ -2297,20 +2336,12 @@
     ],
     "lastUpdated": "2026-09-03T03:01:12.546Z"
   },
-  "335869": {
-    "name": "A Little Wordy",
+  "336131": {
+    "name": "Halls of Hegra",
     "bestAt": [
-      "2"
+      "Solo"
     ],
-    "lastUpdated": "2026-11-04T21:57:22.171Z"
-  },
-  "336755": {
-    "name": "King of Tokyo: Monster Box",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-09-03T03:06:22.381Z"
+    "lastUpdated": "2026-12-04T23:54:36.466Z"
   },
   "336794": {
     "name": "Galaxy Trucker (Second Edition)",
@@ -2343,13 +2374,6 @@
     ],
     "lastUpdated": "2026-11-13T22:00:23.647Z"
   },
-  "338628": {
-    "name": "Trails",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-03T03:06:15.059Z"
-  },
   "339484": {
     "name": "Savannah Park",
     "bestAt": [
@@ -2367,6 +2391,14 @@
     ],
     "lastUpdated": "2026-09-03T03:04:21.950Z"
   },
+  "340420": {
+    "name": "Throw Throw Avocado",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:15.343Z"
+  },
   "341164": {
     "name": "Exploding Minions",
     "bestAt": [
@@ -2382,12 +2414,27 @@
     ],
     "lastUpdated": "2026-09-03T03:04:18.164Z"
   },
+  "341876": {
+    "name": "Taco Back Goat Cheese Pizza",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:14.470Z"
+  },
   "342562": {
     "name": "ROVE: Results-Oriented Versatile Explorer",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:01:29.817Z"
+  },
+  "342942": {
+    "name": "Ark Nova",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:32.253Z"
   },
   "343745": {
     "name": "Deckula!",
@@ -2476,22 +2523,6 @@
     ],
     "lastUpdated": "2026-09-03T03:05:28.787Z"
   },
-  "347883": {
-    "name": "Dandelions",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:06:42.846Z"
-  },
-  "348096": {
-    "name": "Kites",
-    "bestAt": [
-      "4",
-      "5",
-      "6"
-    ],
-    "lastUpdated": "2026-09-03T03:06:00.705Z"
-  },
   "349463": {
     "name": "Dungeons, Dice &amp; Danger",
     "bestAt": [
@@ -2530,14 +2561,6 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:05:02.252Z"
-  },
-  "351605": {
-    "name": "Bohnanza: 25th Anniversary Edition",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-11-04T21:57:30.045Z"
   },
   "352179": {
     "name": "Astro Knights",
@@ -2629,12 +2652,27 @@
     ],
     "lastUpdated": "2026-09-03T03:01:22.485Z"
   },
+  "353942": {
+    "name": "Santa's Workshop (Second Edition)",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:24.157Z"
+  },
   "354934": {
     "name": "Legacy of Yu",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:55.915Z"
+  },
+  "355208": {
+    "name": "Q-Less",
+    "bestAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-04T23:54:34.381Z"
   },
   "355737": {
     "name": "Sweet &amp; Spicy",
@@ -2666,6 +2704,11 @@
     ],
     "lastUpdated": "2026-09-03T03:06:20.608Z"
   },
+  "358080": {
+    "name": "Skyway",
+    "bestAt": [],
+    "lastUpdated": "2026-12-04T23:54:26.078Z"
+  },
   "358081": {
     "name": "Loot the Loop",
     "bestAt": [
@@ -2679,6 +2722,13 @@
       "2"
     ],
     "lastUpdated": "2026-11-28T14:30:49.474Z"
+  },
+  "358557": {
+    "name": "The Search for Lost Species",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:14.782Z"
   },
   "358816": {
     "name": "Rear Window",
@@ -2701,6 +2751,14 @@
       "4"
     ],
     "lastUpdated": "2026-11-28T22:32:31.322Z"
+  },
+  "359878": {
+    "name": "Splito",
+    "bestAt": [
+      "5",
+      "6"
+    ],
+    "lastUpdated": "2026-12-04T23:54:36.156Z"
   },
   "359893": {
     "name": "Sounds Fishy",
@@ -2741,26 +2799,19 @@
     ],
     "lastUpdated": "2026-11-04T21:57:26.064Z"
   },
+  "361387": {
+    "name": "Weavlings in the Wilds",
+    "bestAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-04T23:54:33.955Z"
+  },
   "361598": {
     "name": "At the Helm",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:04:50.455Z"
-  },
-  "361788": {
-    "name": "First in Flight",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:04:54.042Z"
-  },
-  "361850": {
-    "name": "Nimalia",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-04T21:57:14.072Z"
   },
   "362020": {
     "name": "Cosmoctopus",
@@ -2819,6 +2870,13 @@
     ],
     "lastUpdated": "2026-09-03T03:05:17.999Z"
   },
+  "366456": {
+    "name": "My Shelfie",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:21.981Z"
+  },
   "367059": {
     "name": "Unsurmountable: Expansion Collection",
     "bestAt": [
@@ -2862,22 +2920,12 @@
     ],
     "lastUpdated": "2026-09-03T03:05:40.745Z"
   },
-  "368432": {
-    "name": "The Fox Experiment",
+  "368517": {
+    "name": "Dice Manor",
     "bestAt": [
-      "3",
       "4"
     ],
-    "lastUpdated": "2026-09-03T03:05:06.318Z"
-  },
-  "370164": {
-    "name": "Fun Facts",
-    "bestAt": [
-      "6",
-      "7",
-      "8"
-    ],
-    "lastUpdated": "2026-09-03T03:06:37.495Z"
+    "lastUpdated": "2026-12-04T23:54:23.739Z"
   },
   "370193": {
     "name": "Roll to the Top: Journeys",
@@ -2909,12 +2957,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:20.966Z"
   },
-  "371535": {
-    "name": "Chicken!",
+  "371140": {
+    "name": "Ticket to Ride: Northern Lights",
     "bestAt": [
       "4"
     ],
-    "lastUpdated": "2026-11-04T21:57:32.780Z"
+    "lastUpdated": "2026-12-04T23:54:19.057Z"
   },
   "372559": {
     "name": "Spots",
@@ -2953,13 +3001,6 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:01:01.900Z"
-  },
-  "373828": {
-    "name": "Galdor's Grip",
-    "bestAt": [
-      "Solo"
-    ],
-    "lastUpdated": "2026-10-05T16:07:11.578Z"
   },
   "374145": {
     "name": "Dungeon Pages: Core Set",
@@ -3010,13 +3051,6 @@
       "2"
     ],
     "lastUpdated": "2026-09-03T03:05:07.490Z"
-  },
-  "377449": {
-    "name": "Chomp",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-03T03:06:24.724Z"
   },
   "377470": {
     "name": "Sail",
@@ -3090,14 +3124,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:02.397Z"
   },
-  "385331": {
-    "name": "Creature Caravan",
+  "385582": {
+    "name": "Dead Center",
     "bestAt": [
-      "Solo",
-      "2",
-      "3"
+      "Solo"
     ],
-    "lastUpdated": "2026-09-03T03:06:25.110Z"
+    "lastUpdated": "2026-12-04T23:54:25.264Z"
   },
   "387378": {
     "name": "MLEM: Space Agency",
@@ -3144,13 +3176,6 @@
     ],
     "lastUpdated": "2026-09-03T03:04:36.343Z"
   },
-  "391886": {
-    "name": "Canopy: Evergreen",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:06:13.942Z"
-  },
   "392023": {
     "name": "Mycelia",
     "bestAt": [
@@ -3179,13 +3204,6 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:01:03.296Z"
-  },
-  "394325": {
-    "name": "Fruitoplay",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:31.174Z"
   },
   "394889": {
     "name": "Snailed It!",
@@ -3218,13 +3236,6 @@
     ],
     "lastUpdated": "2026-09-05T18:22:00.990Z"
   },
-  "396542": {
-    "name": "The Same Game",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:31.594Z"
-  },
   "396545": {
     "name": "Sea Salt &amp; Paper: Extra Salt",
     "bestAt": [
@@ -3253,6 +3264,14 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:00:56.349Z"
+  },
+  "396895": {
+    "name": "Corps of Discovery: A Game Set in the World of Manifest Destiny",
+    "bestAt": [
+      "Solo",
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:12.292Z"
   },
   "397931": {
     "name": "Deep Regrets",
@@ -3397,13 +3416,6 @@
     ],
     "lastUpdated": "2026-09-03T03:01:22.901Z"
   },
-  "403221": {
-    "name": "Ticket to Ride: Paris",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:06:07.369Z"
-  },
   "404538": {
     "name": "Kinfire Delve: Scorn's Stockade",
     "bestAt": [
@@ -3454,6 +3466,13 @@
     ],
     "lastUpdated": "2026-09-03T03:03:55.261Z"
   },
+  "406652": {
+    "name": "Compile: Main 1",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:28.427Z"
+  },
   "406660": {
     "name": "Seaside",
     "bestAt": [
@@ -3475,14 +3494,6 @@
       "4"
     ],
     "lastUpdated": "2026-09-03T03:04:45.953Z"
-  },
-  "407233": {
-    "name": "Tenby",
-    "bestAt": [
-      "2",
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:06:14.233Z"
   },
   "407805": {
     "name": "Caution Signs",
@@ -3535,20 +3546,6 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:04:41.610Z"
-  },
-  "408840": {
-    "name": "Glass Garden",
-    "bestAt": [
-      "Solo"
-    ],
-    "lastUpdated": "2026-09-03T03:05:08.929Z"
-  },
-  "409581": {
-    "name": "Rivages",
-    "bestAt": [
-      "Solo"
-    ],
-    "lastUpdated": "2026-09-03T03:04:53.012Z"
   },
   "410238": {
     "name": "Logic & Lore",
@@ -3635,19 +3632,12 @@
     ],
     "lastUpdated": "2026-09-03T03:01:20.371Z"
   },
-  "414174": {
-    "name": "Big Sur",
+  "413364": {
+    "name": "Bottle Imp",
     "bestAt": [
-      "2"
+      "3"
     ],
-    "lastUpdated": "2026-11-04T21:57:15.113Z"
-  },
-  "414302": {
-    "name": "Xylotar",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-09-03T03:06:05.491Z"
+    "lastUpdated": "2026-12-04T23:54:25.575Z"
   },
   "414317": {
     "name": "Harmonies",
@@ -3657,19 +3647,19 @@
     ],
     "lastUpdated": "2026-09-03T03:01:14.883Z"
   },
-  "414349": {
-    "name": "Bebop",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-29T22:44:36.642Z"
-  },
   "414864": {
     "name": "Phanerozoic",
     "bestAt": [
       "2"
     ],
     "lastUpdated": "2026-09-03T03:03:59.464Z"
+  },
+  "415054": {
+    "name": "Piña Coladice",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:20.060Z"
   },
   "415090": {
     "name": "Rainbow",
@@ -3760,6 +3750,13 @@
     ],
     "lastUpdated": "2026-09-03T03:04:21.587Z"
   },
+  "419130": {
+    "name": "Hutan: Life in the Rainforest",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:19.369Z"
+  },
   "419195": {
     "name": "Fishing",
     "bestAt": [
@@ -3817,6 +3814,13 @@
     ],
     "lastUpdated": "2026-11-30T04:19:49.134Z"
   },
+  "421630": {
+    "name": "Moose Match Mayhem",
+    "bestAt": [
+      "5"
+    ],
+    "lastUpdated": "2026-12-04T23:54:21.670Z"
+  },
   "422019": {
     "name": "Duck & Cover",
     "bestAt": [
@@ -3844,13 +3848,6 @@
       "2"
     ],
     "lastUpdated": "2026-09-05T18:22:17.544Z"
-  },
-  "423648": {
-    "name": "Naishi",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-03T03:06:13.606Z"
   },
   "424152": {
     "name": "Orapa Mine",
@@ -3882,19 +3879,19 @@
     ],
     "lastUpdated": "2026-09-03T03:00:59.753Z"
   },
-  "424816": {
-    "name": "Jungo",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-09-03T03:05:11.931Z"
-  },
   "424981": {
     "name": "Eternal Decks",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-11-28T22:32:30.317Z"
+  },
+  "425428": {
+    "name": "Survive The Island",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:22.363Z"
   },
   "425532": {
     "name": "Otter",
@@ -4001,12 +3998,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:22.236Z"
   },
-  "431290": {
-    "name": "LINKX",
+  "430856": {
+    "name": "Gachapon Trick",
     "bestAt": [
-      "2"
+      "4"
     ],
-    "lastUpdated": "2026-11-04T21:57:28.178Z"
+    "lastUpdated": "2026-12-04T23:54:33.470Z"
   },
   "431566": {
     "name": "Chronicles of Civilization",
@@ -4036,13 +4033,6 @@
     ],
     "lastUpdated": "2026-10-29T21:11:00.505Z"
   },
-  "433205": {
-    "name": "Torchlit",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-10-05T16:07:01.270Z"
-  },
   "434654": {
     "name": "Toy Battle",
     "bestAt": [
@@ -4057,6 +4047,13 @@
     ],
     "lastUpdated": "2026-09-03T03:04:49.080Z"
   },
+  "434860": {
+    "name": "Dionysia",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:18.514Z"
+  },
   "434862": {
     "name": "Embers",
     "bestAt": [
@@ -4070,6 +4067,13 @@
       "Solo"
     ],
     "lastUpdated": "2026-11-04T21:57:17.052Z"
+  },
+  "434906": {
+    "name": "Tag Team",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-04T23:54:20.447Z"
   },
   "435330": {
     "name": "Pondscape",
@@ -4163,6 +4167,13 @@
       "2"
     ],
     "lastUpdated": "2026-11-05T15:33:34.055Z"
+  },
+  "439742": {
+    "name": "Dewan",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:21.247Z"
   },
   "439803": {
     "name": "L'oaf",
@@ -4273,13 +4284,6 @@
     ],
     "lastUpdated": "2026-09-03T03:05:08.644Z"
   },
-  "447002": {
-    "name": "Sanibel",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:24.952Z"
-  },
   "447174": {
     "name": "A Wild Venture",
     "bestAt": [
@@ -4294,13 +4298,6 @@
     ],
     "lastUpdated": "2026-09-03T03:00:54.541Z"
   },
-  "447575": {
-    "name": "Spirits of the Wild: Awakening",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-04T21:57:18.303Z"
-  },
   "447583": {
     "name": "Viva Catrina",
     "bestAt": [
@@ -4308,12 +4305,26 @@
     ],
     "lastUpdated": "2026-11-04T21:57:33.212Z"
   },
+  "447707": {
+    "name": "3 Witches",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:28.738Z"
+  },
   "447952": {
     "name": "The Siege of Shaddis Horne",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:39.017Z"
+  },
+  "448116": {
+    "name": "Borealis: Arctic Expeditions",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:30.820Z"
   },
   "448271": {
     "name": "The Lord of the Rings: The Two Towers – Trick-Taking Game",
@@ -4336,6 +4347,14 @@
     ],
     "lastUpdated": "2026-09-03T03:02:46.113Z"
   },
+  "448756": {
+    "name": "Oh My Socks!",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-04T23:54:19.749Z"
+  },
   "449185": {
     "name": "FlipToons",
     "bestAt": [
@@ -4347,6 +4366,14 @@
     "name": "Growing Grounds",
     "bestAt": [],
     "lastUpdated": "2026-10-24T18:51:04.351Z"
+  },
+  "449974": {
+    "name": "Space Lab",
+    "bestAt": [
+      "2",
+      "3"
+    ],
+    "lastUpdated": "2026-12-04T23:54:32.976Z"
   },
   "450281": {
     "name": "Insurrection",
@@ -4478,13 +4505,6 @@
     "bestAt": [],
     "lastUpdated": "2026-09-03T03:03:57.559Z"
   },
-  "462464": {
-    "name": "First Giants",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-10-05T16:07:01.874Z"
-  },
   "463085": {
     "name": "Dice Horde",
     "bestAt": [
@@ -4520,18 +4540,6 @@
       "4"
     ],
     "lastUpdated": "2026-11-05T15:33:26.289Z"
-  },
-  "463717": {
-    "name": "The Happiest Cat in the World",
-    "bestAt": [],
-    "lastUpdated": "2026-11-04T21:57:25.714Z"
-  },
-  "464056": {
-    "name": "Spooky Tower",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-10-05T16:07:03.465Z"
   },
   "464164": {
     "name": "BYTE:SHIFT",
