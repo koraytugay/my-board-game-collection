@@ -10,19 +10,21 @@ async function loadSellers() {
     const errorEl = document.getElementById('error');
 
     try {
-        const [sellersData, myGames, games] = await Promise.all([
+        const [sellersData, myGames, games, overrides] = await Promise.all([
             fetch('sellers.json').then(res => {
                 if (!res.ok) throw new Error(`sellers.json: HTTP ${res.status}`);
                 return res.json();
             }),
             loadMyStatuses(),
-            fetch('seller-games.json').then(res => res.ok ? res.json() : {}).catch(() => ({}))
+            fetch('seller-games.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
+            // Corrections for wrong BGG data, as applied by api.js on the other pages.
+            fetch('game-overrides.json').then(res => res.ok ? res.json() : {}).catch(() => ({}))
         ]);
 
         const sellers = Object.entries(sellersData.sellers || {});
         allListings = sellers.flatMap(([seller, data]) => data.listings.map(listing => ({
             ...listing,
-            game: games[listing.objectId] || null,
+            game: games[listing.objectId] ? { ...games[listing.objectId], ...overrides[listing.objectId] } : null,
             seller,
             cad: listing.price * (CAD_RATES[listing.currency] || 1),
             inCollection: myGames.has(listing.objectId),

@@ -1,9 +1,21 @@
 const USERNAME = 'koraytugay';
 const COLLECTION_XML_FILE = 'collection.xml';
+const GAME_OVERRIDES_FILE = 'game-overrides.json';
+
+// objectid -> fields that replace wrong BGG data. Empty if the file cannot be loaded.
+async function getGameOverrides() {
+    try {
+        const response = await fetch(GAME_OVERRIDES_FILE);
+        return response.ok ? await response.json() : {};
+    } catch (error) {
+        console.warn('Could not load game overrides:', error);
+        return {};
+    }
+}
 
 async function getCollection(onlyOwned = true) {
     try {
-        const response = await fetch(COLLECTION_XML_FILE);
+        const [response, overrides] = await Promise.all([fetch(COLLECTION_XML_FILE), getGameOverrides()]);
 
         if (!response.ok) {
             throw new Error(`HTTP error! status: ${response.status}`);
@@ -162,7 +174,8 @@ async function getCollection(onlyOwned = true) {
                 wishlistPriority,
                 isLikeToHave,
                 isThinkingAboutIt,
-                wishlistComment
+                wishlistComment,
+                ...overrides[objectId]
             };
         });
     } catch (error) {
