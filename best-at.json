@@ -155,14 +155,6 @@
     ],
     "lastUpdated": "2026-09-03T03:06:02.680Z"
   },
-  "929": {
-    "name": "The Great Dalmuti",
-    "bestAt": [
-      "6",
-      "7"
-    ],
-    "lastUpdated": "2026-09-03T03:05:41.759Z"
-  },
   "1197": {
     "name": "Blink",
     "bestAt": [
@@ -428,14 +420,6 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:00:57.172Z"
-  },
-  "20100": {
-    "name": "Wits & Wagers",
-    "bestAt": [
-      "6",
-      "7"
-    ],
-    "lastUpdated": "2026-11-05T15:33:32.472Z"
   },
   "21763": {
     "name": "Mr. Jack",
@@ -760,12 +744,34 @@
     ],
     "lastUpdated": "2026-09-03T03:01:36.572Z"
   },
+  "136063": {
+    "name": "Forbidden Desert",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:26:59.401Z"
+  },
   "140934": {
     "name": "Arboretum",
     "bestAt": [
       "2"
     ],
     "lastUpdated": "2026-09-03T03:00:59.419Z"
+  },
+  "141572": {
+    "name": "Paperback",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:27:05.780Z"
+  },
+  "142992": {
+    "name": "Gravwell: Escape from the 9th Dimension",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:27:05.088Z"
   },
   "143884": {
     "name": "Machi Koro",
@@ -845,15 +851,6 @@
     ],
     "lastUpdated": "2026-09-03T03:06:08.292Z"
   },
-  "155362": {
-    "name": "Ca$h 'n Guns: Second Edition",
-    "bestAt": [
-      "6",
-      "7",
-      "8"
-    ],
-    "lastUpdated": "2026-11-05T15:33:33.100Z"
-  },
   "155426": {
     "name": "Castles of Mad King Ludwig",
     "bestAt": [
@@ -897,13 +894,6 @@
       "6"
     ],
     "lastUpdated": "2026-12-04T23:54:23.043Z"
-  },
-  "159581": {
-    "name": "Maskmen",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-12-04T23:54:38.162Z"
   },
   "160477": {
     "name": "Onitama",
@@ -1014,20 +1004,19 @@
     ],
     "lastUpdated": "2026-09-03T19:21:44.606Z"
   },
+  "180593": {
+    "name": "The Bloody Inn",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:26:58.606Z"
+  },
   "180974": {
     "name": "Potion Explosion",
     "bestAt": [
       "3"
     ],
     "lastUpdated": "2026-09-03T03:04:20.263Z"
-  },
-  "181345": {
-    "name": "Dr. Eureka",
-    "bestAt": [
-      "3",
-      "4"
-    ],
-    "lastUpdated": "2026-12-04T23:54:16.590Z"
   },
   "183006": {
     "name": "Qwinto",
@@ -1440,6 +1429,13 @@
     ],
     "lastUpdated": "2026-09-03T03:05:38.881Z"
   },
+  "234432": {
+    "name": "Video Game Champion",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-05T16:27:06.125Z"
+  },
   "234621": {
     "name": "Tybor the Builder",
     "bestAt": [
@@ -1773,6 +1769,14 @@
       "4"
     ],
     "lastUpdated": "2026-09-03T03:04:39.617Z"
+  },
+  "274093": {
+    "name": "Quirky Circuits",
+    "bestAt": [
+      "3",
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:27:05.421Z"
   },
   "274960": {
     "name": "Point Salad",
@@ -2199,6 +2203,13 @@
     ],
     "lastUpdated": "2026-09-03T03:03:31.854Z"
   },
+  "319910": {
+    "name": "Pagan: Fate of Roanoke",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:27:01.008Z"
+  },
   "320242": {
     "name": "Fantastic Factories: Subterfuge",
     "bestAt": [
@@ -2256,13 +2267,6 @@
       "3"
     ],
     "lastUpdated": "2026-09-03T03:04:22.573Z"
-  },
-  "328565": {
-    "name": "Caper: Europe",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-12-04T23:54:37.851Z"
   },
   "329465": {
     "name": "Red Rising",
@@ -2374,6 +2378,13 @@
     ],
     "lastUpdated": "2026-11-13T22:00:23.647Z"
   },
+  "338628": {
+    "name": "Trails",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:26:57.907Z"
+  },
   "339484": {
     "name": "Savannah Park",
     "bestAt": [
@@ -2435,13 +2446,6 @@
       "2"
     ],
     "lastUpdated": "2026-12-04T23:54:32.253Z"
-  },
-  "343745": {
-    "name": "Deckula!",
-    "bestAt": [
-      "Solo"
-    ],
-    "lastUpdated": "2026-11-04T21:57:22.575Z"
   },
   "344189": {
     "name": "Spirits of Christmas",
@@ -2522,6 +2526,13 @@
       "11"
     ],
     "lastUpdated": "2026-09-03T03:05:28.787Z"
+  },
+  "348406": {
+    "name": "Marvel Dice Throne",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:27:03.118Z"
   },
   "349463": {
     "name": "Dungeons, Dice &amp; Danger",
@@ -2730,13 +2741,6 @@
     ],
     "lastUpdated": "2026-12-04T23:54:14.782Z"
   },
-  "358816": {
-    "name": "Rear Window",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-05T15:33:30.030Z"
-  },
   "359152": {
     "name": "Marvel: Remix",
     "bestAt": [
@@ -2827,6 +2831,13 @@
     ],
     "lastUpdated": "2026-10-05T22:41:29.828Z"
   },
+  "362986": {
+    "name": "Tribes of the Wind",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-05T16:27:00.015Z"
+  },
   "363247": {
     "name": "Azul: Master Chocolatier",
     "bestAt": [
@@ -2841,13 +2852,6 @@
       "2"
     ],
     "lastUpdated": "2026-09-03T03:06:03.619Z"
-  },
-  "364393": {
-    "name": "Star Tycoon",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-11-05T15:33:32.811Z"
   },
   "365258": {
     "name": "World Wonders",
@@ -2926,13 +2930,6 @@
       "4"
     ],
     "lastUpdated": "2026-12-04T23:54:23.739Z"
-  },
-  "370193": {
-    "name": "Roll to the Top: Journeys",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-09-03T03:05:58.383Z"
   },
   "370210": {
     "name": "Diatoms",
@@ -3015,6 +3012,14 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:34.631Z"
+  },
+  "375557": {
+    "name": "I Made You a Mixtape",
+    "bestAt": [
+      "Solo",
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:26:58.253Z"
   },
   "375651": {
     "name": "That&#039;s Not a Hat",
@@ -3236,20 +3241,19 @@
     ],
     "lastUpdated": "2026-09-05T18:22:00.990Z"
   },
+  "396251": {
+    "name": "Invincible: The Hero-Building Game",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-05T16:27:04.734Z"
+  },
   "396545": {
     "name": "Sea Salt &amp; Paper: Extra Salt",
     "bestAt": [
       "2"
     ],
     "lastUpdated": "2026-09-03T03:03:44.038Z"
-  },
-  "396587": {
-    "name": "Colossal Cat in the Box",
-    "bestAt": [
-      "3",
-      "4"
-    ],
-    "lastUpdated": "2026-11-05T15:33:29.279Z"
   },
   "396727": {
     "name": "Fantasy Map Maker",
@@ -3480,30 +3484,12 @@
     ],
     "lastUpdated": "2026-09-03T03:04:51.504Z"
   },
-  "406663": {
-    "name": "That's Not a Hat: Pop Culture",
-    "bestAt": [
-      "4",
-      "5"
-    ],
-    "lastUpdated": "2026-11-05T15:33:27.318Z"
-  },
   "406854": {
     "name": "Odin",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-09-03T03:04:45.953Z"
-  },
-  "407805": {
-    "name": "Caution Signs",
-    "bestAt": [
-      "5",
-      "6",
-      "7",
-      "8"
-    ],
-    "lastUpdated": "2026-11-05T15:33:34.386Z"
   },
   "408545": {
     "name": "Fairy",
@@ -3546,13 +3532,6 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:04:41.610Z"
-  },
-  "410238": {
-    "name": "Logic & Lore",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-05T15:33:26.648Z"
   },
   "410624": {
     "name": "Club Fight",
@@ -3647,6 +3626,13 @@
     ],
     "lastUpdated": "2026-09-03T03:01:14.883Z"
   },
+  "414764": {
+    "name": "Madcala",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:27:04.319Z"
+  },
   "414864": {
     "name": "Phanerozoic",
     "bestAt": [
@@ -3699,6 +3685,13 @@
     ],
     "lastUpdated": "2026-09-03T03:05:35.527Z"
   },
+  "416780": {
+    "name": "Adulthood",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:27:03.939Z"
+  },
   "416850": {
     "name": "Piggy Piggy",
     "bestAt": [
@@ -3721,13 +3714,6 @@
     ],
     "lastUpdated": "2026-09-03T03:05:09.845Z"
   },
-  "417323": {
-    "name": "Panda Spin",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-12-03T00:32:28.293Z"
-  },
   "417518": {
     "name": "Floristry",
     "bestAt": [
@@ -3741,6 +3727,14 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:38.579Z"
+  },
+  "418556": {
+    "name": "Rebel Princess: Deluxe Edition",
+    "bestAt": [
+      "4",
+      "5"
+    ],
+    "lastUpdated": "2026-12-05T16:27:02.725Z"
   },
   "419074": {
     "name": "Fairy Ring",
@@ -3799,6 +3793,20 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:05:23.259Z"
+  },
+  "420539": {
+    "name": "Keystone: North America – Second Edition",
+    "bestAt": [
+      "Solo"
+    ],
+    "lastUpdated": "2026-12-05T16:26:57.555Z"
+  },
+  "420931": {
+    "name": "Spooktacular",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:27:02.033Z"
   },
   "421232": {
     "name": "Captain Tsubasa: The Card Game",
@@ -3879,12 +3887,26 @@
     ],
     "lastUpdated": "2026-09-03T03:00:59.753Z"
   },
+  "424816": {
+    "name": "Jungo",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:26:59.106Z"
+  },
   "424981": {
     "name": "Eternal Decks",
     "bestAt": [
       "4"
     ],
     "lastUpdated": "2026-11-28T22:32:30.317Z"
+  },
+  "425276": {
+    "name": "Unmatched Adventures: Teenage Mutant Ninja Turtles",
+    "bestAt": [
+      "2"
+    ],
+    "lastUpdated": "2026-12-05T16:27:03.457Z"
   },
   "425428": {
     "name": "Survive The Island",
@@ -3935,13 +3957,6 @@
     ],
     "lastUpdated": "2026-09-03T03:06:17.746Z"
   },
-  "428589": {
-    "name": "Thief's Market",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-05T15:33:27.808Z"
-  },
   "428635": {
     "name": "Ruins",
     "bestAt": [
@@ -3976,13 +3991,6 @@
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:00:58.456Z"
-  },
-  "430563": {
-    "name": "Popcorn",
-    "bestAt": [
-      "3"
-    ],
-    "lastUpdated": "2026-09-03T03:06:04.369Z"
   },
   "430592": {
     "name": "MANTIS: Grab &amp; Game",
@@ -4125,13 +4133,6 @@
     ],
     "lastUpdated": "2026-10-05T16:07:02.311Z"
   },
-  "436931": {
-    "name": "Trinket Trove",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-04T21:57:27.778Z"
-  },
   "438231": {
     "name": "Forest Shuffle: Exploration",
     "bestAt": [
@@ -4160,13 +4161,6 @@
       "2"
     ],
     "lastUpdated": "2026-09-03T03:02:55.621Z"
-  },
-  "439561": {
-    "name": "Gruntz",
-    "bestAt": [
-      "2"
-    ],
-    "lastUpdated": "2026-11-05T15:33:34.055Z"
   },
   "439742": {
     "name": "Dewan",
@@ -4240,20 +4234,6 @@
       "5"
     ],
     "lastUpdated": "2026-09-03T03:01:08.205Z"
-  },
-  "445423": {
-    "name": "Graft",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-05T15:33:31.601Z"
-  },
-  "445424": {
-    "name": "Time to Panic",
-    "bestAt": [
-      "4"
-    ],
-    "lastUpdated": "2026-11-05T15:33:30.772Z"
   },
   "446249": {
     "name": "Piñatas",
@@ -4412,12 +4392,12 @@
     ],
     "lastUpdated": "2026-09-03T03:01:04.321Z"
   },
-  "453281": {
-    "name": "Rattlesnake",
+  "451772": {
+    "name": "Shards of Creation",
     "bestAt": [
-      "2"
+      "3"
     ],
-    "lastUpdated": "2026-11-05T15:33:30.440Z"
+    "lastUpdated": "2026-12-05T16:27:01.352Z"
   },
   "453526": {
     "name": "Got Five!",
@@ -4553,6 +4533,13 @@
     ],
     "lastUpdated": "2026-09-03T03:01:22.031Z"
   },
+  "464729": {
+    "name": "Thunder Road: Ignition",
+    "bestAt": [
+      "4"
+    ],
+    "lastUpdated": "2026-12-05T16:27:00.433Z"
+  },
   "465735": {
     "name": "King of Tokyo: Duel – Tokyo Bay",
     "bestAt": [
@@ -4598,12 +4585,24 @@
     "bestAt": [],
     "lastUpdated": "2026-09-03T03:03:39.580Z"
   },
+  "472278": {
+    "name": "Super Auto Pets Card Battle: Golden Pack",
+    "bestAt": [],
+    "lastUpdated": "2026-12-05T16:27:06.421Z"
+  },
   "473242": {
     "name": "Master of Coin",
     "bestAt": [
       "Solo"
     ],
     "lastUpdated": "2026-09-03T03:03:58.506Z"
+  },
+  "473508": {
+    "name": "Wingspan Pocket",
+    "bestAt": [
+      "3"
+    ],
+    "lastUpdated": "2026-12-05T16:27:02.375Z"
   },
   "473739": {
     "name": "FlipToons: Season 2",
