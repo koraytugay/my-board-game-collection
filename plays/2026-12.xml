@@ -1,9 +1,39 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="21" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="25" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="121800116" date="2026-12-06" quantity="1" length="5" incomplete="0" nowinstats="0" location="">
+			<item name="Duel for Cardia" objecttype="thing" objectid="447243">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121780342" date="2026-12-05" quantity="3" length="45" incomplete="0" nowinstats="0" location="">
+			<item name="Cavern Shuffle: Maze of the Minotaur" objecttype="thing" objectid="421233">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121772800" date="2026-12-05" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Fire Tower" objecttype="thing" objectid="226605">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="121756458" date="2026-12-05" quantity="4" length="20" incomplete="0" nowinstats="0" location="">
 			<item name="Light Speed: Arena" objecttype="thing" objectid="400498">
 				<subtypes>
 										<subtype value="boardgame" />
 										<subtype value="boardgameimplementation" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121776565" date="2026-12-05" quantity="1" length="10" incomplete="0" nowinstats="0" location="">
+			<item name="Sprawlopolis" objecttype="thing" objectid="251658">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameintegration" />
 									</subtypes>
 			</item>
 								</play>
