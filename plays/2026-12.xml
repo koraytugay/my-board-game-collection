@@ -1,9 +1,30 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="25" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="28" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<play id="121835736" date="2026-12-06" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Destinies" objecttype="thing" objectid="285192">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
 <play id="121800116" date="2026-12-06" quantity="1" length="5" incomplete="0" nowinstats="0" location="">
 			<item name="Duel for Cardia" objecttype="thing" objectid="447243">
 				<subtypes>
 										<subtype value="boardgame" />
 										<subtype value="boardgameintegration" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121832219" date="2026-12-06" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Mountain Goats" objecttype="thing" objectid="63975">
+				<subtypes>
+										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="121832215" date="2026-12-06" quantity="1" length="30" incomplete="0" nowinstats="0" location="">
+			<item name="Sky Team" objecttype="thing" objectid="373106">
+				<subtypes>
+										<subtype value="boardgame" />
 									</subtypes>
 			</item>
 								</play>
