@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?><items totalitems="478"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
+<?xml version="1.0" encoding="utf-8"?><items totalitems="479"><item objecttype="thing" objectid="423517" subtype="boardgame" collid="148161790">
 	<name sortindex="1">3 Chapters</name>
 		<yearpublished>2024</yearpublished>			<image>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__original/img/aagzL4ORPemw2xi3FL4575gKYhA=/0x0/filters:format(png)/pic8940639.png</image>
 		<thumbnail>https://cf.geekdo-images.com/es3F2drfUOIVnqsTds3BDQ__small/img/bCpN5Ool_-QFKQbPlAfmIfFUdRI=/fit-in/200x150/filters:strip_icc()/pic8940639.png</thumbnail>
@@ -3093,19 +3093,6 @@
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-03 16:48:31" />
 	<numplays>0</numplays>							</item>
-<item objecttype="thing" objectid="334065" subtype="boardgame" collid="148741737">
-	<name sortindex="1">Verdant</name>
-		<yearpublished>2022</yearpublished>			<image>https://cf.geekdo-images.com/c1XGn5ryzbqgMOHzObZpQw__original/img/RWppBKjLU5v6Pl-uW6IIxkCD4U4=/0x0/filters:format(png)/pic6094080.png</image>
-		<thumbnail>https://cf.geekdo-images.com/c1XGn5ryzbqgMOHzObZpQw__small/img/QJq-vJsWq6D0DMrDFVno-0Lu00o=/fit-in/200x150/filters:strip_icc()/pic6094080.png</thumbnail>
-		<stats minplayers="1"																	maxplayers="5"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="16684" >
-				<rating value="N/A">			<usersrated value="7772" />			<average value="7.25222" />
-			<bayesaverage value="6.79626" />			<stddev value="1.15364" />
-			<median value="0" />			<ranks>
-												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="771" bayesaverage="6.79626" />
-																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="192" bayesaverage="6.89558" />
-											</ranks>		</rating>
-			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-21 09:02:34" />
-	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="351810" subtype="boardgame" collid="148448074">
 	<name sortindex="1">Viking See-Saw</name>
 		<yearpublished>2021</yearpublished>			<image>https://cf.geekdo-images.com/sZihzTOJUFXSKgDi787gOQ__original/img/-LjmKJOepTVObwvLq2K31XuxdfM=/0x0/filters:format(jpeg)/pic7757953.jpg</image>
@@ -3261,6 +3248,19 @@
 																<rank type="family" id="5498" name="partygames" friendlyname="Party Game Rank" value="335" bayesaverage="5.99414" />
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="0" wanttoplay="0" wanttobuy="0" wishlist="1" wishlistpriority="5" preordered="0" lastmodified="2026-08-05 09:29:37" />
+	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="346703" subtype="boardgame" collid="152512659">
+	<name sortindex="1">7 Wonders: Architects</name>
+		<yearpublished>2021</yearpublished>			<image>https://cf.geekdo-images.com/BGtYtHbLgYhYyNMoyOm1RA__original/img/05P7xaW8B4ueCvItryBjO5wVA5s=/0x0/filters:format(jpeg)/pic7416525.jpg</image>
+		<thumbnail>https://cf.geekdo-images.com/BGtYtHbLgYhYyNMoyOm1RA__small/img/Qml2TbcN2IyaA-PtHKcIrhnELd4=/fit-in/200x150/filters:strip_icc()/pic7416525.jpg</thumbnail>
+		<stats minplayers="2"																	maxplayers="7"																	minplaytime="25"																	maxplaytime="25"																	playingtime="25"																	numowned="21366" >
+				<rating value="N/A">			<usersrated value="14541" />			<average value="7.03016" />
+			<bayesaverage value="6.76887" />			<stddev value="1.43137" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="818" bayesaverage="6.76887" />
+																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="227" bayesaverage="6.82293" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-08 17:59:51" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="228452" subtype="boardgame" collid="148921545">
 	<name sortindex="1">Adamastor</name>
@@ -3878,6 +3878,19 @@
 												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="Not Ranked" bayesaverage="5.52943" />
 											</ranks>		</rating>
 			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-08-24 19:54:15" />
+	<numplays>0</numplays>							</item>
+<item objecttype="thing" objectid="334065" subtype="boardgame" collid="148741737">
+	<name sortindex="1">Verdant</name>
+		<yearpublished>2022</yearpublished>			<image>https://cf.geekdo-images.com/c1XGn5ryzbqgMOHzObZpQw__original/img/RWppBKjLU5v6Pl-uW6IIxkCD4U4=/0x0/filters:format(png)/pic6094080.png</image>
+		<thumbnail>https://cf.geekdo-images.com/c1XGn5ryzbqgMOHzObZpQw__small/img/QJq-vJsWq6D0DMrDFVno-0Lu00o=/fit-in/200x150/filters:strip_icc()/pic6094080.png</thumbnail>
+		<stats minplayers="1"																	maxplayers="5"																	minplaytime="45"																	maxplaytime="60"																	playingtime="60"																	numowned="16684" >
+				<rating value="N/A">			<usersrated value="7772" />			<average value="7.25222" />
+			<bayesaverage value="6.79626" />			<stddev value="1.15364" />
+			<median value="0" />			<ranks>
+												<rank type="subtype" id="1" name="boardgame" friendlyname="Board Game Rank" value="771" bayesaverage="6.79626" />
+																<rank type="family" id="5499" name="familygames" friendlyname="Family Game Rank" value="192" bayesaverage="6.89558" />
+											</ranks>		</rating>
+			</stats>	<status own="0" prevowned="0" fortrade="0" want="1" wanttoplay="0" wanttobuy="0" wishlist="0"  preordered="0" lastmodified="2026-12-08 13:34:55" />
 	<numplays>0</numplays>							</item>
 <item objecttype="thing" objectid="419291" subtype="boardgame" collid="151998804">
 	<name sortindex="3">A Wayfarer&#039;s Tale: The Journey Begins</name>
