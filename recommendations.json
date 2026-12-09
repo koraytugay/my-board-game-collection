@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:55:22.733Z",
+  "generatedAt": "2026-12-09T22:30:20.360Z",
   "total": 400,
   "recommendations": [
     {
@@ -1165,62 +1165,6 @@
       "highResUrl": "https://cf.geekdo-images.com/hHZWXnUTMYDd_KTAM6Jwlw__itemrep@2x/img/PLfYCe9BTsXbYJvTSh57L-zgDe0=/fit-in/492x600/filters:strip_icc()/pic3759421.jpg"
     },
     {
-      "objectId": "216459",
-      "name": "The Lost Expedition",
-      "yearPublished": "2017",
-      "bggRating": 7.02,
-      "bggRank": 1051,
-      "numVoters": 8220,
-      "numFans": 685,
-      "coverUrl": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__square100@2x/img/fBYvxx85D7JYtVpUeJXHY9l8Dlk=/0x0:1000x1000/200x200/filters:strip_icc()/pic3339655.jpg",
-      "thumbnail": "images/thumbnails/216459.jpg",
-      "image": "images/full/216459.jpg",
-      "description": "Lead your intrepid explorers deep into the deadly jungle in your quest for El Dorado.",
-      "rawScore": 13.903406922916002,
-      "recommendedBy": [
-        {
-          "ownedId": "306735",
-          "ownedName": "Under Falling Skies",
-          "userRating": 10,
-          "bggRecRank": 4,
-          "contributionScore": 5
-        },
-        {
-          "ownedId": "376893",
-          "ownedName": "Cyberion",
-          "userRating": 8,
-          "bggRecRank": 11,
-          "contributionScore": 1.93
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 18,
-          "contributionScore": 1.51
-        },
-        {
-          "ownedId": "43570",
-          "ownedName": "Friday",
-          "userRating": 7,
-          "bggRecRank": 2,
-          "contributionScore": 3.46
-        },
-        {
-          "ownedId": "352697",
-          "ownedName": "Resist!",
-          "userRating": 7,
-          "bggRecRank": 6,
-          "contributionScore": 2
-        }
-      ],
-      "matchScore": 27.1,
-      "minPlayers": 1,
-      "maxPlayers": 5,
-      "playingTime": 50,
-      "highResUrl": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__itemrep@2x/img/rHCP8YGCS6WZLq9W19CQtuq6z68=/fit-in/492x600/filters:strip_icc()/pic3339655.jpg"
-    },
-    {
       "objectId": "156336",
       "name": "Onirim (Second Edition)",
       "yearPublished": "2014",
@@ -1232,7 +1176,7 @@
       "thumbnail": "images/thumbnails/156336.jpg",
       "image": "images/full/156336.jpg",
       "description": "Find the doors, Dreamwalker! Escape sleep's labyrinth or remain trapped forever.",
-      "rawScore": 12.96450096982784,
+      "rawScore": 13.600307878612757,
       "recommendedBy": [
         {
           "ownedId": "334590",
@@ -1259,8 +1203,8 @@
           "ownedId": "43570",
           "ownedName": "Friday",
           "userRating": 7,
-          "bggRecRank": 3,
-          "contributionScore": 2.83
+          "bggRecRank": 2,
+          "contributionScore": 3.46
         },
         {
           "ownedId": "352697",
@@ -1270,11 +1214,67 @@
           "contributionScore": 1.63
         }
       ],
-      "matchScore": 25.3,
+      "matchScore": 26.6,
       "minPlayers": 1,
       "maxPlayers": 2,
       "playingTime": 15,
       "highResUrl": "https://cf.geekdo-images.com/he3CDoTsu5Yc9cK8NROYYg__itemrep/img/APhxO1vCCz_C9ThoMpNla2fXhVY=/fit-in/246x300/filters:strip_icc()/pic6863738.jpg"
+    },
+    {
+      "objectId": "216459",
+      "name": "The Lost Expedition",
+      "yearPublished": "2017",
+      "bggRating": 7.02,
+      "bggRank": 1051,
+      "numVoters": 8220,
+      "numFans": 685,
+      "coverUrl": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__square100@2x/img/fBYvxx85D7JYtVpUeJXHY9l8Dlk=/0x0:1000x1000/200x200/filters:strip_icc()/pic3339655.jpg",
+      "thumbnail": "images/thumbnails/216459.jpg",
+      "image": "images/full/216459.jpg",
+      "description": "Lead your intrepid explorers deep into the deadly jungle in your quest for El Dorado.",
+      "rawScore": 13.267600014131084,
+      "recommendedBy": [
+        {
+          "ownedId": "306735",
+          "ownedName": "Under Falling Skies",
+          "userRating": 10,
+          "bggRecRank": 4,
+          "contributionScore": 5
+        },
+        {
+          "ownedId": "376893",
+          "ownedName": "Cyberion",
+          "userRating": 8,
+          "bggRecRank": 11,
+          "contributionScore": 1.93
+        },
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 18,
+          "contributionScore": 1.51
+        },
+        {
+          "ownedId": "43570",
+          "ownedName": "Friday",
+          "userRating": 7,
+          "bggRecRank": 3,
+          "contributionScore": 2.83
+        },
+        {
+          "ownedId": "352697",
+          "ownedName": "Resist!",
+          "userRating": 7,
+          "bggRecRank": 6,
+          "contributionScore": 2
+        }
+      ],
+      "matchScore": 25.9,
+      "minPlayers": 1,
+      "maxPlayers": 5,
+      "playingTime": 50,
+      "highResUrl": "https://cf.geekdo-images.com/W8yjFs_0LaFL7TMg-nxi_g__itemrep@2x/img/rHCP8YGCS6WZLq9W19CQtuq6z68=/fit-in/492x600/filters:strip_icc()/pic3339655.jpg"
     },
     {
       "objectId": "198773",
@@ -2229,55 +2229,6 @@
       "highResUrl": "https://cf.geekdo-images.com/wHg4fOf48cs1kw1PDOk1tQ__itemrep@2x/img/qhzcnDQsQCZ6cV__mDioebCjWac=/fit-in/492x600/filters:strip_icc()/pic3958793.jpg"
     },
     {
-      "objectId": "228855",
-      "name": "Set a Watch",
-      "yearPublished": "2019",
-      "bggRating": 7.23,
-      "bggRank": 1252,
-      "numVoters": 4114,
-      "numFans": 895,
-      "coverUrl": "https://cf.geekdo-images.com/E_-9WT4_6-kABS796Q-piA__square100@2x/img/jXM5lGG-gVz96db4txXl3r4frQM=/143x0:871x576/fit-in/200x200/filters:fill(blur):strip_icc()/pic4162054.png",
-      "thumbnail": "images/thumbnails/228855.png",
-      "image": "images/full/228855.png",
-      "description": "Fight to keep your party alive as darkness brings death and destruction.",
-      "rawScore": 6.8537946454757135,
-      "recommendedBy": [
-        {
-          "ownedId": "306735",
-          "ownedName": "Under Falling Skies",
-          "userRating": 10,
-          "bggRecRank": 9,
-          "contributionScore": 3.33
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 23,
-          "contributionScore": 1.33
-        },
-        {
-          "ownedId": "352697",
-          "ownedName": "Resist!",
-          "userRating": 7,
-          "bggRecRank": 16,
-          "contributionScore": 1.22
-        },
-        {
-          "ownedId": "43570",
-          "ownedName": "Friday",
-          "userRating": 7,
-          "bggRecRank": 26,
-          "contributionScore": 0.96
-        }
-      ],
-      "matchScore": 12,
-      "minPlayers": 1,
-      "maxPlayers": 4,
-      "playingTime": 80,
-      "highResUrl": "https://cf.geekdo-images.com/E_-9WT4_6-kABS796Q-piA__itemrep/img/EHwGyGjMjnrN7p9hsJt91outNQs=/fit-in/246x300/filters:strip_icc()/pic4162054.png"
-    },
-    {
       "objectId": "264055",
       "name": "Draftosaurus",
       "yearPublished": "2019",
@@ -2983,6 +2934,48 @@
       "maxPlayers": 7,
       "playingTime": 60,
       "highResUrl": "https://cf.geekdo-images.com/IwczsFUMHhIyI_39wFaHWw__itemrep@2x/img/_shtTsu_OzvCElk3GYe3C-jJNXQ=/fit-in/492x600/filters:strip_icc()/pic4285717.jpg"
+    },
+    {
+      "objectId": "228855",
+      "name": "Set a Watch",
+      "yearPublished": "2019",
+      "bggRating": 7.23,
+      "bggRank": 1252,
+      "numVoters": 4114,
+      "numFans": 895,
+      "coverUrl": "https://cf.geekdo-images.com/E_-9WT4_6-kABS796Q-piA__square100@2x/img/jXM5lGG-gVz96db4txXl3r4frQM=/143x0:871x576/fit-in/200x200/filters:fill(blur):strip_icc()/pic4162054.png",
+      "thumbnail": "images/thumbnails/228855.png",
+      "image": "images/full/228855.png",
+      "description": "Fight to keep your party alive as darkness brings death and destruction.",
+      "rawScore": 5.892825583298611,
+      "recommendedBy": [
+        {
+          "ownedId": "306735",
+          "ownedName": "Under Falling Skies",
+          "userRating": 10,
+          "bggRecRank": 9,
+          "contributionScore": 3.33
+        },
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 23,
+          "contributionScore": 1.33
+        },
+        {
+          "ownedId": "352697",
+          "ownedName": "Resist!",
+          "userRating": 7,
+          "bggRecRank": 16,
+          "contributionScore": 1.22
+        }
+      ],
+      "matchScore": 8.9,
+      "minPlayers": 1,
+      "maxPlayers": 4,
+      "playingTime": 80,
+      "highResUrl": "https://cf.geekdo-images.com/E_-9WT4_6-kABS796Q-piA__itemrep/img/EHwGyGjMjnrN7p9hsJt91outNQs=/fit-in/246x300/filters:strip_icc()/pic4162054.png"
     },
     {
       "objectId": "129556",
