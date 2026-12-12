@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T08:14:51.561Z",
+  "generatedAt": "2026-12-12T23:10:58.901Z",
   "total": 400,
   "recommendations": [
     {
@@ -644,7 +644,7 @@
       "thumbnail": "images/thumbnails/254640.png",
       "image": "images/full/254640.png",
       "description": "Give unique one-word clues so someone can guess one word!",
-      "rawScore": 17.078519428426702,
+      "rawScore": 16.945715418021997,
       "recommendedBy": [
         {
           "ownedId": "284083",
@@ -668,13 +668,6 @@
           "contributionScore": 1.65
         },
         {
-          "ownedId": "244522",
-          "ownedName": "That&#039;s Pretty Clever!",
-          "userRating": 8,
-          "bggRecRank": 22,
-          "contributionScore": 1.36
-        },
-        {
           "ownedId": "133473",
           "ownedName": "Sushi Go!",
           "userRating": 8,
@@ -684,6 +677,13 @@
         {
           "ownedId": "274960",
           "ownedName": "Point Salad",
+          "userRating": 8,
+          "bggRecRank": 27,
+          "contributionScore": 1.23
+        },
+        {
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
           "bggRecRank": 27,
           "contributionScore": 1.23
@@ -717,7 +717,7 @@
           "contributionScore": 1.02
         }
       ],
-      "matchScore": 58.5,
+      "matchScore": 58.1,
       "minPlayers": 3,
       "maxPlayers": 7,
       "playingTime": 60,
@@ -1456,7 +1456,7 @@
       "thumbnail": "images/thumbnails/269207.jpg",
       "image": "images/full/269207.jpg",
       "description": "\"Build your way to the best Tavern in town with this deckbuilding dice drafting game\"",
-      "rawScore": 11.349138550359786,
+      "rawScore": 11.192907622897685,
       "recommendedBy": [
         {
           "ownedId": "223040",
@@ -1469,8 +1469,8 @@
           "ownedId": "244522",
           "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
-          "bggRecRank": 7,
-          "contributionScore": 2.42
+          "bggRecRank": 8,
+          "contributionScore": 2.26
         },
         {
           "ownedId": "349463",
@@ -1487,7 +1487,7 @@
           "contributionScore": 1.07
         }
       ],
-      "matchScore": 20.9,
+      "matchScore": 20.6,
       "minPlayers": 2,
       "maxPlayers": 4,
       "playingTime": 60,
@@ -1792,7 +1792,7 @@
       "thumbnail": "images/thumbnails/224037.png",
       "image": "images/full/224037.png",
       "description": "Swap one-word coded clues with your partner, trying to identify specific word cards.",
-      "rawScore": 8.229541525219487,
+      "rawScore": 8.302021758705557,
       "recommendedBy": [
         {
           "ownedId": "277085",
@@ -1812,8 +1812,8 @@
           "ownedId": "244522",
           "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
-          "bggRecRank": 13,
-          "contributionScore": 1.78
+          "bggRecRank": 12,
+          "contributionScore": 1.85
         },
         {
           "ownedId": "1198",
@@ -1830,7 +1830,7 @@
           "contributionScore": 1.22
         }
       ],
-      "matchScore": 16.9,
+      "matchScore": 17.1,
       "minPlayers": 2,
       "maxPlayers": 2,
       "playingTime": 30,
@@ -2191,14 +2191,14 @@
       "thumbnail": "images/thumbnails/118048.jpg",
       "image": "images/full/118048.jpg",
       "description": "Outwit your rival by selecting where to place nomad workers on a dynamic desert grid.",
-      "rawScore": 6.814111105096332,
+      "rawScore": 6.970342032558435,
       "recommendedBy": [
         {
           "ownedId": "244522",
           "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
-          "bggRecRank": 8,
-          "contributionScore": 2.26
+          "bggRecRank": 7,
+          "contributionScore": 2.42
         },
         {
           "ownedId": "34635",
@@ -2222,7 +2222,7 @@
           "contributionScore": 1.19
         }
       ],
-      "matchScore": 12.6,
+      "matchScore": 12.8,
       "minPlayers": 2,
       "maxPlayers": 2,
       "playingTime": 60,
@@ -2740,55 +2740,6 @@
       "highResUrl": "https://cf.geekdo-images.com/eCdiHCB9OobumwaGl4dbOQ__itemrep@2x/img/vAcMMGbSIA2A9ZnmyERQxLa04XQ=/fit-in/492x600/filters:strip_icc()/pic6204967.png"
     },
     {
-      "objectId": "217372",
-      "name": "The Quest for El Dorado",
-      "yearPublished": "2017",
-      "bggRating": 7.72,
-      "bggRank": 119,
-      "numVoters": 34236,
-      "numFans": 2083,
-      "coverUrl": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__square100@2x/img/cecD9_WYLK8q3ZX1o2YQsLGc6p0=/200x200/filters:strip_icc()/pic7945692.jpg",
-      "thumbnail": "images/thumbnails/217372.jpg",
-      "image": "images/full/217372.jpg",
-      "description": "Expedition leaders race in dense South American jungle to the legendary golden city.",
-      "rawScore": 5.140046632097336,
-      "recommendedBy": [
-        {
-          "ownedId": "291453",
-          "ownedName": "SCOUT",
-          "userRating": 8,
-          "bggRecRank": 26,
-          "contributionScore": 1.26
-        },
-        {
-          "ownedId": "244522",
-          "ownedName": "That&#039;s Pretty Clever!",
-          "userRating": 8,
-          "bggRecRank": 28,
-          "contributionScore": 1.21
-        },
-        {
-          "ownedId": "9674",
-          "ownedName": "Ingenious",
-          "userRating": 7,
-          "bggRecRank": 8,
-          "contributionScore": 1.73
-        },
-        {
-          "ownedId": "50",
-          "ownedName": "Lost Cities",
-          "userRating": 7,
-          "bggRecRank": 27,
-          "contributionScore": 0.94
-        }
-      ],
-      "matchScore": 9.6,
-      "minPlayers": 2,
-      "maxPlayers": 4,
-      "playingTime": 60,
-      "highResUrl": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__itemrep@2x/img/WRMjcTjRqs1icMySG0dxNIkLJvc=/fit-in/492x600/filters:strip_icc()/pic7945692.jpg"
-    },
-    {
       "objectId": "8203",
       "name": "Hey, That's My Fish!",
       "yearPublished": "2003",
@@ -3269,9 +3220,9 @@
       "name": "Port Royal",
       "yearPublished": "2014",
       "bggRating": 7.1,
-      "bggRank": 642,
-      "numVoters": 19437,
-      "numFans": 673,
+      "bggRank": 645,
+      "numVoters": 19482,
+      "numFans": 674,
       "coverUrl": "https://cf.geekdo-images.com/9lQIIxg_l6G-ZWmTqEHlOA__square100@2x/img/B7q-02VkoRmh0nQea7toielzbhc=/0x0:1119x1119/200x200/filters:strip_icc()/pic1949286.jpg",
       "thumbnail": "images/thumbnails/156009.jpg",
       "image": "images/full/156009.jpg",
@@ -3727,6 +3678,48 @@
       "highResUrl": "https://cf.geekdo-images.com/rE37bpTHbMlei9RJYCJPoQ__itemrep/img/cfe1ddJRF5ZJX9kmALou7rP67R0=/fit-in/246x300/filters:strip_icc()/pic6938099.png"
     },
     {
+      "objectId": "183251",
+      "name": "Karuba",
+      "yearPublished": "2015",
+      "bggRating": 7.16,
+      "bggRank": 673,
+      "numVoters": 12101,
+      "numFans": 402,
+      "coverUrl": "https://cf.geekdo-images.com/hhV3JiYZUHEi_glLhC0v8w__square100@2x/img/Qpl1yC8BfsoWDAo03P4XPRSCX34=/0x0:1546x1546/200x200/filters:strip_icc()/pic2727088.jpg",
+      "thumbnail": "images/thumbnails/183251.jpg",
+      "image": "images/full/183251.jpg",
+      "description": "Forge a path through the jungle, pick up gems along the way and reach the temples.",
+      "rawScore": 4.415610447150126,
+      "recommendedBy": [
+        {
+          "ownedId": "153318",
+          "ownedName": "Dimension",
+          "userRating": 8,
+          "bggRecRank": 13,
+          "contributionScore": 1.78
+        },
+        {
+          "ownedId": "353288",
+          "ownedName": "Trekking Through History",
+          "userRating": 8,
+          "bggRecRank": 20,
+          "contributionScore": 1.43
+        },
+        {
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
+          "userRating": 8,
+          "bggRecRank": 28,
+          "contributionScore": 1.21
+        }
+      ],
+      "matchScore": 6.6,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 40,
+      "highResUrl": "https://cf.geekdo-images.com/hhV3JiYZUHEi_glLhC0v8w__itemrep@2x/img/9XHkVwZeLT8NPa6gbD22GRKx1bE=/fit-in/492x600/filters:strip_icc()/pic2727088.jpg"
+    },
+    {
       "objectId": "298065",
       "name": "Santa Monica",
       "yearPublished": "2020",
@@ -3865,6 +3858,48 @@
       "maxPlayers": 2,
       "playingTime": 30,
       "highResUrl": "https://cf.geekdo-images.com/EofS3EhloTaqeC_OYQu_UA__itemrep@2x/img/s7TK5SHpyw9cICAUzPugNAFf3VY=/fit-in/492x600/filters:strip_icc()/pic6568627.jpg"
+    },
+    {
+      "objectId": "217372",
+      "name": "The Quest for El Dorado",
+      "yearPublished": "2017",
+      "bggRating": 7.72,
+      "bggRank": 119,
+      "numVoters": 34236,
+      "numFans": 2083,
+      "coverUrl": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__square100@2x/img/cecD9_WYLK8q3ZX1o2YQsLGc6p0=/200x200/filters:strip_icc()/pic7945692.jpg",
+      "thumbnail": "images/thumbnails/217372.jpg",
+      "image": "images/full/217372.jpg",
+      "description": "Expedition leaders race in dense South American jungle to the legendary golden city.",
+      "rawScore": 3.9305603184678084,
+      "recommendedBy": [
+        {
+          "ownedId": "291453",
+          "ownedName": "SCOUT",
+          "userRating": 8,
+          "bggRecRank": 26,
+          "contributionScore": 1.26
+        },
+        {
+          "ownedId": "9674",
+          "ownedName": "Ingenious",
+          "userRating": 7,
+          "bggRecRank": 8,
+          "contributionScore": 1.73
+        },
+        {
+          "ownedId": "50",
+          "ownedName": "Lost Cities",
+          "userRating": 7,
+          "bggRecRank": 27,
+          "contributionScore": 0.94
+        }
+      ],
+      "matchScore": 6.3,
+      "minPlayers": 2,
+      "maxPlayers": 4,
+      "playingTime": 60,
+      "highResUrl": "https://cf.geekdo-images.com/b5VyYjNfAxJ4Z-Dx2UWlqg__itemrep@2x/img/WRMjcTjRqs1icMySG0dxNIkLJvc=/fit-in/492x600/filters:strip_icc()/pic7945692.jpg"
     },
     {
       "objectId": "107529",
@@ -4110,6 +4145,41 @@
       "maxPlayers": 4,
       "playingTime": 40,
       "highResUrl": "https://cf.geekdo-images.com/7ss8vpQG84U9z2mTHBaDQw__itemrep@2x/img/ep4jinjmTy8uyjRHX5BP_caxRxw=/fit-in/492x600/filters:strip_icc()/pic8700836.jpg"
+    },
+    {
+      "objectId": "148949",
+      "name": "Istanbul",
+      "yearPublished": "2014",
+      "bggRating": 7.53,
+      "bggRank": 198,
+      "numVoters": 34179,
+      "numFans": 1480,
+      "coverUrl": "https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__square100@2x/img/IuRWz9rCla-va_b99_nfDo1EH5w=/0x0:644x644/200x200/filters:strip_icc()/pic1885326.jpg",
+      "thumbnail": "images/thumbnails/148949.jpg",
+      "image": "images/full/148949.jpg",
+      "description": "Send your assistants through the shops of Istanbul as you race to acquire rubies.",
+      "rawScore": 4.572638959439248,
+      "recommendedBy": [
+        {
+          "ownedId": "34635",
+          "ownedName": "Stone Age",
+          "userRating": 8,
+          "bggRecRank": 5,
+          "contributionScore": 2.86
+        },
+        {
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
+          "userRating": 8,
+          "bggRecRank": 14,
+          "contributionScore": 1.71
+        }
+      ],
+      "matchScore": 6,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 60,
+      "highResUrl": "https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__itemrep@2x/img/7M4DuykimLwk9ih0vhZchHmZRVw=/fit-in/492x600/filters:strip_icc()/pic1885326.jpg"
     },
     {
       "objectId": "419074",
@@ -5253,41 +5323,6 @@
       "highResUrl": "https://cf.geekdo-images.com/BCIR6yORf7eVat2VzPtArQ__itemrep@2x/img/pt-21G3vdHZbXK93W5ksXF0rD8c=/fit-in/492x600/filters:strip_icc()/pic8061612.jpg"
     },
     {
-      "objectId": "270314",
-      "name": "Ohanami",
-      "yearPublished": "2019",
-      "bggRating": 7.26,
-      "bggRank": 1006,
-      "numVoters": 4879,
-      "numFans": 282,
-      "coverUrl": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__square100@2x/img/4rWfDNpX_xDyij1zOXQtFj6tUBA=/0x346:2103x2449/200x200/filters:strip_icc()/pic5591129.png",
-      "thumbnail": "images/thumbnails/270314.png",
-      "image": "images/full/270314.png",
-      "description": "Create the best Zen garden by harmonising water, vegetation, stones and sakura trees.",
-      "rawScore": 3.5012632909388044,
-      "recommendedBy": [
-        {
-          "ownedId": "244522",
-          "ownedName": "That&#039;s Pretty Clever!",
-          "userRating": 8,
-          "bggRecRank": 10,
-          "contributionScore": 2.02
-        },
-        {
-          "ownedId": "131260",
-          "ownedName": "Qwixx",
-          "userRating": 7,
-          "bggRecRank": 11,
-          "contributionScore": 1.48
-        }
-      ],
-      "matchScore": 4.4,
-      "minPlayers": 2,
-      "maxPlayers": 4,
-      "playingTime": 20,
-      "highResUrl": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__itemrep@2x/img/g-qUKsQUlI-M9_aDUG_7-l3d-pM=/fit-in/492x600/filters:strip_icc()/pic5591129.png"
-    },
-    {
       "objectId": "28086",
       "name": "Age of War",
       "yearPublished": "2006",
@@ -5708,39 +5743,39 @@
       "highResUrl": "https://cf.geekdo-images.com/tBbItW7cMRyMDbhE6MjI7A__itemrep@2x/img/BkJ6lBQphOfzKaPRRmDPvEykzBg=/fit-in/492x600/filters:strip_icc()/pic8379521.jpg"
     },
     {
-      "objectId": "183251",
-      "name": "Karuba",
-      "yearPublished": "2015",
-      "bggRating": 7.16,
-      "bggRank": 673,
-      "numVoters": 12101,
-      "numFans": 402,
-      "coverUrl": "https://cf.geekdo-images.com/hhV3JiYZUHEi_glLhC0v8w__square100@2x/img/Qpl1yC8BfsoWDAo03P4XPRSCX34=/0x0:1546x1546/200x200/filters:strip_icc()/pic2727088.jpg",
-      "thumbnail": "images/thumbnails/183251.jpg",
-      "image": "images/full/183251.jpg",
-      "description": "Forge a path through the jungle, pick up gems along the way and reach the temples.",
-      "rawScore": 3.206124133520599,
+      "objectId": "270314",
+      "name": "Ohanami",
+      "yearPublished": "2019",
+      "bggRating": 7.26,
+      "bggRank": 1010,
+      "numVoters": 4904,
+      "numFans": 282,
+      "coverUrl": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__square100@2x/img/4rWfDNpX_xDyij1zOXQtFj6tUBA=/0x346:2103x2449/200x200/filters:strip_icc()/pic5591129.png",
+      "thumbnail": "images/thumbnails/270314.png",
+      "image": "images/full/270314.png",
+      "description": "Create the best Zen garden by harmonising water, vegetation, stones and sakura trees.",
+      "rawScore": 3.252446216351775,
       "recommendedBy": [
         {
-          "ownedId": "153318",
-          "ownedName": "Dimension",
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
           "bggRecRank": 13,
           "contributionScore": 1.78
         },
         {
-          "ownedId": "353288",
-          "ownedName": "Trekking Through History",
-          "userRating": 8,
-          "bggRecRank": 20,
-          "contributionScore": 1.43
+          "ownedId": "131260",
+          "ownedName": "Qwixx",
+          "userRating": 7,
+          "bggRecRank": 11,
+          "contributionScore": 1.48
         }
       ],
-      "matchScore": 4,
+      "matchScore": 4.1,
       "minPlayers": 2,
       "maxPlayers": 4,
-      "playingTime": 40,
-      "highResUrl": "https://cf.geekdo-images.com/hhV3JiYZUHEi_glLhC0v8w__itemrep@2x/img/9XHkVwZeLT8NPa6gbD22GRKx1bE=/fit-in/492x600/filters:strip_icc()/pic2727088.jpg"
+      "playingTime": 20,
+      "highResUrl": "https://cf.geekdo-images.com/U05-_kgQMravE5OLGuYRnw__itemrep@2x/img/g-qUKsQUlI-M9_aDUG_7-l3d-pM=/fit-in/492x600/filters:strip_icc()/pic5591129.png"
     },
     {
       "objectId": "353152",
@@ -6496,18 +6531,18 @@
       "thumbnail": "images/thumbnails/176494.jpg",
       "image": "images/full/176494.jpg",
       "description": "Build your kingdom as Chieftain one tile at a time and rule all of Scotland!",
-      "rawScore": 2.7610790821862583,
+      "rawScore": 2.7289691693518137,
       "recommendedBy": [
-        {
-          "ownedId": "244522",
-          "ownedName": "That&#039;s Pretty Clever!",
-          "userRating": 8,
-          "bggRecRank": 21,
-          "contributionScore": 1.4
-        },
         {
           "ownedId": "34635",
           "ownedName": "Stone Age",
+          "userRating": 8,
+          "bggRecRank": 22,
+          "contributionScore": 1.36
+        },
+        {
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
           "userRating": 8,
           "bggRecRank": 22,
           "contributionScore": 1.36
@@ -7834,34 +7869,6 @@
       "maxPlayers": 4,
       "playingTime": 15,
       "highResUrl": "https://cf.geekdo-images.com/iHb8WDiiwCpcqfG1YK2z4Q__itemrep@2x/img/cSoQCiphn2wPIxezQgcADZsHgdg=/fit-in/492x600/filters:strip_icc()/pic8612715.png"
-    },
-    {
-      "objectId": "148949",
-      "name": "Istanbul",
-      "yearPublished": "2014",
-      "bggRating": 7.53,
-      "bggRank": 198,
-      "numVoters": 34179,
-      "numFans": 1480,
-      "coverUrl": "https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__square100@2x/img/IuRWz9rCla-va_b99_nfDo1EH5w=/0x0:644x644/200x200/filters:strip_icc()/pic1885326.jpg",
-      "thumbnail": "images/thumbnails/148949.jpg",
-      "image": "images/full/148949.jpg",
-      "description": "Send your assistants through the shops of Istanbul as you race to acquire rubies.",
-      "rawScore": 2.8621670111997313,
-      "recommendedBy": [
-        {
-          "ownedId": "34635",
-          "ownedName": "Stone Age",
-          "userRating": 8,
-          "bggRecRank": 5,
-          "contributionScore": 2.86
-        }
-      ],
-      "matchScore": 3,
-      "minPlayers": 2,
-      "maxPlayers": 5,
-      "playingTime": 60,
-      "highResUrl": "https://cf.geekdo-images.com/PHH9Mreen2sBcxV6ZsE3ew__itemrep@2x/img/7M4DuykimLwk9ih0vhZchHmZRVw=/fit-in/492x600/filters:strip_icc()/pic1885326.jpg"
     },
     {
       "objectId": "73761",
@@ -12176,6 +12183,34 @@
       "highResUrl": "https://cf.geekdo-images.com/QQORYhW71egFo7TltL1L-w__itemrep/img/d1VbzSw26EHYhdcXTnFaxNzToEs=/fit-in/246x300/filters:strip_icc()/pic7268782.png"
     },
     {
+      "objectId": "203427",
+      "name": "Fabled Fruit",
+      "yearPublished": "2016",
+      "bggRating": 6.98,
+      "bggRank": 1194,
+      "numVoters": 6524,
+      "numFans": 220,
+      "coverUrl": "https://cf.geekdo-images.com/as7-SsHhtfKyuTbhHVCEkg__square100@2x/img/g4d-d6n4mGrpgYiqpVy0unz5L-g=/0x0:700x700/200x200/filters:strip_icc()/pic3086825.jpg",
+      "thumbnail": "images/thumbnails/203427.jpg",
+      "image": "images/full/203427.jpg",
+      "description": "Collect fruit and craft delicious juices while your action options change and shift.",
+      "rawScore": 1.6000000000000003,
+      "recommendedBy": [
+        {
+          "ownedId": "244522",
+          "ownedName": "That&#039;s Pretty Clever!",
+          "userRating": 8,
+          "bggRecRank": 16,
+          "contributionScore": 1.6
+        }
+      ],
+      "matchScore": 1.6,
+      "minPlayers": 2,
+      "maxPlayers": 5,
+      "playingTime": 30,
+      "highResUrl": "https://cf.geekdo-images.com/as7-SsHhtfKyuTbhHVCEkg__itemrep@2x/img/RgABzLmKpIgGELQjyfU3Vr--_2k=/fit-in/492x600/filters:strip_icc()/pic3086825.jpg"
+    },
+    {
       "objectId": "310632",
       "name": "Dice Miner",
       "yearPublished": "2021",
@@ -13714,34 +13749,6 @@
       "maxPlayers": 2,
       "playingTime": 30,
       "highResUrl": "https://cf.geekdo-images.com/HFPcBioixiq_w_7sF2Liag__itemrep@2x/img/I3nGTvRJQem-xbJ-CU6iIPM5r2U=/fit-in/492x600/filters:strip_icc()/pic9620780.png"
-    },
-    {
-      "objectId": "427388",
-      "name": "Tend",
-      "yearPublished": "2025",
-      "bggRating": 7.86,
-      "bggRank": 1212,
-      "numVoters": 2125,
-      "numFans": 832,
-      "coverUrl": "https://cf.geekdo-images.com/4bKDiaLMWzIrbaAL6VlkDQ__square100@2x/img/x1EfcP0UOlMfS8vMlfZjrKlm--0=/0x107:3001x3108/200x200/filters:strip_icc()/pic8386182.png",
-      "thumbnail": "images/thumbnails/427388.png",
-      "image": "images/full/427388.png",
-      "description": "Farm, explore, and fish on an alien world.",
-      "rawScore": 1.2800000000000002,
-      "recommendedBy": [
-        {
-          "ownedId": "459101",
-          "ownedName": "Marvel: Remix the Cosmos",
-          "userRating": 8,
-          "bggRecRank": 25,
-          "contributionScore": 1.28
-        }
-      ],
-      "matchScore": 1.4,
-      "minPlayers": 1,
-      "maxPlayers": 6,
-      "playingTime": 90,
-      "highResUrl": "https://cf.geekdo-images.com/4bKDiaLMWzIrbaAL6VlkDQ__itemrep@2x/img/N5dzXziQhP8D24vNq6XGVGiFiSI=/fit-in/492x600/filters:strip_icc()/pic8386182.png"
     }
   ]
 }
