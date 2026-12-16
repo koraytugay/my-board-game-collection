@@ -1,8 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="33" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
+<?xml version="1.0" encoding="utf-8"?><plays  username="koraytugay" userid="4151779" total="34" page="1" termsofuse="https://boardgamegeek.com/xmlapi/termsofuse">
 <play id="122144670" date="2026-12-15" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
 			<item name="For Sale" objecttype="thing" objectid="172">
 				<subtypes>
 										<subtype value="boardgame" />
+									</subtypes>
+			</item>
+								</play>
+<play id="122162192" date="2026-12-15" quantity="2" length="20" incomplete="0" nowinstats="0" location="">
+			<item name="Monopoly Deal Pocket" objecttype="thing" objectid="164840">
+				<subtypes>
+										<subtype value="boardgame" />
+										<subtype value="boardgameimplementation" />
 									</subtypes>
 			</item>
 								</play>
