@@ -9,8 +9,9 @@ async function fetchCollection() {
     const controlsEl = document.getElementById('controls');
 
     try {
-        const [collection, forTradeRes, designersRes, skippedSellersData] = await Promise.all([
+        const [tradeGames, buyGames, forTradeRes, designersRes, skippedSellersData] = await Promise.all([
             getCollection('wantintrade'),
+            getCollection('wanttobuy'),
             fetch('fortrade.json').then(res => res.ok ? res.json() : { games: {} }).catch(() => ({ games: {} })),
             fetch('designers.json').then(res => res.ok ? res.json() : {}).catch(() => ({})),
             fetch('skipped-sellers.json').then(res => res.ok ? res.json() : []).catch(() => [])
@@ -20,6 +21,10 @@ async function fetchCollection() {
         if (Array.isArray(skippedSellersData)) {
             skippedSellersData.forEach(s => skippedBggSellers.add(String(s).toLowerCase()));
         }
+
+        // Want in Trade and Want to Buy games, each once.
+        const seen = new Set();
+        const collection = [...tradeGames, ...buyGames].filter(g => !seen.has(g.objectId) && seen.add(g.objectId));
 
         allGames = collection.map(game => ({
             ...game,

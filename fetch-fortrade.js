@@ -1,5 +1,5 @@
 // fetch-fortrade.js
-// For every game on the "Want in Trade" list, finds the BGG users who have that game marked "For Trade"
+// For every game on the "Want in Trade" or "Want to Buy" list, finds the BGG users who have that game marked "For Trade"
 // and keeps the ones in the configured country (Canada by default). Output: fortrade.json.
 //
 // Uses BGG's public collections endpoint (no login). It rate-limits hard, so requests are slow and
@@ -34,7 +34,8 @@ function decodeEntities(text) {
         .replace(/&quot;/g, '"').replace(/&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 }
 
-// Games marked "Want in Trade" (want="1") in collection.xml, same rule as the Want in Trade page.
+// Games marked "Want in Trade" (want="1") or "Want to Buy" (wanttobuy="1") in collection.xml,
+// the same games the For Trade page shows.
 function parseWantInTradeGames(xml) {
     const games = [];
     for (const m of xml.matchAll(/<item\b([^>]*)>([\s\S]*?)<\/item>/g)) {
@@ -43,7 +44,7 @@ function parseWantInTradeGames(xml) {
         const subtype = (attrs.match(/subtype="([^"]*)"/) || [])[1];
         const id = (attrs.match(/objectid="(\d+)"/) || [])[1];
         if (!id || (subtype !== 'boardgame' && subtype !== 'boardgameexpansion')) continue;
-        if (!/<status\b[^>]*\bwant="1"/.test(body)) continue;
+        if (!/<status\b[^>]*\b(want|wanttobuy)="1"/.test(body)) continue;
         const name = (body.match(/<name\b[^>]*>([^<]*)<\/name>/) || [])[1];
         games.push({ id, name: name ? decodeEntities(name) : id });
     }

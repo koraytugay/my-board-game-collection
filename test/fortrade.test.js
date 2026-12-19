@@ -3,13 +3,14 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { parseWantInTradeGames, summarize } = require('../fetch-fortrade');
 
-test('only boardgames marked want="1" are picked, names decoded', () => {
+test('only boardgames marked want="1" or wanttobuy="1" are picked, names decoded', () => {
     const xml = `<items>
       <item objecttype="thing" objectid="1" subtype="boardgame"><name sortindex="1">Aeon&#039;s End</name><status own="0" want="1" /></item>
       <item objecttype="thing" objectid="2" subtype="boardgame"><name>Owned</name><status own="1" want="0" /></item>
       <item objecttype="thing" objectid="3" subtype="boardgameaccessory"><name>Sleeves</name><status want="1" /></item>
+      <item objecttype="thing" objectid="4" subtype="boardgame"><name>Buy Only</name><status own="0" want="0" wanttobuy="1" /></item>
     </items>`;
-    assert.deepEqual(parseWantInTradeGames(xml), [{ id: '1', name: "Aeon's End" }]);
+    assert.deepEqual(parseWantInTradeGames(xml), [{ id: '1', name: "Aeon's End" }, { id: '4', name: 'Buy Only' }]);
 });
 
 const listing = (username, isocountry, extra = {}) => ({
