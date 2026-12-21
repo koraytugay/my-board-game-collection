@@ -214,6 +214,8 @@ async function showGameDetails(objectId) {
     }
     const ownedEntry = gdCachedCollection.find(g => String(g.objectId) === String(objectId));
     bestAtList = mergeBestAt(bestAtList, ownedEntry?.addBestAt);
+    // A count that is best is also recommended, overrides included.
+    const recommendedAtList = mergeBestAt(gdCachedBestAt?.[objectId]?.recommendedAt, bestAtList);
 
     // Designers text
     const designersText = designersList.length > 0 ? designersList.join(', ') : '';
@@ -297,7 +299,8 @@ async function showGameDetails(objectId) {
                     <div class="kt-stat kt-stat--inset">
                         <div class="kt-stat__label">Players</div>
                         <div class="kt-stat__value">${playersText}</div>${bestAtList.length > 0 ? `
-                        <div class="kt-stat__sub">Best: ${escapeHtml(bestAtList.join(', '))}</div>` : ''}
+                        <div class="kt-stat__sub">Best: ${escapeHtml(bestAtList.join(', '))}</div>` : ''}${recommendedAtList.length > 0 ? `
+                        <div class="kt-stat__sub">Recommended: ${escapeHtml(recommendedAtList.join(', '))}</div>` : ''}
                     </div>
                     <div class="kt-stat kt-stat--inset">
                         <div class="kt-stat__label">Play Time</div>

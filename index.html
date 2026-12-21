@@ -15,6 +15,30 @@
     <title>My Board Game Collection</title>
     <link rel="stylesheet" href="https://koraytugay.github.io/kt-styles/dist/kt.min.css">
     <link rel="stylesheet" href="store-chips.css">
+    <style>
+        /* Cover gallery: whole covers in rows of one height, justified to both edges. */
+        .cover-gallery { --row-h: 200px; display: flex; flex-wrap: wrap; gap: var(--kt-space-4); }
+        .cover-gallery--large { --row-h: 280px; }
+        .cover-gallery--small { --row-h: 130px; }
+        /* Soaks up the last row's spare width so its covers keep their row height. */
+        .cover-gallery::after { content: ''; flex-grow: 1000000; }
+        .cover {
+            --ratio: 1;
+            flex: calc(var(--ratio) * 100) 1 calc(var(--ratio) * var(--row-h));
+            aspect-ratio: var(--ratio);
+            box-sizing: content-box;
+            padding: 6px;
+            border: 1px solid var(--kt-border);
+            border-radius: var(--kt-radius-md);
+            overflow: hidden;
+            background: var(--kt-surface);
+            cursor: pointer;
+            transition: transform var(--kt-transition-fast), box-shadow var(--kt-transition-fast);
+        }
+        .cover:hover { transform: translateY(-2px); box-shadow: var(--kt-shadow-lg); }
+        .cover img { display: block; width: 100%; height: 100%; border-radius: var(--kt-radius-sm); }
+        .cover-gallery .kt-empty { flex-basis: 100%; }
+    </style>
 </head>
 <body>
     <div class="kt-container">
@@ -55,9 +79,9 @@
                 <div class="kt-field kt-field--inline">
                     <label class="kt-field__label" for="view-mode">View</label>
                     <select class="kt-select" id="view-mode" onchange="changeViewMode(this.value)">
-                        <option value="grid">Grid</option>
-                        <option value="compact">Compact</option>
-                        <option value="list">List</option>
+                        <option value="large">Large</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="small">Small</option>
                     </select>
                 </div>
 

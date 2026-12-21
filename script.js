@@ -1,7 +1,7 @@
 let allGames = [];
 let filteredGames = [];
 let currentSort = 'name';
-let currentViewMode = 'grid';
+let currentViewMode = 'medium';
 
 async function fetchCollection() {
     const loadingEl = document.getElementById('loading');
@@ -194,15 +194,9 @@ function applyFilters() {
 function renderGames() {
     const gamesGridEl = document.getElementById('games-grid');
     
-    // Use the classes defined in styles.css
-    if (currentViewMode === 'grid') {
-        gamesGridEl.className = 'kt-grid';
-    } else if (currentViewMode === 'compact') {
-        gamesGridEl.className = 'kt-grid kt-grid--compact';
-    } else if (currentViewMode === 'list') {
-        gamesGridEl.className = 'kt-grid kt-grid--list';
-    }
-    
+    // Cover gallery; the view mode picks the row height.
+    gamesGridEl.className = `cover-gallery cover-gallery--${currentViewMode}`;
+
     if (filteredGames.length === 0) {
         gamesGridEl.innerHTML = '<div class="kt-empty">No games match your filters</div>';
         return;
@@ -214,9 +208,12 @@ function renderGames() {
     });
 }
 
+// A whole, untrimmed cover. Its box takes the image's aspect ratio once loaded, so each row
+// of the gallery is one height and is filled edge to edge.
 function createGameCard(game) {
     const card = document.createElement('div');
-    card.className = 'kt-media-card kt-media-card--top kt-media-card--interactive';
+    card.className = 'cover';
+    card.title = game.name;
     card.onclick = () => {
         if (typeof showGameDetails === 'function') {
             showGameDetails(game.objectId);
@@ -225,34 +222,16 @@ function createGameCard(game) {
         }
     };
 
-    let badgesHtml = '';
-    if (game.numPlays === 0) badgesHtml += '<span class="kt-badge kt-badge--dark">Unplayed</span>';
-    if (game.minPlayers <= 1) badgesHtml += '<span class="kt-badge kt-badge--dark">Solo</span>';
-    if (game.rating >= 8) badgesHtml += '<span class="kt-badge kt-badge--dark">Highly Rated</span>';
-    if (game.myRating >= 9) badgesHtml += '<span class="kt-badge kt-badge--dark">Favorite</span>';
-
-    card.innerHTML = `
-        <div class="kt-media-card__media">
-            <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" 
-             alt="${game.name}"
-             loading="lazy"
-             onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=No+Image';">
-            <div class="kt-media-card__badges">${badgesHtml}</div>
-        </div>
-        <div class="kt-media-card__body">
-            <div class="kt-media-card__title">${game.name}</div>
-            <div class="kt-media-card__subtitle">${game.yearPublished !== 'N/A' ? game.yearPublished : ''}</div>
-            <div class="kt-media-card__meta">
-                <div class="kt-meta-item"><span>👥</span> ${game.minPlayers}-${game.maxPlayers}</div>
-                <div class="kt-meta-item"><span>⏱️</span> ${game.playingTime} min</div>
-                <div class="kt-meta-item"><span>⭐</span> ${game.rating.toFixed(1)}</div>
-                ${game.myRating > 0 ? `<div class="kt-meta-item"><span>💚</span> ${game.myRating.toFixed(1)}</div>` : ''}
-                <div class="kt-meta-item"><span>🎲</span> ${game.numPlays} plays</div>
-                ${game.lastPlayed ? `<div class="kt-meta-item"><span>📅</span> ${game.lastPlayed}</div>` : ''}
-                ${game.bestAt && game.bestAt.length > 0 ? `<div class="kt-meta-item kt-meta-item--full" title="Community best: ${game.bestAt.join(', ')}"><span>✨</span> Best: ${game.bestAt.join(', ')}</div>` : ''}
-            </div>
-        </div>
-    `;
+    const img = document.createElement('img');
+    img.alt = game.name;
+    img.loading = 'lazy';
+    img.src = game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
+    img.onload = () => card.style.setProperty('--ratio', img.naturalWidth / img.naturalHeight);
+    img.onerror = () => {
+        img.onerror = null;
+        img.src = 'https://via.placeholder.com/300x300?text=No+Image';
+    };
+    card.appendChild(img);
     return card;
 }
 
