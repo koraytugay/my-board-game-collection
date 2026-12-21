@@ -30,7 +30,7 @@ async function fetchCollection() {
             ...game,
             forTrade: forTradeRes.games?.[game.objectId] || null,
             designers: designersRes[game.objectId]?.designers || []
-        }));
+        })).filter(game => getActiveTraders(game).length > 0);  // only games someone in Canada offers
         
         populateDesignerFilter();
         populateSellerFilter();
@@ -161,14 +161,12 @@ function applyFilters() {
     const searchInput = document.getElementById('search-input');
     const ratingFilter = document.getElementById('rating-filter');
     const playerCountFilter = document.getElementById('player-count');
-    const inStockCheckbox = document.getElementById('in-stock-only');
     const sellerFilter = document.getElementById('seller-filter');
     const designerFilter = document.getElementById('designer-filter');
 
     const searchTerm = searchInput ? searchInput.value.toLowerCase().trim() : '';
     const ratingVal = ratingFilter ? ratingFilter.value : 'all';
     const playerCountVal = playerCountFilter ? playerCountFilter.value : 'all';
-    const inStockOnly = inStockCheckbox ? inStockCheckbox.checked : false;
     const sellerVal = sellerFilter ? sellerFilter.value : 'all';
     const designerVal = designerFilter ? designerFilter.value : 'all';
 
@@ -197,11 +195,6 @@ function applyFilters() {
 
         const activeListings = getActiveTraders(game);
 
-        let matchesStock = true;
-        if (inStockOnly) {
-            matchesStock = activeListings.length > 0;
-        }
-
         let matchesSeller = true;
         if (sellerVal !== 'all') {
             matchesSeller = activeListings.some(l => l.username.toLowerCase() === sellerVal.toLowerCase());
@@ -213,7 +206,7 @@ function applyFilters() {
             matchesDesigner = designers.some(d => d.toLowerCase() === designerVal.toLowerCase());
         }
 
-        return matchesSearch && matchesRating && matchesPlayers && matchesStock && matchesSeller && matchesDesigner;
+        return matchesSearch && matchesRating && matchesPlayers && matchesSeller && matchesDesigner;
     });
 
     renderGames();
