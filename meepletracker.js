@@ -69,7 +69,7 @@ async function fetchMeepleTracker() {
         allGames = collection
             .map(game => ({ ...game, lists: listsOf(game), mt: data.games[game.objectId] }))
             .filter(game => game.lists.length > 0)
-            .map(game => ({ ...game, offers: game.mt?.offers || [] }));
+            .map(game => ({ ...game, offers: (game.mt?.offers || []).filter(offer => !isIgnoredStore(offer.store)) }));
 
         populateStoreFilter();
         loadingEl.hidden = true;

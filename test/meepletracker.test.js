@@ -53,7 +53,7 @@ test('skipped matches are dropped by store alias and game name or id', () => {
 
 test('pages add only offers from stores they do not already show', () => {
     const context = vm.createContext({ console });
-    for (const file of ['store-registry.js', 'api.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context);
+    for (const file of ['common.js', 'store-registry.js', 'api.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context);
     const mt = { 1: { offers: [{ store: 'J&J Cards & Collectibles', price: 20 }, { store: '401 Games', price: 30 }, { store: 'Game Nobody', price: 40 }, { store: 'Junk', price: 2 }] } };
     const own = { availability: { jjCards: { available: true, price: '$19' }, fourZeroOneGames: { available: false } } };
     const added = context.getMeepleTrackerOffers(mt, 1, key => context.isGameInStockAtStore(own, key));
@@ -68,8 +68,13 @@ test('email skips games that are only on Like to Have', () => {
 
 test('offers are ordered Canada, BGG, abroad, then by price', () => {
     const context = vm.createContext({ console });
-    for (const file of ['store-registry.js', 'api.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context);
+    for (const file of ['common.js', 'store-registry.js', 'api.js']) vm.runInContext(fs.readFileSync(path.join(__dirname, '..', file), 'utf8'), context);
     const chip = (kind, price, html) => ({ kind, price, html });
     const html = context.orderedChipsHtml([chip('abroad', 1, 'f'), chip('bgg', 2, 'd'), chip('ca', null, 'c'), chip('ca', 30, 'b'), chip('bgg', 9, 'e'), chip('ca', 10, 'a'), chip('ca', 1, '')]);
     assert.equal(html, 'abcdef');
+});
+
+test('offers from ignored stores are left out', () => {
+    const offer = store => ({ store, storeCountry: 'DE', stock: 'InStock', itemPrice: 30, buyUrl: 'u', title: 'T', languages: ['en'] });
+    assert.deepEqual(selectOffers([offer('Spiele-Offensive'), offer('Philibert')]).map(o => o.store), ['Philibert']);
 });

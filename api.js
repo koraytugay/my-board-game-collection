@@ -403,7 +403,7 @@ function getMeepleTrackerOffers(mtGames, gameId, isAlreadyShown = () => false) {
     const entry = mtGames[gameId];
     if (entry?.lists && entry.lists.every(list => list === 'wantintrade')) return [];
     return (entry?.offers || [])
-        .filter(offer => offer.price > 5)
+        .filter(offer => offer.price > 5 && !isIgnoredStore(offer.store))
         .map(offer => {
             const key = findStoreKey(offer.store);
             return { ...offer, key, value: key || `mt:${offer.store}` };

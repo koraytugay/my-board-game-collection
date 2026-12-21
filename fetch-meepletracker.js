@@ -5,13 +5,14 @@
 // (BGG Market), so a game that is only on that list is left out; its other lists keep the tag.
 //
 // Prices saved are item prices, without shipping or import costs. French editions are left out, as are the
-// store matches listed in skipped-matches.js.
+// store matches listed in skipped-matches.js and stores in IGNORED_STORES (common.js).
 //
 // Usage:  node fetch-meepletracker.js [--limit=N]
 const fs = require('fs');
 const path = require('path');
 const { buildStoreKeyAliases } = require('./store-registry');
 const SKIPPED_MATCHES = require('./skipped-matches');
+const { isIgnoredStore } = require('./common');
 
 const COLLECTION_FILE = path.join(__dirname, 'collection.xml');
 const OUTPUT_FILE = path.join(__dirname, 'meepletracker.json');
@@ -75,7 +76,7 @@ function removeSkipped(offers, game, skipped = SKIPPED_MATCHES) {
 function selectOffers(offers) {
     const byStore = new Map();
     for (const offer of offers) {
-        if (offer.stock !== 'InStock' || typeof offer.itemPrice !== 'number' || isFrenchOffer(offer)) continue;
+        if (offer.stock !== 'InStock' || typeof offer.itemPrice !== 'number' || isFrenchOffer(offer) || isIgnoredStore(offer.store)) continue;
         const current = byStore.get(offer.store);
         if (current && current.price <= offer.itemPrice) continue;
         byStore.set(offer.store, {

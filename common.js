@@ -62,6 +62,14 @@ function matchesGameFilters(game, { players = 'all', bestAt = 'all', recommended
     return rating === 'all' || game.rating >= parseFloat(rating);
 }
 
+// Stores whose offers are never shown or saved (MeepleTracker lists them; our own stock check
+// does not visit them).
+const IGNORED_STORES = ['Spiele-Offensive'];
+
+function isIgnoredStore(name) {
+    return IGNORED_STORES.some(store => store.toLowerCase() === String(name || '').trim().toLowerCase());
+}
+
 const COVER_PLACEHOLDER = 'https://via.placeholder.com/300x300?text=No+Image';
 
 // The small cover download-images.js makes (images/covers/<id>.jpg) for a game whose full image
@@ -97,5 +105,5 @@ function nextImageFallback(img) {
 }
 
 if (typeof module !== 'undefined') {
-    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts, playerCounts, matchesGameFilters, coverUrl, coverImgAttrs };
+    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts, playerCounts, matchesGameFilters, coverUrl, coverImgAttrs, isIgnoredStore };
 }
