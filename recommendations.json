@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T16:57:12.276Z",
+  "generatedAt": "2026-12-21T23:04:32.387Z",
   "total": 400,
   "recommendations": [
     {
@@ -934,6 +934,62 @@
       "highResUrl": "https://cf.geekdo-images.com/JSAs8aMopjf8P9JXwTMV7w__itemrep@2x/img/4m6jJpVmh3hdoERiyHfwZ5WH9eU=/fit-in/492x600/filters:strip_icc()/pic9005058.png"
     },
     {
+      "objectId": "296237",
+      "name": "Warp's Edge",
+      "yearPublished": "2020",
+      "bggRating": 7.62,
+      "bggRank": 662,
+      "numVoters": 4735,
+      "numFans": 694,
+      "coverUrl": "https://cf.geekdo-images.com/4W5U-pDY26c8J-dFj0zcpw__square100@2x/img/vI5muJTeNBN1I-f0p7rjdgRZ42U=/0x0:1087x1087/200x200/filters:strip_icc()/pic5115890.png",
+      "thumbnail": "images/thumbnails/296237.png",
+      "image": "images/full/296237.png",
+      "description": "You are alone: power up your ship to fight against a swarm of enemies.",
+      "rawScore": 14.222407206652205,
+      "recommendedBy": [
+        {
+          "ownedId": "306735",
+          "ownedName": "Under Falling Skies",
+          "userRating": 10,
+          "bggRecRank": 3,
+          "contributionScore": 5.77
+        },
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 6,
+          "contributionScore": 2.61
+        },
+        {
+          "ownedId": "352697",
+          "ownedName": "Resist!",
+          "userRating": 8,
+          "bggRecRank": 8,
+          "contributionScore": 2.26
+        },
+        {
+          "ownedId": "376893",
+          "ownedName": "Cyberion",
+          "userRating": 8,
+          "bggRecRank": 10,
+          "contributionScore": 2.02
+        },
+        {
+          "ownedId": "43570",
+          "ownedName": "Friday",
+          "userRating": 7,
+          "bggRecRank": 10,
+          "contributionScore": 1.55
+        }
+      ],
+      "matchScore": 30.1,
+      "minPlayers": 1,
+      "maxPlayers": 1,
+      "playingTime": 45,
+      "highResUrl": "https://cf.geekdo-images.com/4W5U-pDY26c8J-dFj0zcpw__itemrep@2x/img/WQZICAvLHCrlWqZuEM1WR5sX55k=/fit-in/492x600/filters:strip_icc()/pic5115890.png"
+    },
+    {
       "objectId": "413246",
       "name": "Bomb Busters",
       "yearPublished": "2024",
@@ -995,62 +1051,6 @@
       "maxPlayers": 5,
       "playingTime": 30,
       "highResUrl": "https://cf.geekdo-images.com/HpGXIlt5i6T-0jbiQRReOg__itemrep@2x/img/A8_IHx1vZ0zRJVoFoKVorxp9IW0=/fit-in/492x600/filters:strip_icc()/pic8303080.png"
-    },
-    {
-      "objectId": "296237",
-      "name": "Warp's Edge",
-      "yearPublished": "2020",
-      "bggRating": 7.62,
-      "bggRank": 662,
-      "numVoters": 4735,
-      "numFans": 694,
-      "coverUrl": "https://cf.geekdo-images.com/4W5U-pDY26c8J-dFj0zcpw__square100@2x/img/vI5muJTeNBN1I-f0p7rjdgRZ42U=/0x0:1087x1087/200x200/filters:strip_icc()/pic5115890.png",
-      "thumbnail": "images/thumbnails/296237.png",
-      "image": "images/full/296237.png",
-      "description": "You are alone: power up your ship to fight against a swarm of enemies.",
-      "rawScore": 13.872359847480434,
-      "recommendedBy": [
-        {
-          "ownedId": "306735",
-          "ownedName": "Under Falling Skies",
-          "userRating": 10,
-          "bggRecRank": 3,
-          "contributionScore": 5.77
-        },
-        {
-          "ownedId": "352697",
-          "ownedName": "Resist!",
-          "userRating": 8,
-          "bggRecRank": 8,
-          "contributionScore": 2.26
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 8,
-          "contributionScore": 2.26
-        },
-        {
-          "ownedId": "376893",
-          "ownedName": "Cyberion",
-          "userRating": 8,
-          "bggRecRank": 10,
-          "contributionScore": 2.02
-        },
-        {
-          "ownedId": "43570",
-          "ownedName": "Friday",
-          "userRating": 7,
-          "bggRecRank": 10,
-          "contributionScore": 1.55
-        }
-      ],
-      "matchScore": 29.4,
-      "minPlayers": 1,
-      "maxPlayers": 1,
-      "playingTime": 45,
-      "highResUrl": "https://cf.geekdo-images.com/4W5U-pDY26c8J-dFj0zcpw__itemrep@2x/img/WQZICAvLHCrlWqZuEM1WR5sX55k=/fit-in/492x600/filters:strip_icc()/pic5115890.png"
     },
     {
       "objectId": "298069",
@@ -1176,7 +1176,7 @@
       "thumbnail": "images/thumbnails/216459.jpg",
       "image": "images/full/216459.jpg",
       "description": "Lead your intrepid explorers deep into the deadly jungle in your quest for El Dorado.",
-      "rawScore": 13.87997244982688,
+      "rawScore": 13.839738680067175,
       "recommendedBy": [
         {
           "ownedId": "306735",
@@ -1203,8 +1203,8 @@
           "ownedId": "383499",
           "ownedName": "Witchcraft!",
           "userRating": 8,
-          "bggRecRank": 18,
-          "contributionScore": 1.51
+          "bggRecRank": 19,
+          "contributionScore": 1.47
         },
         {
           "ownedId": "43570",
@@ -1214,7 +1214,7 @@
           "contributionScore": 2.83
         }
       ],
-      "matchScore": 27.1,
+      "matchScore": 27,
       "minPlayers": 1,
       "maxPlayers": 5,
       "playingTime": 50,
@@ -2814,7 +2814,7 @@
       "thumbnail": "images/thumbnails/228855.png",
       "image": "images/full/228855.png",
       "description": "Fight to keep your party alive as darkness brings death and destruction.",
-      "rawScore": 6.267825583298612,
+      "rawScore": 6.29781791800924,
       "recommendedBy": [
         {
           "ownedId": "306735",
@@ -2834,11 +2834,11 @@
           "ownedId": "383499",
           "ownedName": "Witchcraft!",
           "userRating": 8,
-          "bggRecRank": 23,
-          "contributionScore": 1.33
+          "bggRecRank": 22,
+          "contributionScore": 1.36
         }
       ],
-      "matchScore": 9.4,
+      "matchScore": 9.5,
       "minPlayers": 1,
       "maxPlayers": 4,
       "playingTime": 80,
@@ -3797,6 +3797,41 @@
       "highResUrl": "https://cf.geekdo-images.com/TAmP5w8gDSXe7APvp8tMVw__itemrep@2x/img/xxOuI27Tld5k1_s_tVEToTrYQEc=/fit-in/492x600/filters:strip_icc()/pic6502612.jpg"
     },
     {
+      "objectId": "420498",
+      "name": "Unstoppable",
+      "yearPublished": "2025",
+      "bggRating": 8.34,
+      "bggRank": 633,
+      "numVoters": 2556,
+      "numFans": 1023,
+      "coverUrl": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__square100@2x/img/qc_PsxmLynjZEu6lpfjtfw81Gf4=/0x0:1000x1000/200x200/filters:strip_icc()/pic8185930.png",
+      "thumbnail": "images/thumbnails/420498.png",
+      "image": "images/full/420498.png",
+      "description": "Gather your allies and sharpen your skills, for the darkest days are yet to come.",
+      "rawScore": 4.3550288556610175,
+      "recommendedBy": [
+        {
+          "ownedId": "306735",
+          "ownedName": "Under Falling Skies",
+          "userRating": 10,
+          "bggRecRank": 17,
+          "contributionScore": 2.43
+        },
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 11,
+          "contributionScore": 1.93
+        }
+      ],
+      "matchScore": 6.3,
+      "minPlayers": 1,
+      "maxPlayers": 2,
+      "playingTime": 90,
+      "highResUrl": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__itemrep@2x/img/wJ_vl4NuDePCDYrp86NVDnQ9Pnk=/fit-in/492x600/filters:strip_icc()/pic8185930.png"
+    },
+    {
       "objectId": "2389",
       "name": "Othello",
       "yearPublished": "1883",
@@ -3949,41 +3984,6 @@
       "maxPlayers": 12,
       "playingTime": 45,
       "highResUrl": "https://cf.geekdo-images.com/z4fbPdmJg_5yphJEvql4ZA__itemrep@2x/img/SCljMA8gcFjqE3K62EM-8gha20o=/fit-in/492x600/filters:strip_icc()/pic4552862.png"
-    },
-    {
-      "objectId": "420498",
-      "name": "Unstoppable",
-      "yearPublished": "2025",
-      "bggRating": 8.34,
-      "bggRank": 633,
-      "numVoters": 2556,
-      "numFans": 1023,
-      "coverUrl": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__square100@2x/img/qc_PsxmLynjZEu6lpfjtfw81Gf4=/0x0:1000x1000/200x200/filters:strip_icc()/pic8185930.png",
-      "thumbnail": "images/thumbnails/420498.png",
-      "image": "images/full/420498.png",
-      "description": "Gather your allies and sharpen your skills, for the darkest days are yet to come.",
-      "rawScore": 4.272877111770133,
-      "recommendedBy": [
-        {
-          "ownedId": "306735",
-          "ownedName": "Under Falling Skies",
-          "userRating": 10,
-          "bggRecRank": 17,
-          "contributionScore": 2.43
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 12,
-          "contributionScore": 1.85
-        }
-      ],
-      "matchScore": 6.2,
-      "minPlayers": 1,
-      "maxPlayers": 2,
-      "playingTime": 90,
-      "highResUrl": "https://cf.geekdo-images.com/JlY4u_H5nr8bs05XQWVoGw__itemrep@2x/img/wJ_vl4NuDePCDYrp86NVDnQ9Pnk=/fit-in/492x600/filters:strip_icc()/pic8185930.png"
     },
     {
       "objectId": "402676",
@@ -4761,41 +4761,6 @@
       "maxPlayers": 4,
       "playingTime": 60,
       "highResUrl": "https://cf.geekdo-images.com/Noz8-u1ba828WUv69pTXKg__itemrep@2x/img/MzQEDmqsDAzBb-Hnobmmu656yeY=/fit-in/492x600/filters:strip_icc()/pic3613444.jpg"
-    },
-    {
-      "objectId": "367498",
-      "name": "Horizons of Spirit Island",
-      "yearPublished": "2022",
-      "bggRating": 8.12,
-      "bggRank": 464,
-      "numVoters": 3742,
-      "numFans": 449,
-      "coverUrl": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__square100@2x/img/gIRM88vcsn8Axr0OjGmFwB5XPsU=/200x200/filters:strip_icc()/pic6972881.jpg",
-      "thumbnail": "images/thumbnails/367498.jpg",
-      "image": "images/full/367498.jpg",
-      "description": "Island Spirits join forces using elemental powers to defend their home from invaders.",
-      "rawScore": 3.4120071635561042,
-      "recommendedBy": [
-        {
-          "ownedId": "306735",
-          "ownedName": "Under Falling Skies",
-          "userRating": 10,
-          "bggRecRank": 22,
-          "contributionScore": 2.13
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 25,
-          "contributionScore": 1.28
-        }
-      ],
-      "matchScore": 4.8,
-      "minPlayers": 1,
-      "maxPlayers": 3,
-      "playingTime": 120,
-      "highResUrl": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__itemrep@2x/img/kXmFxUarCN6iNl1Rsmm3pipObqc=/fit-in/492x600/filters:strip_icc()/pic6972881.jpg"
     },
     {
       "objectId": "402111",
@@ -5848,41 +5813,6 @@
       "highResUrl": "https://cf.geekdo-images.com/LE-dGEPYcDRK-CGAqN2iGw__itemrep@2x/img/6VrBMyNDX5GyznG9knGN855W0a8=/fit-in/492x600/filters:strip_icc()/pic8723226.jpg"
     },
     {
-      "objectId": "426994",
-      "name": "Urbion (Second Edition)",
-      "yearPublished": "2024",
-      "bggRating": 7.64,
-      "bggRank": 5787,
-      "numVoters": 304,
-      "numFans": 67,
-      "coverUrl": "https://cf.geekdo-images.com/tBbItW7cMRyMDbhE6MjI7A__square100@2x/img/NQrzNh9e90oioVzYL-0jAHHiMd8=/200x200/filters:strip_icc()/pic8379521.jpg",
-      "thumbnail": "images/thumbnails/426994.jpg",
-      "image": "images/full/426994.jpg",
-      "description": "Play your Dream cards skillfully next to the City cards in order to balance them. ",
-      "rawScore": 3.081435157405096,
-      "recommendedBy": [
-        {
-          "ownedId": "376893",
-          "ownedName": "Cyberion",
-          "userRating": 8,
-          "bggRecRank": 13,
-          "contributionScore": 1.78
-        },
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 24,
-          "contributionScore": 1.31
-        }
-      ],
-      "matchScore": 4.1,
-      "minPlayers": 1,
-      "maxPlayers": 2,
-      "playingTime": 30,
-      "highResUrl": "https://cf.geekdo-images.com/tBbItW7cMRyMDbhE6MjI7A__itemrep@2x/img/BkJ6lBQphOfzKaPRRmDPvEykzBg=/fit-in/492x600/filters:strip_icc()/pic8379521.jpg"
-    },
-    {
       "objectId": "330174",
       "name": "Explorers",
       "yearPublished": "2021",
@@ -5986,6 +5916,41 @@
       "maxPlayers": 4,
       "playingTime": 60,
       "highResUrl": "https://cf.geekdo-images.com/GTUmt2ViVzJOT4ZKXbq2Zg__itemrep@2x/img/WNhjuVLRJPSbwqyCH2OOPAHgbkU=/fit-in/492x600/filters:strip_icc()/pic2618699.jpg"
+    },
+    {
+      "objectId": "426994",
+      "name": "Urbion (Second Edition)",
+      "yearPublished": "2024",
+      "bggRating": 7.64,
+      "bggRank": 5787,
+      "numVoters": 304,
+      "numFans": 67,
+      "coverUrl": "https://cf.geekdo-images.com/tBbItW7cMRyMDbhE6MjI7A__square100@2x/img/NQrzNh9e90oioVzYL-0jAHHiMd8=/200x200/filters:strip_icc()/pic8379521.jpg",
+      "thumbnail": "images/thumbnails/426994.jpg",
+      "image": "images/full/426994.jpg",
+      "description": "Play your Dream cards skillfully next to the City cards in order to balance them. ",
+      "rawScore": 3.0301838928051117,
+      "recommendedBy": [
+        {
+          "ownedId": "376893",
+          "ownedName": "Cyberion",
+          "userRating": 8,
+          "bggRecRank": 13,
+          "contributionScore": 1.78
+        },
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 26,
+          "contributionScore": 1.26
+        }
+      ],
+      "matchScore": 4,
+      "minPlayers": 1,
+      "maxPlayers": 2,
+      "playingTime": 30,
+      "highResUrl": "https://cf.geekdo-images.com/tBbItW7cMRyMDbhE6MjI7A__itemrep@2x/img/BkJ6lBQphOfzKaPRRmDPvEykzBg=/fit-in/492x600/filters:strip_icc()/pic8379521.jpg"
     },
     {
       "objectId": "353152",
@@ -6882,6 +6847,34 @@
       "maxPlayers": 4,
       "playingTime": 15,
       "highResUrl": "https://cf.geekdo-images.com/gJNLO8_Riqu91i2hmkoySw__itemrep@2x/img/65yDNOuA7qmfKMw8ZY84ucNH5nw=/fit-in/492x600/filters:strip_icc()/pic8861498.jpg"
+    },
+    {
+      "objectId": "202723",
+      "name": "The Bogey",
+      "yearPublished": "2016",
+      "bggRating": 6.6,
+      "bggRank": 14567,
+      "numVoters": 114,
+      "numFans": 25,
+      "coverUrl": "https://cf.geekdo-images.com/PWDp_IwqtURfw0gitSRtCg__square100@2x/img/W-Uu1XkSmFqeh_PUFDbapGRO7Os=/200x200/filters:strip_icc()/pic3070709.jpg",
+      "thumbnail": "images/thumbnails/202723.jpg",
+      "image": "images/full/202723.jpg",
+      "description": "A solitaire game played against a malevolent random bogey.",
+      "rawScore": 3.695041722813606,
+      "recommendedBy": [
+        {
+          "ownedId": "191095",
+          "ownedName": "Scoundrel",
+          "userRating": 8,
+          "bggRecRank": 3,
+          "contributionScore": 3.7
+        }
+      ],
+      "matchScore": 3.4,
+      "minPlayers": 1,
+      "maxPlayers": 1,
+      "playingTime": 10,
+      "highResUrl": "https://cf.geekdo-images.com/PWDp_IwqtURfw0gitSRtCg__itemrep@2x/img/0CWfbIPNH-my8aOsIDeWh0BrAPU=/fit-in/492x600/filters:strip_icc()/pic3070709.jpg"
     },
     {
       "objectId": "412911",
@@ -8711,34 +8704,6 @@
       "highResUrl": "https://cf.geekdo-images.com/wlVsIhY583RlWWGod770Og__itemrep@2x/img/Jzag3GOUVar5o0QuJl6wA4h_fMI=/fit-in/492x600/filters:strip_icc()/pic8598800.png"
     },
     {
-      "objectId": "406174",
-      "name": "Kinfire Delve: Callous' Lab",
-      "yearPublished": "2024",
-      "bggRating": 7.94,
-      "bggRank": 1359,
-      "numVoters": 1778,
-      "numFans": 342,
-      "coverUrl": "https://cf.geekdo-images.com/rCL1TcFVEbr8PteJtix1Og__square100@2x/img/UcC3mkN8mQ-pTa5iSfHHagL2nGM=/0x0:1575x1575/200x200/filters:strip_icc()/pic7854206.png",
-      "thumbnail": "images/thumbnails/406174.png",
-      "image": "images/full/406174.png",
-      "description": "A cooperative, dungeon-diving card game set in the Kinfire Chronicles universe. ",
-      "rawScore": 2.4189726272590546,
-      "recommendedBy": [
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 7,
-          "contributionScore": 2.42
-        }
-      ],
-      "matchScore": 2.7,
-      "minPlayers": 1,
-      "maxPlayers": 2,
-      "playingTime": 60,
-      "highResUrl": "https://cf.geekdo-images.com/rCL1TcFVEbr8PteJtix1Og__itemrep@2x/img/I8KYzmh8QCSwPM-agcy9R1ebVqc=/fit-in/492x600/filters:strip_icc()/pic7854206.png"
-    },
-    {
       "objectId": "253284",
       "name": "Ticket to Ride: New York",
       "yearPublished": "2018",
@@ -9103,6 +9068,34 @@
       "highResUrl": "https://cf.geekdo-images.com/QzRniP5vC4BD1b4Y5aswqQ__itemrep@2x/img/J6qk9mx86DzYWf9sFtA6GhEcbVU=/fit-in/492x600/filters:strip_icc()/pic8043570.png"
     },
     {
+      "objectId": "367498",
+      "name": "Horizons of Spirit Island",
+      "yearPublished": "2022",
+      "bggRating": 8.12,
+      "bggRank": 464,
+      "numVoters": 3742,
+      "numFans": 449,
+      "coverUrl": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__square100@2x/img/gIRM88vcsn8Axr0OjGmFwB5XPsU=/200x200/filters:strip_icc()/pic6972881.jpg",
+      "thumbnail": "images/thumbnails/367498.jpg",
+      "image": "images/full/367498.jpg",
+      "description": "Island Spirits join forces using elemental powers to defend their home from invaders.",
+      "rawScore": 2.132007163556104,
+      "recommendedBy": [
+        {
+          "ownedId": "306735",
+          "ownedName": "Under Falling Skies",
+          "userRating": 10,
+          "bggRecRank": 22,
+          "contributionScore": 2.13
+        }
+      ],
+      "matchScore": 2.4,
+      "minPlayers": 1,
+      "maxPlayers": 3,
+      "playingTime": 120,
+      "highResUrl": "https://cf.geekdo-images.com/jQ9g8pqZZuchIX_Pv3bHRQ__itemrep@2x/img/kXmFxUarCN6iNl1Rsmm3pipObqc=/fit-in/492x600/filters:strip_icc()/pic6972881.jpg"
+    },
+    {
       "objectId": "244608",
       "name": "Menara",
       "yearPublished": "2018",
@@ -9215,17 +9208,17 @@
       "highResUrl": "https://cf.geekdo-images.com/4BOrkLzSy1Oquo3VwaToiA__itemrep@2x/img/HvR1b7dIqgJ9iy_LXeW4SKaLcdc=/fit-in/492x600/filters:strip_icc()/pic9091458.png"
     },
     {
-      "objectId": "277659",
-      "name": "Final Girl Core Box",
-      "yearPublished": "2021",
-      "bggRating": 8.2,
-      "bggRank": 93,
-      "numVoters": 12296,
-      "numFans": 2171,
-      "coverUrl": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__square100@2x/img/sSimjw1psrYCFIE2eA2-Q-L-zaU=/0x461:2531x2992/200x200/filters:strip_icc()/pic6520382.jpg",
-      "thumbnail": "images/thumbnails/277659.jpg",
-      "image": "images/full/277659.jpg",
-      "description": "You alone must survive and defeat the horror movie killer.",
+      "objectId": "406174",
+      "name": "Kinfire Delve: Callous' Lab",
+      "yearPublished": "2024",
+      "bggRating": 7.94,
+      "bggRank": 1339,
+      "numVoters": 1831,
+      "numFans": 352,
+      "coverUrl": "https://cf.geekdo-images.com/rCL1TcFVEbr8PteJtix1Og__square100@2x/img/UcC3mkN8mQ-pTa5iSfHHagL2nGM=/0x0:1575x1575/200x200/filters:strip_icc()/pic7854206.png",
+      "thumbnail": "images/thumbnails/406174.png",
+      "image": "images/full/406174.png",
+      "description": "A cooperative, dungeon-diving card game set in the Kinfire Chronicles universe. ",
       "rawScore": 2.1333333333333337,
       "recommendedBy": [
         {
@@ -9238,9 +9231,9 @@
       ],
       "matchScore": 2.4,
       "minPlayers": 1,
-      "maxPlayers": 1,
+      "maxPlayers": 2,
       "playingTime": 60,
-      "highResUrl": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__itemrep@2x/img/Qwdz0lj0EseU87TE1gPjunWt2xo=/fit-in/492x600/filters:strip_icc()/pic6520382.jpg"
+      "highResUrl": "https://cf.geekdo-images.com/rCL1TcFVEbr8PteJtix1Og__itemrep@2x/img/I8KYzmh8QCSwPM-agcy9R1ebVqc=/fit-in/492x600/filters:strip_icc()/pic7854206.png"
     },
     {
       "objectId": "56692",
@@ -11224,34 +11217,6 @@
       "highResUrl": "https://cf.geekdo-images.com/n1G7_aWToLAAB7Mqt8iwyA__itemrep@2x/img/GtdZOf_sHHhsGJXcFuRRIGo3EgA=/fit-in/492x600/filters:strip_icc()/pic2461346.png"
     },
     {
-      "objectId": "436038",
-      "name": "Hercules and the 12 Labors",
-      "yearPublished": "2025",
-      "bggRating": 7.37,
-      "bggRank": 3761,
-      "numVoters": 780,
-      "numFans": 517,
-      "coverUrl": "https://cf.geekdo-images.com/6JoqoNDEtjSmaNVnKwfgjQ__square100@2x/img/xSoFM7WYB4Dbfh3VBsa9MvH4rhY=/0x0:861x861/200x200/filters:strip_icc()/pic9405313.jpg",
-      "thumbnail": "images/thumbnails/436038.jpg",
-      "image": "images/full/436038.jpg",
-      "description": "Embark on a solo journey as Hercules to complete the 12 Labors and claim immortality.",
-      "rawScore": 1.7750406279207336,
-      "recommendedBy": [
-        {
-          "ownedId": "383499",
-          "ownedName": "Witchcraft!",
-          "userRating": 8,
-          "bggRecRank": 13,
-          "contributionScore": 1.78
-        }
-      ],
-      "matchScore": 1.8,
-      "minPlayers": 1,
-      "maxPlayers": 1,
-      "playingTime": 60,
-      "highResUrl": "https://cf.geekdo-images.com/6JoqoNDEtjSmaNVnKwfgjQ__itemrep@2x/img/QjDbVoHO4gaba-wpA61vQeCE61M=/fit-in/492x600/filters:strip_icc()/pic9405313.jpg"
-    },
-    {
       "objectId": "400752",
       "name": "Piles!",
       "yearPublished": "2023",
@@ -11754,6 +11719,62 @@
       "maxPlayers": 5,
       "playingTime": 100,
       "highResUrl": "https://cf.geekdo-images.com/CzwSm8i7tkLz6cBnrILZBg__itemrep@2x/img/sJH1s7kSr1kU35nkAXoBhGTTZ0A=/fit-in/492x600/filters:strip_icc()/pic3453267.jpg"
+    },
+    {
+      "objectId": "436038",
+      "name": "Hercules and the 12 Labors",
+      "yearPublished": "2025",
+      "bggRating": 7.35,
+      "bggRank": 3645,
+      "numVoters": 841,
+      "numFans": 534,
+      "coverUrl": "https://cf.geekdo-images.com/6JoqoNDEtjSmaNVnKwfgjQ__square100@2x/img/xSoFM7WYB4Dbfh3VBsa9MvH4rhY=/0x0:861x861/200x200/filters:strip_icc()/pic9405313.jpg",
+      "thumbnail": "images/thumbnails/436038.jpg",
+      "image": "images/full/436038.jpg",
+      "description": "Embark on a solo journey as Hercules to complete the 12 Labors and claim immortality.",
+      "rawScore": 1.7104719482395165,
+      "recommendedBy": [
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 14,
+          "contributionScore": 1.71
+        }
+      ],
+      "matchScore": 1.7,
+      "minPlayers": 1,
+      "maxPlayers": 1,
+      "playingTime": 60,
+      "highResUrl": "https://cf.geekdo-images.com/6JoqoNDEtjSmaNVnKwfgjQ__itemrep@2x/img/QjDbVoHO4gaba-wpA61vQeCE61M=/fit-in/492x600/filters:strip_icc()/pic9405313.jpg"
+    },
+    {
+      "objectId": "277659",
+      "name": "Final Girl Core Box",
+      "yearPublished": "2021",
+      "bggRating": 8.2,
+      "bggRank": 93,
+      "numVoters": 12464,
+      "numFans": 2194,
+      "coverUrl": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__square100@2x/img/sSimjw1psrYCFIE2eA2-Q-L-zaU=/0x461:2531x2992/200x200/filters:strip_icc()/pic6520382.jpg",
+      "thumbnail": "images/thumbnails/277659.jpg",
+      "image": "images/full/277659.jpg",
+      "description": "You alone must survive and defeat the horror movie killer.",
+      "rawScore": 1.5084944665313018,
+      "recommendedBy": [
+        {
+          "ownedId": "383499",
+          "ownedName": "Witchcraft!",
+          "userRating": 8,
+          "bggRecRank": 18,
+          "contributionScore": 1.51
+        }
+      ],
+      "matchScore": 1.7,
+      "minPlayers": 1,
+      "maxPlayers": 1,
+      "playingTime": 60,
+      "highResUrl": "https://cf.geekdo-images.com/TUtzY-F7gKTIKm9y8e1AQw__itemrep@2x/img/Qwdz0lj0EseU87TE1gPjunWt2xo=/fit-in/492x600/filters:strip_icc()/pic6520382.jpg"
     },
     {
       "objectId": "150312",
@@ -13742,34 +13763,6 @@
       "maxPlayers": 2,
       "playingTime": 30,
       "highResUrl": "https://cf.geekdo-images.com/HFPcBioixiq_w_7sF2Liag__itemrep@2x/img/I3nGTvRJQem-xbJ-CU6iIPM5r2U=/fit-in/492x600/filters:strip_icc()/pic9620780.png"
-    },
-    {
-      "objectId": "427388",
-      "name": "Tend",
-      "yearPublished": "2025",
-      "bggRating": 7.86,
-      "bggRank": 1212,
-      "numVoters": 2125,
-      "numFans": 832,
-      "coverUrl": "https://cf.geekdo-images.com/4bKDiaLMWzIrbaAL6VlkDQ__square100@2x/img/x1EfcP0UOlMfS8vMlfZjrKlm--0=/0x107:3001x3108/200x200/filters:strip_icc()/pic8386182.png",
-      "thumbnail": "images/thumbnails/427388.png",
-      "image": "images/full/427388.png",
-      "description": "Farm, explore, and fish on an alien world.",
-      "rawScore": 1.2800000000000002,
-      "recommendedBy": [
-        {
-          "ownedId": "459101",
-          "ownedName": "Marvel: Remix the Cosmos",
-          "userRating": 8,
-          "bggRecRank": 25,
-          "contributionScore": 1.28
-        }
-      ],
-      "matchScore": 1.4,
-      "minPlayers": 1,
-      "maxPlayers": 6,
-      "playingTime": 90,
-      "highResUrl": "https://cf.geekdo-images.com/4bKDiaLMWzIrbaAL6VlkDQ__itemrep@2x/img/N5dzXziQhP8D24vNq6XGVGiFiSI=/fit-in/492x600/filters:strip_icc()/pic8386182.png"
     }
   ]
 }
