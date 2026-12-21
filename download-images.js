@@ -2,9 +2,12 @@ const fs = require('fs');
 const https = require('https');
 const path = require('path');
 const sharp = require('sharp');
+const os = require('os');
 
 const COLLECTION_FILE = 'collection.xml';
 const RECOMMENDATIONS_FILE = 'recommendations.json';
+// Games listed by tracked BGG Market sellers (fetch-sellers.js): only a cover is kept for these.
+const SELLER_GAMES_FILE = 'seller-games.json';
 const IMAGES_DIR = 'images';
 const THUMBNAILS_DIR = path.join(IMAGES_DIR, 'thumbnails');
 const FULL_DIR = path.join(IMAGES_DIR, 'full');
@@ -87,6 +90,49 @@ function pruneOrphanedImages(validIds) {
     }
 }
 
+function writeCover(source, dest) {
+    return sharp(source)
+        .rotate()
+        .resize(COVER_SIZE, COVER_SIZE, { fit: 'inside', withoutEnlargement: true })
+        .flatten({ background: '#ffffff' })
+        .jpeg({ quality: 80, mozjpeg: true })
+        .toFile(dest);
+}
+
+// Covers for seller-listed games: the original is downloaded to a temp file, shrunk into
+// images/covers and deleted, so the repo only holds the small cover. Returns the ids kept.
+async function makeSellerCovers() {
+    if (!fs.existsSync(SELLER_GAMES_FILE)) return [];
+    let games;
+    try {
+        games = JSON.parse(fs.readFileSync(SELLER_GAMES_FILE, 'utf8'));
+    } catch (e) {
+        console.error('Failed to parse seller games file:', e.message);
+        return [];
+    }
+    const missing = Object.entries(games).filter(([id, game]) => game.image && !fs.existsSync(path.join(COVERS_DIR, `${id}.jpg`)));
+    console.log(`Seller games: ${Object.keys(games).length}. Covers to make: ${missing.length}.`);
+    let made = 0;
+    const batchSize = 5;
+    for (let i = 0; i < missing.length; i += batchSize) {
+        await Promise.all(missing.slice(i, i + batchSize).map(async ([id, game]) => {
+            const tmp = path.join(os.tmpdir(), `seller-cover-${id}-${Date.now()}`);
+            try {
+                if (await downloadFile(game.image, tmp)) {
+                    await writeCover(tmp, path.join(COVERS_DIR, `${id}.jpg`));
+                    made++;
+                }
+            } catch (e) {
+                console.error(`Could not make a cover for seller game ${id}: ${e.message}`);
+            } finally {
+                fs.rmSync(tmp, { force: true });
+            }
+        }));
+    }
+    console.log(`Made ${made} seller game cover(s).`);
+    return Object.keys(games);
+}
+
 // Makes images/covers/<id>.jpg for every full image without one (or with an older one).
 // A full image that can't be read is skipped; the page then falls back to the full image.
 async function makeCovers() {
@@ -97,12 +143,7 @@ async function makeCovers() {
         const dest = path.join(COVERS_DIR, `${path.parse(file).name}.jpg`);
         if (fs.existsSync(dest) && fs.statSync(dest).mtimeMs >= fs.statSync(source).mtimeMs) continue;
         try {
-            await sharp(source)
-                .rotate()
-                .resize(COVER_SIZE, COVER_SIZE, { fit: 'inside', withoutEnlargement: true })
-                .flatten({ background: '#ffffff' })
-                .jpeg({ quality: 80, mozjpeg: true })
-                .toFile(dest);
+            await writeCover(source, dest);
             made++;
         } catch (e) {
             failed++;
@@ -203,6 +244,7 @@ async function run() {
     console.log(`Finished downloads. Total downloaded: ${downloaded}`);
 
     await makeCovers();
+    (await makeSellerCovers()).forEach(id => validIds.add(id));
 
     // Prune orphaned images
     pruneOrphanedImages(validIds);

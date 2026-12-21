@@ -184,8 +184,8 @@ function createGameCard(listings) {
     if (game && game.minPlayers <= 1) badges.push('Solo');
     if (game && game.rating >= 8) badges.push('Highly Rated');
 
-    // Games in the collection have a small local cover; the others only BGG's original.
-    const coverGame = { objectId: first.objectId, cover: first.inCollection ? `images/covers/${first.objectId}.jpg` : '', image: (game && game.image) || first.image };
+    // download-images.js makes a small cover for every seller game; BGG's original if it hasn't yet.
+    const coverGame = { objectId: first.objectId, cover: `images/covers/${first.objectId}.jpg`, image: (game && game.image) || first.image };
     const meta = game ? `
             <div class="kt-media-card__meta">
                 <div class="kt-meta-item"><span>👥</span> ${game.minPlayers}-${game.maxPlayers}</div>
