@@ -1,0 +1,24 @@
+/* Box art is always shown whole, never cropped. Loaded after kt-styles to override it. */
+
+/* Card images have a fixed box: fit the cover inside it. */
+.kt-media-card__media > img { object-fit: contain; object-position: center; }
+
+/* Thumbnails: the frame takes the cover's own shape, at the thumbnail's height. */
+.kt-thumb { width: fit-content; aspect-ratio: auto; }
+.kt-thumb > img {
+    width: auto;
+    max-width: 100%;
+    height: var(--kt-thumb-size, 100px);
+    /* Square until the image loads, then its own ratio. */
+    aspect-ratio: auto 1;
+    object-fit: contain;
+}
+.kt-thumb > .kt-media-placeholder { width: var(--kt-thumb-size, 100px); height: var(--kt-thumb-size, 100px); }
+.kt-thumb-grid { display: flex; flex-wrap: wrap; align-items: flex-start; }
+.kt-thumb-grid > .kt-empty { flex-basis: 100%; }
+/* Keeps a tall, narrow cover wide enough for its caption. */
+.kt-thumb-grid > .kt-thumb { min-width: 56px; }
+
+@media (max-width: 600px) {
+    .kt-thumb-grid > .kt-thumb > img { height: 80px; }
+}
