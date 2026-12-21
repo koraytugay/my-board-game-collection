@@ -30,7 +30,6 @@ async function initHistory() {
         
         loadingEl.hidden = true;
         contentEl.hidden = false;
-        loadDarkMode();
 
     } catch (error) {
         console.error('Error loading history:', error);
@@ -136,13 +135,6 @@ function renderBucket(containerId, countId, items) {
             </button>
         `;
     }).join('');
-}
-
-function loadDarkMode() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 
 document.addEventListener('DOMContentLoaded', initHistory);

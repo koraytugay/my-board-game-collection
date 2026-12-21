@@ -16,7 +16,6 @@ async function initCalendar() {
         loadingEl.hidden = true;
         contentEl.hidden = false;
         
-        loadDarkMode();
         await updateMonthData();
         
         document.getElementById('prev-month').addEventListener('click', async () => {
@@ -137,13 +136,6 @@ function renderCalendar() {
 
         gridEl.appendChild(dayEl);
         loopDay.setDate(loopDay.getDate() + 1);
-    }
-}
-
-function loadDarkMode() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    if (isDark) {
-        document.body.classList.add('dark-mode');
     }
 }
 

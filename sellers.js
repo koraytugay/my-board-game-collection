@@ -43,7 +43,6 @@ async function loadSellers() {
 
         loadingEl.hidden = true;
         document.getElementById('controls').hidden = false;
-        loadDarkModePreference();
         applyFilters();
     } catch (error) {
         console.error('Error loading seller listings:', error);
@@ -242,17 +241,6 @@ function createGameCard(listings) {
 function changeViewMode(mode) {
     currentViewMode = mode;
     applyFilters();
-}
-
-function toggleDarkMode(checked) {
-    document.body.classList.toggle('dark-mode', checked);
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    document.getElementById('dark-mode').checked = isDark;
-    document.body.classList.toggle('dark-mode', isDark);
 }
 
 // --- "Don't Buy" console script, as on the Recommended Games page ---

@@ -198,7 +198,6 @@ async function fetchSmartBuyData() {
         contentEl.hidden = false;
         renderStockStatus(storeAvail, likeToHaveAvail);
 
-        loadDarkModePreference();
 
     } catch (err) {
         console.error('Failed to load Smart Buy data:', err);
@@ -598,24 +597,6 @@ function sortStoreTable(storeKey, column) {
         if (!thEl) return;
         thEl.setAttribute('aria-sort', col === column ? (direction === 'asc' ? 'ascending' : 'descending') : 'none');
     });
-}
-
-function toggleDarkMode(checked) {
-    if (checked) {
-        document.body.classList.add('dark-mode');
-    } else {
-        document.body.classList.remove('dark-mode');
-    }
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    const checkbox = document.getElementById('dark-mode');
-    if (checkbox) checkbox.checked = isDark;
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 
 document.addEventListener('DOMContentLoaded', () => {

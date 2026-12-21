@@ -40,7 +40,6 @@ async function fetchCollection() {
         loadingEl.hidden = true;
         controlsEl.hidden = false;
         
-        loadDarkModePreference();
 
     } catch (error) {
         console.error('Error fetching For Trade data:', error);
@@ -304,24 +303,6 @@ function createGameCard(game) {
 function changeViewMode(mode) {
     currentViewMode = mode;
     renderGames();
-}
-
-function toggleDarkMode(checked) {
-    if (checked) {
-        document.body.classList.add('dark-mode');
-    } else {
-        document.body.classList.remove('dark-mode');
-    }
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    const checkbox = document.getElementById('dark-mode');
-    if (checkbox) checkbox.checked = isDark;
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 
 // Listers in the crawled country, minus users on the ignore list (skipped-sellers.json).

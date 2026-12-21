@@ -35,7 +35,6 @@ async function fetchCollection() {
         loadingEl.hidden = true;
         controlsEl.hidden = false;
         
-        loadDarkModePreference();
 
     } catch (error) {
         console.error('Error fetching collection:', error);
@@ -238,23 +237,6 @@ function createGameCard(game) {
 function changeViewMode(mode) {
     currentViewMode = mode;
     renderGames();
-}
-
-function toggleDarkMode(checked) {
-    if (checked) {
-        document.body.classList.add('dark-mode');
-    } else {
-        document.body.classList.remove('dark-mode');
-    }
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    document.getElementById('dark-mode').checked = isDark;
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 
 // Random game: opens the game details popup for a random game from the current filter.

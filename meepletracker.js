@@ -73,7 +73,6 @@ async function fetchMeepleTracker() {
         loadingEl.hidden = true;
         document.getElementById('controls').hidden = false;
         renderStockStatus({ meepletracker: { all: { lastChecked: data.checked } } });
-        loadDarkModePreference();
         applyFilters();
     } catch (error) {
         console.error('Error loading MeepleTracker data:', error);
@@ -199,17 +198,6 @@ function createGameCard(game) {
 function changeViewMode(mode) {
     currentViewMode = mode;
     renderGames();
-}
-
-function toggleDarkMode(checked) {
-    document.body.classList.toggle('dark-mode', checked);
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    document.getElementById('dark-mode').checked = isDark;
-    document.body.classList.toggle('dark-mode', isDark);
 }
 
 document.addEventListener('DOMContentLoaded', fetchMeepleTracker);

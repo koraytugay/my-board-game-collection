@@ -16,17 +16,9 @@ async function init() {
         loadingEl.hidden = true;
         setupView.hidden = false;
         
-        loadDarkMode();
     } catch (error) {
         console.error('Error loading collection:', error);
         loadingEl.innerHTML = `<p class="error">Failed to load collection: ${error.message}</p>`;
-    }
-}
-
-function loadDarkMode() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    if (isDark) {
-        document.body.classList.add('dark-mode');
     }
 }
 

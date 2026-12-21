@@ -91,7 +91,6 @@ async function fetchRecommendations() {
         loadingEl.hidden = true;
         controlsEl.hidden = false;
 
-        loadDarkModePreference();
 
     } catch (error) {
         console.error('Error fetching recommendations:', error);
@@ -391,23 +390,5 @@ function showToast(message, isError = false) {
 function changeViewMode(mode) {
     currentViewMode = mode;
     renderGames();
-}
-
-function toggleDarkMode(checked) {
-    if (checked) {
-        document.body.classList.add('dark-mode');
-    } else {
-        document.body.classList.remove('dark-mode');
-    }
-    localStorage.setItem('darkMode', checked);
-}
-
-function loadDarkModePreference() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    const dmCheckbox = document.getElementById('dark-mode');
-    if (dmCheckbox) dmCheckbox.checked = isDark;
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 

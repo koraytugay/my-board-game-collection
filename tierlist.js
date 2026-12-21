@@ -10,7 +10,6 @@ async function initTierList() {
         const games = await getCollection(true);
         allGames = games;
 
-        loadDarkMode();
         renderTierList();
 
         loadingEl.hidden = true;
@@ -88,13 +87,6 @@ function renderTierRow(tierKey, games) {
             </button>
         `;
     }).join('');
-}
-
-function loadDarkMode() {
-    const isDark = localStorage.getItem('darkMode') === 'true';
-    if (isDark) {
-        document.body.classList.add('dark-mode');
-    }
 }
 
 document.addEventListener('DOMContentLoaded', initTierList);
