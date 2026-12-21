@@ -8,15 +8,21 @@
 //
 // A seller whose fetch fails keeps their previous data instead of being overwritten.
 //
+// Before fetching, Ontario sellers within driving distance that the BGG Market stock check found
+// (availability*.json) are added to tracked-sellers.json, unless they are in skipped-sellers.json.
+//
 // Usage:  node fetch-sellers.js
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
 const { parsePlayerCounts } = require('./common');
+const { discoverSellers } = require('./lib/seller-discovery');
 
 const SELLERS_FILE = path.join(__dirname, 'tracked-sellers.json');
 const OUTPUT_FILE = path.join(__dirname, 'sellers.json');
 const GAMES_FILE = path.join(__dirname, 'seller-games.json');
+const SKIPPED_FILE = path.join(__dirname, 'skipped-sellers.json');
+const AVAILABILITY_FILES = ['availability.json', 'availability-liketohave.json'].map(f => path.join(__dirname, f));
 const GAME_MAX_AGE_DAYS = 30;   // ratings drift slowly
 const GAME_DELAY_MS = 500;
 const MAX_PAGES = 40;           // 50 listings per page
@@ -152,8 +158,25 @@ function writeJson(file, data) {
     fs.renameSync(tmpPath, file);
 }
 
-async function main() {
+function readJson(file, fallback) {
+    try { return JSON.parse(fs.readFileSync(file, 'utf8')); } catch (e) { return fallback; }
+}
+
+// Adds newly found local sellers to tracked-sellers.json and returns the full list.
+function trackNewSellers() {
     const sellers = JSON.parse(fs.readFileSync(SELLERS_FILE, 'utf8'));
+    const found = discoverSellers(AVAILABILITY_FILES.map(f => readJson(f, {})), sellers, readJson(SKIPPED_FILE, []));
+    if (found.length === 0) return sellers;
+    found.forEach(s => console.log(`Now tracking ${s.username} (${s.city})`));
+    const updated = [...sellers, ...found.map(({ username, userid }) => ({ username, userid }))];
+    // Same one-seller-per-line layout as the hand-written file.
+    const lines = updated.map(s => `  { "username": ${JSON.stringify(s.username)}, "userid": ${Number(s.userid)} }`);
+    fs.writeFileSync(SELLERS_FILE, `[\n${lines.join(',\n')}\n]\n`);
+    return updated;
+}
+
+async function main() {
+    const sellers = trackNewSellers();
     let previous = {};
     try { previous = JSON.parse(fs.readFileSync(OUTPUT_FILE, 'utf8')).sellers || {}; } catch (e) { /* first run */ }
 

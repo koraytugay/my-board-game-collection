@@ -34,7 +34,7 @@ jobs:
         run: npm ci
 
       - name: Run Seller Tests
-        run: node --test test/sellers.test.js test/notify-sellers.test.js
+        run: node --test test/sellers.test.js test/notify-sellers.test.js test/seller-discovery.test.js
 
       - name: Fetch Seller Listings
         id: fetch
@@ -52,7 +52,7 @@ jobs:
       - name: Commit & Push Seller Data
         if: always() && steps.fetch.outcome == 'success'
         run: |
-          ./commit-and-push.sh "chore: update seller listings ($(date -u +%F))" sellers.json seller-games.json last-notified-sellers.json
+          ./commit-and-push.sh "chore: update seller listings ($(date -u +%F))" sellers.json seller-games.json last-notified-sellers.json tracked-sellers.json
 
       - name: Send Failure Notification
         if: failure()
