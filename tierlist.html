@@ -18,17 +18,17 @@
     <style>
         /* Whole, untrimmed covers as on the collection page: one height, each its own width. */
         .cover {
-            padding: 6px;
+            padding: 3px;
             border: 1px solid var(--kt-border);
             border-radius: var(--kt-radius-md);
             background: var(--kt-surface);
             cursor: pointer;
         }
         /* Square until the image loads, then its own ratio. */
-        .cover img { display: block; height: 130px; width: auto; aspect-ratio: auto 1; border-radius: var(--kt-radius-sm); }
+        .cover img { display: block; height: 90px; width: auto; aspect-ratio: auto 1; border-radius: var(--kt-radius-sm); }
         @media (max-width: 600px) {
             .cover { padding: 3px; }
-            .cover img { height: 90px; }
+            .cover img { height: 64px; }
         }
     </style>
 </head>
