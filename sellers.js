@@ -1,6 +1,5 @@
 let allListings = [];
 let currentViewMode = 'grid';
-const PLACEHOLDER_IMAGE = 'https://via.placeholder.com/300x300?text=No+Image';
 
 // Rough rates for listings priced in other currencies.
 const CAD_RATES = { CAD: 1, USD: 1.40, EUR: 1.65, GBP: 1.90 };
@@ -185,7 +184,8 @@ function createGameCard(listings) {
     if (game && game.minPlayers <= 1) badges.push('Solo');
     if (game && game.rating >= 8) badges.push('Highly Rated');
 
-    const image = (game && game.image) || first.image || PLACEHOLDER_IMAGE;
+    // Games in the collection have a small local cover; the others only BGG's original.
+    const coverGame = { objectId: first.objectId, cover: first.inCollection ? `images/covers/${first.objectId}.jpg` : '', image: (game && game.image) || first.image };
     const meta = game ? `
             <div class="kt-media-card__meta">
                 <div class="kt-meta-item"><span>👥</span> ${game.minPlayers}-${game.maxPlayers}</div>
@@ -196,10 +196,9 @@ function createGameCard(listings) {
 
     card.innerHTML = `
         <div class="kt-media-card__media">
-            <img src="${escapeHtml(image)}"
+            <img ${coverImgAttrs(coverGame)}
              alt="${escapeHtml(first.name)}"
-             loading="lazy"
-             onerror="this.onerror=null;this.src='${PLACEHOLDER_IMAGE}';">
+             loading="lazy">
             <div class="kt-media-card__badges">${badges.map(label => `<span class="kt-badge kt-badge--dark">${label}</span>`).join('')}</div>
         </div>
         <div class="kt-media-card__body">

@@ -62,6 +62,40 @@ function matchesGameFilters(game, { players = 'all', bestAt = 'all', recommended
     return rating === 'all' || game.rating >= parseFloat(rating);
 }
 
+const COVER_PLACEHOLDER = 'https://via.placeholder.com/300x300?text=No+Image';
+
+// The small cover download-images.js makes (images/covers/<id>.jpg) for a game whose full image
+// is stored locally: owned and listed games (game.cover, from api.js) and recommended games.
+function coverUrl(game) {
+    if (game.cover) return game.cover;
+    return /^images\/full\//.test(game.image || '') ? `images/covers/${game.objectId}.jpg` : '';
+}
+
+// src and fallbacks for a game's box art <img>: the small cover, then the full image, the
+// thumbnail and a placeholder, each tried when the one before fails to load.
+function coverImgAttrs(game) {
+    const [src, ...fallbacks] = [...new Set([coverUrl(game), game.image, game.thumbnail, COVER_PLACEHOLDER].filter(Boolean))];
+    return `src="${escapeHtml(src)}" data-fallbacks="${escapeHtml(fallbacks.join('|'))}" onerror="nextImageFallback(this)"`;
+}
+
+// The same for an <img> that is already on the page.
+function setCoverImage(img, game) {
+    const [src, ...fallbacks] = [...new Set([coverUrl(game), game.image, game.thumbnail, COVER_PLACEHOLDER].filter(Boolean))];
+    img.dataset.fallbacks = fallbacks.join('|');
+    img.onerror = () => nextImageFallback(img);
+    img.src = src;
+}
+
+function nextImageFallback(img) {
+    const [next, ...rest] = (img.dataset.fallbacks || '').split('|').filter(Boolean);
+    if (!next) {
+        img.onerror = null;
+        return;
+    }
+    img.dataset.fallbacks = rest.join('|');
+    img.src = next;
+}
+
 if (typeof module !== 'undefined') {
-    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts, playerCounts, matchesGameFilters };
+    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts, playerCounts, matchesGameFilters, coverUrl, coverImgAttrs };
 }

@@ -63,11 +63,10 @@ function renderMostPlayed() {
 
     container.innerHTML = topGames.map((game, index) => {
         const safeName = escapeHtml(game.name);
-        const imageUrl = game.image || game.thumbnail || 'https://via.placeholder.com/150x150?text=?';
 
         return `
             <button type="button" class="kt-thumb" onclick="typeof showGameDetails === 'function' ? showGameDetails('${game.objectId}') : window.open('https://boardgamegeek.com/boardgame/${game.objectId}', '_blank')" title="${safeName} (${game.numPlays} plays)">
-                <img src="${imageUrl}" alt="${safeName}" loading="lazy">
+                <img ${coverImgAttrs(game)} alt="${safeName}" loading="lazy">
                 <span class="kt-thumb__badge">#${index + 1}</span>
                 <span class="kt-thumb__caption">${game.numPlays} ${game.numPlays === 1 ? 'play' : 'plays'}</span>
             </button>

@@ -55,12 +55,11 @@ function renderUnplayedChallenge() {
 
     container.innerHTML = unplayedGames.map(game => {
         const safeName = escapeHtml(game.name);
-        const imageUrl = game.image || game.thumbnail || 'https://via.placeholder.com/150x150?text=?';
         const year = game.yearPublished !== 'N/A' ? game.yearPublished : '';
 
         return `
             <button type="button" class="kt-thumb" onclick="typeof showGameDetails === 'function' ? showGameDetails('${game.objectId}') : window.open('https://boardgamegeek.com/boardgame/${game.objectId}', '_blank')" title="${safeName} ${year ? `(${year})` : ''}">
-                <img src="${imageUrl}" alt="${safeName}" loading="lazy">
+                <img ${coverImgAttrs(game)} alt="${safeName}" loading="lazy">
             </button>
         `;
     }).join('');

@@ -79,11 +79,10 @@ function renderTierRow(tierKey, games) {
 
     gridEl.innerHTML = games.map(game => {
         const safeName = escapeHtml(game.name);
-        const imageUrl = game.thumbnail || game.image || 'https://via.placeholder.com/150x150?text=?';
 
         return `
             <button type="button" class="kt-thumb kt-thumb--lg" onclick="typeof showGameDetails === 'function' ? showGameDetails('${game.objectId}') : window.open('https://boardgamegeek.com/boardgame/${game.objectId}', '_blank')" title="${safeName} (My Rating: ${game.myRating})">
-                <img src="${imageUrl}" alt="${safeName}" loading="lazy">
+                <img ${coverImgAttrs(game)} alt="${safeName}" loading="lazy">
             </button>
         `;
     }).join('');

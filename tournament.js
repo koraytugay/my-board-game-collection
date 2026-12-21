@@ -96,7 +96,7 @@ function getRoundName(count) {
 
 function fillGameDetails(elementId, game) {
     const container = document.getElementById(elementId);
-    container.querySelector('[data-image]').src = game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
+    setCoverImage(container.querySelector('[data-image]'), game);
     container.querySelector('[data-name]').textContent = game.name;
     container.querySelector('[data-year]').textContent = game.yearPublished !== 'N/A' ? `(${game.yearPublished})` : '';
     
@@ -127,7 +127,7 @@ function showWinner(game) {
     display.innerHTML = `
         <div class="kt-media-card kt-media-card--top kt-media-card--square kt-align-left">
             <div class="kt-media-card__media">
-                <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" alt="${escapeHtml(game.name)}">
+                <img ${coverImgAttrs(game)} alt="${escapeHtml(game.name)}">
             </div>
             <div class="kt-media-card__body">
                 <h2 class="kt-media-card__title">${escapeHtml(game.name)}</h2>

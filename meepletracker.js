@@ -174,7 +174,7 @@ function createGameCard(game) {
     const name = escapeHtml(game.name);
     card.innerHTML = `
         <div class="kt-media-card__media">
-            <img src="${game.image || game.thumbnail}" alt="${name}" loading="lazy">
+            <img ${coverImgAttrs(game)} alt="${name}" loading="lazy">
             <div class="kt-media-card__badges">${badges}</div>
         </div>
         <div class="kt-media-card__body">

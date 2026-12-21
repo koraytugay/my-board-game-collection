@@ -294,10 +294,9 @@ function createGameCard(game) {
 
     card.innerHTML = `
         <div class="kt-media-card__media">
-            <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" 
+            <img ${coverImgAttrs(game)}
              alt="${escapeHtml(game.name)}"
-             loading="lazy"
-             onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=No+Image';">
+             loading="lazy">
             <div class="kt-media-card__badges">${badgesHtml}</div>
         </div>
         <div class="kt-media-card__body">

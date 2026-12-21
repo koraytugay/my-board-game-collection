@@ -124,13 +124,12 @@ function renderBucket(containerId, countId, items) {
 
     container.innerHTML = items.map(item => {
         const gameData = allGames.find(g => g.objectId === item.id);
-        const imageUrl = gameData ? (gameData.image || gameData.thumbnail) : '';
         const safeName = escapeHtml(item.name);
         const formattedDate = formatDate(item.lastDate);
         
         return `
             <button type="button" class="kt-thumb" onclick="typeof showGameDetails === 'function' ? showGameDetails('${item.id}') : window.open('https://boardgamegeek.com/boardgame/${item.id}', '_blank')" title="${safeName} (Last played: ${formattedDate})">
-                <img src="${imageUrl || 'https://via.placeholder.com/180x180?text=?'}" alt="${safeName}" loading="lazy" onerror="this.onerror=null;this.src='https://via.placeholder.com/180x180?text=?';">
+                <img ${coverImgAttrs(gameData || { objectId: item.id })} alt="${safeName}" loading="lazy">
                 ${formattedDate ? `<span class="kt-thumb__caption">${formattedDate}</span>` : ''}
             </button>
         `;
