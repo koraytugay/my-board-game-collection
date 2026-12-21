@@ -397,8 +397,12 @@ function findStoreKey(storeName) {
 }
 
 // A game's offers, without the stores the page already shows (isAlreadyShown gets a store key).
+// Games only on Want in Trade are bought second hand (BGG Market), so they get no store offers, even
+// from data saved before fetch-meepletracker.js left them out.
 function getMeepleTrackerOffers(mtGames, gameId, isAlreadyShown = () => false) {
-    return (mtGames[gameId]?.offers || [])
+    const entry = mtGames[gameId];
+    if (entry?.lists && entry.lists.every(list => list === 'wantintrade')) return [];
+    return (entry?.offers || [])
         .filter(offer => offer.price > 5)
         .map(offer => {
             const key = findStoreKey(offer.store);

@@ -7,11 +7,12 @@ const vm = require('vm');
 const { parseListedGames, isFrenchOffer, selectOffers, removeSkipped } = require('../fetch-meepletracker');
 const { buildSnapshot, findChanges } = require('../notify-meepletracker');
 
-test('games from the four lists are picked, names decoded', () => {
+test('games from the buying lists are picked, names decoded; Want in Trade alone is left out', () => {
     const item = (id, status, subtype = 'boardgame') =>
         `<item objecttype="thing" objectid="${id}" subtype="${subtype}"><name sortindex="1">Aeon&#039;s ${id}</name><status ${status} /></item>`;
     const xml = item(1, 'wanttobuy="1" want="1"') + item(2, 'wishlist="1" wishlistpriority="4"') + item(3, 'wishlist="1" wishlistpriority="3"')
-        + item(4, 'want="0" wanttobuy="0" wanttoplay="1"') + item(5, 'want="1"', 'boardgameaccessory');
+        + item(4, 'want="0" wanttobuy="0" wanttoplay="1"') + item(5, 'want="1"', 'boardgameaccessory')
+        + item(6, 'want="1" wanttobuy="0"');
     assert.deepEqual(parseListedGames(xml), [
         { id: '1', name: "Aeon's 1", lists: ['wanttobuy', 'wantintrade'] },
         { id: '2', name: "Aeon's 2", lists: ['thinkingabout'] },

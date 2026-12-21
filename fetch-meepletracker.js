@@ -1,7 +1,8 @@
 // fetch-meepletracker.js
 // Asks MeepleTracker's public MCP server for the in-stock offers of every game on the Want to Buy,
-// Thinking About, Like to Have and Want in Trade lists, and saves them to meepletracker.json (shown by
-// meepletracker.html and added to the list pages).
+// Thinking About and Like to Have lists, and saves them to meepletracker.json (shown by
+// meepletracker.html and added to the list pages). Want in Trade games are only bought second hand
+// (BGG Market), so a game that is only on that list is left out; its other lists keep the tag.
 //
 // Prices saved are item prices, without shipping or import costs. French editions are left out, as are the
 // store matches listed in skipped-matches.js.
@@ -39,8 +40,9 @@ function parseListedGames(xml) {
         if (has('wanttobuy')) lists.push('wanttobuy');
         if (has('wishlist') && has('wishlistpriority', '4')) lists.push('thinkingabout');
         if (has('wishlist') && has('wishlistpriority', '3')) lists.push('liketohave');
-        if (has('want')) lists.push('wantintrade');
+        // Store offers are for games to buy new: Want in Trade alone is not enough.
         if (lists.length === 0) continue;
+        if (has('want')) lists.push('wantintrade');
         const id = /objectid="(\d+)"/.exec(attributes)[1];
         const name = decodeXmlEntities(((/<name[^>]*>([^<]*)<\/name>/.exec(body) || [])[1] || `Game #${id}`).trim());
         games.set(id, { id, name, lists });

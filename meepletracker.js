@@ -18,7 +18,9 @@ function listsOf(game) {
     if (game.isWantToBuy) lists.push('wanttobuy');
     if (game.isWishlist && game.wishlistPriority === 4) lists.push('thinkingabout');
     if (game.isLikeToHave) lists.push('liketohave');
-    if (game.isWantInTrade) lists.push('wantintrade');
+    // Store offers are for games to buy new: a game only on Want in Trade is left out
+    // (as in fetch-meepletracker.js), one also on a buying list keeps the tag.
+    if (game.isWantInTrade && lists.length > 0) lists.push('wantintrade');
     return lists;
 }
 
