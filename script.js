@@ -1,7 +1,9 @@
 let allGames = [];
 let filteredGames = [];
 let currentSort = 'name';
-let currentViewMode = 'medium';
+const VIEW_MODES = ['large', 'medium', 'small'];
+// Cover size, remembered between visits.
+let currentViewMode = VIEW_MODES.includes(localStorage.getItem('viewMode')) ? localStorage.getItem('viewMode') : 'medium';
 
 async function fetchCollection() {
     const loadingEl = document.getElementById('loading');
@@ -236,6 +238,7 @@ function createGameCard(game) {
 
 function changeViewMode(mode) {
     currentViewMode = mode;
+    localStorage.setItem('viewMode', mode);
     renderGames();
 }
 
@@ -249,6 +252,7 @@ function pickRandomGame() {
 
 // Initialize
 document.addEventListener('DOMContentLoaded', () => {
+    document.getElementById('view-mode').value = currentViewMode;
     document.getElementById('random-game-btn')?.addEventListener('click', pickRandomGame);
     
     // Keyboard shortcut: 'r' for random
