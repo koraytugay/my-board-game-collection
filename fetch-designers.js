@@ -5,6 +5,11 @@ const path = require('path');
 const COLLECTION_FILE = path.join(__dirname, 'collection.xml');
 const RECOMMENDATIONS_FILE = path.join(__dirname, 'recommendations.json');
 const DESIGNERS_FILE = path.join(__dirname, 'designers.json');
+const { staleGames } = require('./lib/util');
+
+// Designer credits rarely change: refetch entries after this many days, a few per run.
+const REFRESH_AFTER_DAYS = 180;
+const REFRESH_PER_RUN = 20;
 
 const DEFAULT_HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -127,7 +132,11 @@ async function fetchDesigners() {
 
     const missingGames = allGames.filter(g => !designersCache[g.objectId] || !Array.isArray(designersCache[g.objectId].designers));
 
-    console.log(`Total target games (collection + recommendations): ${allGames.length}. Missing from designers cache: ${missingGames.length}.`);
+    const missingIds = new Set(missingGames.map(g => g.objectId));
+    const refreshGames = staleGames(allGames.filter(g => !missingIds.has(g.objectId)), designersCache, REFRESH_AFTER_DAYS, REFRESH_PER_RUN);
+    missingGames.push(...refreshGames);
+
+    console.log(`Total target games (collection + recommendations): ${allGames.length}. Missing from designers cache: ${missingIds.size}. Refreshing ${refreshGames.length} older than ${REFRESH_AFTER_DAYS} days.`);
 
     if (missingGames.length === 0) {
         console.log('All games already cached in designers.json! Zero requests needed.');

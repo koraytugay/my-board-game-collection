@@ -5,6 +5,12 @@ const path = require('path');
 const COLLECTION_FILE = path.join(__dirname, 'collection.xml');
 const RECOMMENDATIONS_FILE = path.join(__dirname, 'recommendations.json');
 const BEST_AT_FILE = path.join(__dirname, 'best-at.json');
+const { staleGames } = require('./lib/util');
+
+// BGG's player-count votes keep moving, so entries are refetched after this many days,
+// at most REFRESH_PER_RUN of them per run (the pipeline runs twice a day).
+const REFRESH_AFTER_DAYS = 60;
+const REFRESH_PER_RUN = 40;
 
 const DEFAULT_HEADERS = {
     'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36',
@@ -174,7 +180,11 @@ async function fetchBestAt() {
         || !Array.isArray(cache[g.objectId].bestAt)
         || !Array.isArray(cache[g.objectId].recommendedAt));
 
-    console.log(`Total target games: ${allGames.length}. Missing from best-at cache: ${missingGames.length}.`);
+    const missingIds = new Set(missingGames.map(g => g.objectId));
+    const refreshGames = staleGames(allGames.filter(g => !missingIds.has(g.objectId)), cache, REFRESH_AFTER_DAYS, REFRESH_PER_RUN);
+    missingGames.push(...refreshGames);
+
+    console.log(`Total target games: ${allGames.length}. Missing from best-at cache: ${missingIds.size}. Refreshing ${refreshGames.length} older than ${REFRESH_AFTER_DAYS} days.`);
 
     if (missingGames.length === 0) {
         console.log('All games already cached in best-at.json! Zero requests needed.');
