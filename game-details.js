@@ -207,7 +207,11 @@ async function showGameDetails(objectId) {
 
     // Best At player count
     let bestAtList = [];
-    if (gdCachedBestAt && gdCachedBestAt[objectId] && Array.isArray(gdCachedBestAt[objectId].bestAt)) {
+    const ownedEntry = gdCachedCollection.find(g => String(g.objectId) === String(objectId));
+    if (ownedEntry && Array.isArray(ownedEntry.bestAt)) {
+        // Set by game-overrides.json, which wins over BGG's poll.
+        bestAtList = ownedEntry.bestAt;
+    } else if (gdCachedBestAt && gdCachedBestAt[objectId] && Array.isArray(gdCachedBestAt[objectId].bestAt)) {
         bestAtList = gdCachedBestAt[objectId].bestAt;
     } else if (Array.isArray(game.bestAt)) {
         bestAtList = game.bestAt;
