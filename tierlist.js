@@ -81,7 +81,7 @@ function renderTierRow(tierKey, games) {
         const safeName = escapeHtml(game.name);
 
         return `
-            <button type="button" class="kt-thumb kt-thumb--lg" onclick="typeof showGameDetails === 'function' ? showGameDetails('${game.objectId}') : window.open('https://boardgamegeek.com/boardgame/${game.objectId}', '_blank')" title="${safeName} (My Rating: ${game.myRating})">
+            <button type="button" class="cover" onclick="typeof showGameDetails === 'function' ? showGameDetails('${game.objectId}') : window.open('https://boardgamegeek.com/boardgame/${game.objectId}', '_blank')" title="${safeName} (My Rating: ${game.myRating})">
                 <img ${coverImgAttrs(game)} alt="${safeName}" loading="lazy">
             </button>
         `;
