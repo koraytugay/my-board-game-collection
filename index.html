@@ -175,30 +175,6 @@
         <div id="games-grid" class="kt-grid"></div>
     </div>
 
-    <!-- Random Game Modal -->
-    <div id="random-modal" class="kt-modal" role="dialog" aria-modal="true" aria-labelledby="random-modal-title" onclick="if (event.target === this) closeRandomModal()">
-        <div class="kt-modal__dialog">
-            <div class="kt-modal__header">
-                <h2 class="kt-modal__title" id="random-modal-title">🎲 Random Game Pick</h2>
-                <button class="kt-btn kt-btn--ghost kt-btn--icon kt-modal__close" aria-label="Close" onclick="closeRandomModal()">✕</button>
-            </div>
-            <div class="kt-modal__body">
-                <div id="random-game-display" class="kt-cluster kt-items-start kt-gap-4">
-                    <div class="kt-thumb kt-thumb--xl"><img id="random-game-img" src="" alt=""></div>
-                    <div class="kt-stack kt-gap-1">
-                        <h3 id="random-game-name" class="kt-card__title"></h3>
-                        <p id="random-game-year" class="kt-text-muted kt-fs-sm"></p>
-                        <div id="random-game-meta" class="kt-stack kt-gap-1 kt-fs-sm kt-mt-2"></div>
-                    </div>
-                </div>
-            </div>
-            <div class="kt-modal__footer">
-                <button onclick="openRandomGameBGG()" class="kt-btn">View on BGG</button>
-                <button onclick="pickRandomGame()" class="kt-btn kt-btn--primary">Pick Another</button>
-            </div>
-        </div>
-    </div>
-
     <script src="common.js"></script>
     <script src="store-registry.js"></script>
     <script src="api.js"></script>

@@ -257,40 +257,12 @@ function loadDarkModePreference() {
     }
 }
 
-// Random Game Functionality
-let currentRandomGame = null;
-
+// Random game: opens the game details popup for a random game from the current filter.
+// Pressing r (or the button) again picks another.
 function pickRandomGame() {
     if (filteredGames.length === 0) return;
-
-    const randomIndex = Math.floor(Math.random() * filteredGames.length);
-    currentRandomGame = filteredGames[randomIndex];
-
-    document.getElementById('random-game-img').src = currentRandomGame.image || currentRandomGame.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
-    document.getElementById('random-game-name').textContent = currentRandomGame.name;
-    document.getElementById('random-game-year').textContent = currentRandomGame.yearPublished !== 'N/A' ? `(${currentRandomGame.yearPublished})` : '';
-
-    const metaEl = document.getElementById('random-game-meta');
-    metaEl.innerHTML = `
-        <div class="kt-meta-item"><span>👥</span> ${currentRandomGame.minPlayers}-${currentRandomGame.maxPlayers} players</div>
-        <div class="kt-meta-item"><span>⏱️</span> ${currentRandomGame.playingTime} min</div>
-        <div class="kt-meta-item"><span>⭐</span> ${currentRandomGame.rating.toFixed(2)}</div>
-        ${currentRandomGame.myRating > 0 ? `<div class="kt-meta-item"><span>💚</span> ${currentRandomGame.myRating.toFixed(2)}</div>` : ''}
-        <div class="kt-meta-item"><span>🎲</span> ${currentRandomGame.numPlays} plays</div>
-        ${currentRandomGame.lastPlayed ? `<div class="kt-meta-item"><span>📅</span> Last played: ${currentRandomGame.lastPlayed}</div>` : ''}
-    `;
-
-    document.getElementById('random-modal').classList.add('is-open');
-}
-
-function closeRandomModal() {
-    document.getElementById('random-modal').classList.remove('is-open');
-}
-
-function openRandomGameBGG() {
-    if (currentRandomGame) {
-        window.open(`https://boardgamegeek.com/boardgame/${currentRandomGame.objectId}`, '_blank');
-    }
+    const game = filteredGames[Math.floor(Math.random() * filteredGames.length)];
+    showGameDetails(game.objectId);
 }
 
 // Initialize
@@ -299,7 +271,6 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // Keyboard shortcut: 'r' for random
     document.addEventListener('keydown', (e) => {
-        if (e.key === 'Escape') closeRandomModal();
         if (e.key === 'r' && !e.ctrlKey && !e.metaKey && e.target.tagName !== 'INPUT' && e.target.tagName !== 'SELECT') {
             pickRandomGame();
         }
