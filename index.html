@@ -36,16 +36,12 @@
         }
         .cover img { display: block; width: 100%; height: 100%; border-radius: var(--kt-radius-sm); }
         .cover-gallery .kt-empty { flex-basis: 100%; }
-        /* Phones fit too few covers to justify rows, so they get an even grid: whole covers
-           centred in equal squares. */
+        /* Phones: shorter rows, so enough covers share each one for the row heights to stay even. */
         @media (max-width: 600px) {
-            .cover-gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--kt-space-2); }
-            .cover-gallery--large { grid-template-columns: minmax(0, 1fr); }
-            .cover-gallery--small { grid-template-columns: repeat(3, minmax(0, 1fr)); }
-            .cover-gallery::after { content: none; }
-            .cover { aspect-ratio: 1; box-sizing: border-box; padding: 4px; }
-            .cover img { object-fit: contain; min-height: 0; }
-            .cover-gallery .kt-empty { grid-column: 1 / -1; }
+            .cover-gallery { --row-h: 150px; gap: var(--kt-space-2); }
+            .cover-gallery--large { --row-h: 240px; }
+            .cover-gallery--small { --row-h: 90px; }
+            .cover { padding: 3px; }
         }
     </style>
 </head>
