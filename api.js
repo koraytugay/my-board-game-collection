@@ -13,6 +13,26 @@ async function getGameOverrides() {
     }
 }
 
+// Reads one attribute of an item's <status> element ('' when missing).
+function statusOf(item) {
+    const status = item.querySelector('status');
+    return name => (status && status.getAttribute(name)) || '';
+}
+
+// The lists getCollection(list) can return, by the status they need. Board games and expansions.
+const COLLECTION_LISTS = {
+    wanttoplay: status => status('wanttoplay') === '1',
+    wanttobuy: status => status('wanttobuy') === '1',
+    wantintrade: status => status('want') === '1',
+    liketohave: status => status('wishlist') === '1' && status('wishlistpriority') === '3',
+    thinkingabout: status => status('wishlist') === '1' && status('wishlistpriority') === '4',
+    // Thinking about it, plus wishlist items without a priority.
+    wishlist: status => status('wishlist') === '1' && ['4', ''].includes(status('wishlistpriority')),
+    wanttosell: status => status('fortrade') === '1'
+};
+const LIST_ALIASES = { want: 'wantintrade', thinkingaboutit: 'thinkingabout', forsale: 'wanttosell', fortrade: 'wanttosell' };
+
+// onlyOwned: true for owned base games, a COLLECTION_LISTS name (or alias) for that list, false for everything.
 async function getCollection(onlyOwned = true) {
     try {
         const [response, overrides] = await Promise.all([fetch(COLLECTION_XML_FILE), getGameOverrides()]);
@@ -43,65 +63,16 @@ async function getCollection(onlyOwned = true) {
         });
         let items = Array.from(itemMap.values());
 
-        if (onlyOwned === 'wanttoplay') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isWantToPlay = status && status.getAttribute('wanttoplay') === '1';
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isWantToPlay && isValidType;
-            });
-        } else if (onlyOwned === 'wanttobuy') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isWantToBuy = status && status.getAttribute('wanttobuy') === '1';
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isWantToBuy && isValidType;
-            });
-        } else if (onlyOwned === 'wantintrade' || onlyOwned === 'want') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isWantInTrade = status && status.getAttribute('want') === '1';
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isWantInTrade && isValidType;
-            });
-        } else if (onlyOwned === 'liketohave') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isWishlist = status && status.getAttribute('wishlist') === '1';
-                const priority = status ? status.getAttribute('wishlistpriority') : null;
-                const isLikeToHave = isWishlist && priority === '3';
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isLikeToHave && isValidType;
-            });
-        } else if (onlyOwned === 'thinkingabout' || onlyOwned === 'thinkingaboutit' || onlyOwned === 'wishlist') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isWishlist = status && status.getAttribute('wishlist') === '1';
-                const priority = status ? status.getAttribute('wishlistpriority') : null;
-                const isThinking = isWishlist && (priority === '4' || (!priority && onlyOwned === 'wishlist'));
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isThinking && isValidType;
-            });
-        } else if (onlyOwned === 'wanttosell' || onlyOwned === 'forsale' || onlyOwned === 'fortrade') {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isForSale = status && status.getAttribute('fortrade') === '1';
-                const subtype = item.getAttribute('subtype');
-                const isValidType = subtype === 'boardgame' || subtype === 'boardgameexpansion';
-                return isForSale && isValidType;
-            });
-        } else if (onlyOwned === true) {
-            items = items.filter(item => {
-                const status = item.querySelector('status');
-                const isOwned = status && status.getAttribute('own') === '1';
-                const isBoardGame = item.getAttribute('subtype') === 'boardgame';
-                return isOwned && isBoardGame;
-            });
+        if (onlyOwned === true) {
+            items = items.filter(item => item.getAttribute('subtype') === 'boardgame' && statusOf(item)('own') === '1');
+        } else if (typeof onlyOwned === 'string') {
+            const matches = COLLECTION_LISTS[LIST_ALIASES[onlyOwned] || onlyOwned];
+            if (matches) {
+                items = items.filter(item => {
+                    const subtype = item.getAttribute('subtype');
+                    return (subtype === 'boardgame' || subtype === 'boardgameexpansion') && matches(statusOf(item));
+                });
+            }
         }
 
         if (items.length === 0) {
