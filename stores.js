@@ -419,8 +419,8 @@ function createGameCard(game) {
         const dealBadge = hasDeal ? `<span class="kt-badge kt-badge--soft-success">-${store.deal.discountPercent}%</span>` : '';
         const staleNote = stale ? ` · as of ${formatCheckDate(store.lastChecked)}, may be out of date` : '';
         return `
-            <a href="${store.url}" target="_blank" class="${chipClass}" title="View on ${name}${hasDeal ? ` (Was ${prevPriceText}, now ${priceText})` : ''}${staleNote}">
-                <span class="kt-truncate">${name}</span>
+            <a href="${store.url}" target="_blank" class="${chipClass}" title="View on ${escapeHtml(name)}${hasDeal ? ` (Was ${prevPriceText}, now ${priceText})` : ''}${staleNote}">
+                <span class="kt-truncate">${escapeHtml(name)}</span>
                 ${priceText ? `<strong class="kt-ml-auto">${priceText} ${dealBadge}</strong>` : ''}
             </a>
         `;

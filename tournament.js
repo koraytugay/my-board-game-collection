@@ -135,10 +135,10 @@ function showWinner(game) {
     display.innerHTML = `
         <div class="kt-media-card kt-media-card--top kt-media-card--square kt-align-left">
             <div class="kt-media-card__media">
-                <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" alt="${game.name}">
+                <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" alt="${escapeHtml(game.name)}">
             </div>
             <div class="kt-media-card__body">
-                <h2 class="kt-media-card__title">${game.name}</h2>
+                <h2 class="kt-media-card__title">${escapeHtml(game.name)}</h2>
                 <p class="kt-media-card__subtitle">${game.yearPublished !== 'N/A' ? `(${game.yearPublished})` : ''}</p>
             </div>
         </div>

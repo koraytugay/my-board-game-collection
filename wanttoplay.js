@@ -210,13 +210,13 @@ function createGameCard(game) {
     card.innerHTML = `
         <div class="kt-media-card__media">
             <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}" 
-             alt="${game.name}"
+             alt="${escapeHtml(game.name)}"
              loading="lazy"
              onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=No+Image';">
             <div class="kt-media-card__badges">${badgesHtml}</div>
         </div>
         <div class="kt-media-card__body">
-            <div class="kt-media-card__title">${game.name}</div>
+            <div class="kt-media-card__title">${escapeHtml(game.name)}</div>
             <div class="kt-media-card__subtitle">${game.yearPublished !== 'N/A' ? game.yearPublished : ''}</div>
             <div class="kt-media-card__meta">
                 <div class="kt-meta-item"><span>👥</span> ${game.minPlayers}-${game.maxPlayers}</div>

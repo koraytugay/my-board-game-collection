@@ -417,8 +417,8 @@ function createGameCard(game) {
         const dealBadge = hasDeal ? `<span class="kt-badge kt-badge--soft-success">-${store.deal.discountPercent}%</span>` : '';
         const staleNote = stale ? ` · as of ${formatCheckDate(store.lastChecked)}, may be out of date` : '';
         return `
-            <a href="${store.url}" target="_blank" class="${chipClass}" title="View on ${name}${hasDeal ? ` (Was ${prevPriceText}, now ${priceText})` : ''}${staleNote}">
-                <span class="kt-truncate">${name}</span>
+            <a href="${store.url}" target="_blank" class="${chipClass}" title="View on ${escapeHtml(name)}${hasDeal ? ` (Was ${prevPriceText}, now ${priceText})` : ''}${staleNote}">
+                <span class="kt-truncate">${escapeHtml(name)}</span>
                 ${priceText ? `<strong class="kt-ml-auto">${priceText} ${dealBadge}</strong>` : ''}
             </a>
         `;
@@ -453,13 +453,13 @@ function createGameCard(game) {
     card.innerHTML = `
         <div class="kt-media-card__media">
             <img src="${game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image'}"
-                 alt="${game.name}"
+                 alt="${escapeHtml(game.name)}"
             loading="lazy"
             onerror="this.onerror=null;this.src='https://via.placeholder.com/300x300?text=No+Image';">
             <div class="kt-media-card__badges">${buildBadgesHtml(game)}</div>
         </div>
         <div class="kt-media-card__body">
-            <div class="kt-media-card__title">${game.name}</div>
+            <div class="kt-media-card__title">${escapeHtml(game.name)}</div>
             <div class="kt-media-card__subtitle">${game.yearPublished !== 'N/A' ? game.yearPublished : ''}</div>
             <div class="kt-media-card__meta">
                 <div class="kt-meta-item"><span>👥</span> ${game.minPlayers}-${game.maxPlayers}</div>
