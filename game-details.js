@@ -195,7 +195,9 @@ async function showGameDetails(objectId) {
     }
 
     const safeName = escapeHtml(game.name);
-    const imageUrl = game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
+    // Shown at about 160px, so the gallery cover is plenty; the full image if there is no cover.
+    const imageUrl = game.cover || game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
+    const fallbackUrl = game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
 
     // Player range text
     let playersText = '—';
@@ -278,7 +280,7 @@ async function showGameDetails(objectId) {
         <div class="kt-modal__body">
             <div class="kt-cluster kt-items-start kt-gap-5">
                 <div class="kt-thumb kt-thumb--xl">
-                    <img src="${imageUrl}" alt="${safeName}">
+                    <img src="${escapeHtml(imageUrl)}" alt="${safeName}" onerror="this.onerror=null;this.src='${escapeHtml(fallbackUrl)}'">
                 </div>
                 <div class="kt-grid kt-grid--compact kt-gap-2 kt-grow" style="--kt-grow-basis: 300px">
                     <div class="kt-stat kt-stat--inset">
