@@ -8,6 +8,7 @@
 // Usage:  node notify-sellers.js [--dry-run]
 const fs = require('fs');
 const path = require('path');
+const { escapeHtml } = require('./common');
 
 const CURRENT_FILE = path.join(__dirname, 'sellers.json');
 const SNAPSHOT_FILE = path.join(__dirname, 'last-notified-sellers.json');
@@ -71,10 +72,6 @@ const money = (price, currency) => `${price.toFixed(2)} ${currency}`;
 const priceText = l => l.oldPrice === undefined
     ? money(l.price, l.currency)
     : `${money(l.oldPrice, l.oldCurrency)} → ${money(l.price, l.currency)}`;
-
-function escapeHtml(text) {
-    return String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-}
 
 function buildEmail(reports) {
     const totals = Object.fromEntries(SECTIONS.map(([key]) => [key, reports.reduce((n, r) => n + (r.changes ? r.changes[key].length : 0), 0)]));

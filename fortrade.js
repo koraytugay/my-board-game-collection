@@ -324,10 +324,6 @@ function loadDarkModePreference() {
     }
 }
 
-function escapeHtml(text) {
-    return String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-}
-
 // Listers in the crawled country, minus users on the ignore list (skipped-sellers.json).
 function getActiveTraders(game) {
     const listers = game.forTrade?.listers || [];

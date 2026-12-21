@@ -92,11 +92,9 @@ function matchesList(mine, filter) {
     return Boolean(mine[filter]);
 }
 
-// Applies game-overrides.json: its addBestAt adds to BGG's best-at counts, like mergeBestAt in api.js.
+// Applies game-overrides.json: its addBestAt adds to BGG's best-at counts.
 function withOverrides(game, override = {}) {
-    const order = count => count === 'Solo' ? 1 : Number(count);
-    const bestAt = [...new Set([...(game.bestAt || []), ...(override.addBestAt || [])])].sort((a, b) => order(a) - order(b));
-    return { ...game, ...override, bestAt };
+    return { ...game, ...override, bestAt: mergeBestAt(game.bestAt, override.addBestAt) };
 }
 
 // Same rules as the filters on the collection page. A game without stats only passes unset filters.
@@ -255,10 +253,6 @@ function loadDarkModePreference() {
     const isDark = localStorage.getItem('darkMode') === 'true';
     document.getElementById('dark-mode').checked = isDark;
     document.body.classList.toggle('dark-mode', isDark);
-}
-
-function escapeHtml(text) {
-    return String(text).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
 // --- "Don't Buy" console script, as on the Recommended Games page ---

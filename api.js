@@ -13,12 +13,6 @@ async function getGameOverrides() {
     }
 }
 
-// BGG's best-at counts plus the extra ones from game-overrides.json (addBestAt), in player order.
-function mergeBestAt(bggBestAt = [], extra = []) {
-    const order = count => count === 'Solo' ? 1 : Number(count);
-    return [...new Set([...bggBestAt, ...extra])].sort((a, b) => order(a) - order(b));
-}
-
 async function getCollection(onlyOwned = true) {
     try {
         const [response, overrides] = await Promise.all([fetch(COLLECTION_XML_FILE), getGameOverrides()]);
@@ -326,16 +320,6 @@ function storeKind(storeKey) {
 }
 
 // --- Shared HTML & Stock Helpers ---
-function escapeHtml(str) {
-    if (!str) return '';
-    return String(str)
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#039;');
-}
-
 // BGG Market sellers to hide; filled from skipped-sellers.json by pages that use it (stores.html).
 const skippedBggSellers = new Set();
 

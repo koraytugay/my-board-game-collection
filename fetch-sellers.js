@@ -12,6 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const https = require('https');
+const { parsePlayerCounts } = require('./common');
 
 const SELLERS_FILE = path.join(__dirname, 'tracked-sellers.json');
 const OUTPUT_FILE = path.join(__dirname, 'sellers.json');
@@ -101,13 +102,7 @@ async function fetchSeller(userid) {
 // The two public game endpoints -> the stats the page filters on.
 function toGame(details, dynamic) {
     const item = details.item;
-    const bestAt = [];
-    for (const range of (dynamic.item.polls && dynamic.item.polls.userplayers && dynamic.item.polls.userplayers.best) || []) {
-        for (let count = Number(range.min); count <= Number(range.max); count++) {
-            const label = count === 1 ? 'Solo' : String(count);
-            if (!bestAt.includes(label)) bestAt.push(label);
-        }
-    }
+    const bestAt = parsePlayerCounts(dynamic.item.polls?.userplayers?.best);
     return {
         // The uncropped box art, as on the collection page; the market API only offers cropped previews.
         image: (item.images && item.images.original) || item.imageurl || '',

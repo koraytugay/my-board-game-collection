@@ -6,6 +6,7 @@ const COLLECTION_FILE = path.join(__dirname, 'collection.xml');
 const RECOMMENDATIONS_FILE = path.join(__dirname, 'recommendations.json');
 const BEST_AT_FILE = path.join(__dirname, 'best-at.json');
 const { staleGames } = require('./lib/util');
+const { parsePlayerCounts } = require('./common');
 
 // BGG's player-count votes keep moving, so entries are refetched after this many days,
 // at most REFRESH_PER_RUN of them per run (the pipeline runs twice a day).
@@ -116,26 +117,6 @@ function getAllTargetGames() {
     }
 
     return Array.from(gameMap.values());
-}
-
-// Player counts from one list of the BGG player-count poll ("best" or "recommended"), as labels.
-function parsePlayerCounts(ranges) {
-    const counts = [];
-    if (Array.isArray(ranges)) {
-        for (const range of ranges) {
-            const min = parseInt(range.min, 10);
-            const max = parseInt(range.max, 10);
-            if (!isNaN(min) && !isNaN(max)) {
-                for (let count = min; count <= max; count++) {
-                    const label = count === 1 ? 'Solo' : String(count);
-                    if (!counts.includes(label)) {
-                        counts.push(label);
-                    }
-                }
-            }
-        }
-    }
-    return counts;
 }
 
 function parsePlayerPoll(res) {
