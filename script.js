@@ -2,8 +2,9 @@ let allGames = [];
 let filteredGames = [];
 let currentSort = 'name';
 const VIEW_MODES = ['large', 'medium', 'small'];
-// Cover size, remembered between visits.
-let currentViewMode = VIEW_MODES.includes(localStorage.getItem('viewMode')) ? localStorage.getItem('viewMode') : 'medium';
+// Cover size, remembered between visits. Phones start on small.
+const defaultViewMode = window.matchMedia('(max-width: 600px)').matches ? 'small' : 'medium';
+let currentViewMode = VIEW_MODES.includes(localStorage.getItem('viewMode')) ? localStorage.getItem('viewMode') : defaultViewMode;
 
 async function fetchCollection() {
     const loadingEl = document.getElementById('loading');
