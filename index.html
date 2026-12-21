@@ -25,7 +25,6 @@
         .cover {
             --ratio: 1;
             flex: calc(var(--ratio) * 100) 1 calc(var(--ratio) * var(--row-h));
-            aspect-ratio: var(--ratio);
             box-sizing: content-box;
             padding: 6px;
             border: 1px solid var(--kt-border);
@@ -34,7 +33,8 @@
             background: var(--kt-surface);
             cursor: pointer;
         }
-        .cover img { display: block; width: 100%; height: 100%; border-radius: var(--kt-radius-sm); }
+        /* The height comes from the image's own ratio, never from the frame, so it can't stretch. */
+        .cover img { display: block; width: 100%; height: auto; aspect-ratio: var(--ratio); object-fit: contain; border-radius: var(--kt-radius-sm); }
         .cover-gallery .kt-empty { flex-basis: 100%; }
         /* Phones: shorter rows, so enough covers share each one for the row heights to stay even. */
         @media (max-width: 600px) {
