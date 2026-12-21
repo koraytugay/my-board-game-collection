@@ -13,6 +13,12 @@ async function getGameOverrides() {
     }
 }
 
+// BGG's best-at counts plus the extra ones from game-overrides.json (addBestAt), in player order.
+function mergeBestAt(bggBestAt = [], extra = []) {
+    const order = count => count === 'Solo' ? 1 : Number(count);
+    return [...new Set([...bggBestAt, ...extra])].sort((a, b) => order(a) - order(b));
+}
+
 async function getCollection(onlyOwned = true) {
     try {
         const [response, overrides] = await Promise.all([fetch(COLLECTION_XML_FILE), getGameOverrides()]);

@@ -207,15 +207,13 @@ async function showGameDetails(objectId) {
 
     // Best At player count
     let bestAtList = [];
-    const ownedEntry = gdCachedCollection.find(g => String(g.objectId) === String(objectId));
-    if (ownedEntry && Array.isArray(ownedEntry.bestAt)) {
-        // Set by game-overrides.json, which wins over BGG's poll.
-        bestAtList = ownedEntry.bestAt;
-    } else if (gdCachedBestAt && gdCachedBestAt[objectId] && Array.isArray(gdCachedBestAt[objectId].bestAt)) {
+    if (gdCachedBestAt && gdCachedBestAt[objectId] && Array.isArray(gdCachedBestAt[objectId].bestAt)) {
         bestAtList = gdCachedBestAt[objectId].bestAt;
     } else if (Array.isArray(game.bestAt)) {
         bestAtList = game.bestAt;
     }
+    const ownedEntry = gdCachedCollection.find(g => String(g.objectId) === String(objectId));
+    bestAtList = mergeBestAt(bestAtList, ownedEntry?.addBestAt);
 
     // Designers text
     const designersText = designersList.length > 0 ? designersList.join(', ') : '';

@@ -24,7 +24,7 @@ async function loadSellers() {
         const sellers = Object.entries(sellersData.sellers || {});
         allListings = sellers.flatMap(([seller, data]) => data.listings.map(listing => ({
             ...listing,
-            game: games[listing.objectId] ? { ...games[listing.objectId], ...overrides[listing.objectId] } : null,
+            game: games[listing.objectId] ? withOverrides(games[listing.objectId], overrides[listing.objectId]) : null,
             seller,
             cad: listing.price * (CAD_RATES[listing.currency] || 1),
             inCollection: myGames.has(listing.objectId),
@@ -90,6 +90,13 @@ function matchesList(mine, filter) {
     if (filter === 'all') return true;
     if (filter === 'wanted') return Boolean(mine.buy || mine.trade || mine.play || mine.wishlist);
     return Boolean(mine[filter]);
+}
+
+// Applies game-overrides.json: its addBestAt adds to BGG's best-at counts, like mergeBestAt in api.js.
+function withOverrides(game, override = {}) {
+    const order = count => count === 'Solo' ? 1 : Number(count);
+    const bestAt = [...new Set([...(game.bestAt || []), ...(override.addBestAt || [])])].sort((a, b) => order(a) - order(b));
+    return { ...game, ...override, bestAt };
 }
 
 // Same rules as the filters on the collection page. A game without stats only passes unset filters.

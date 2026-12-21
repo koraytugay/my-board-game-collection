@@ -20,8 +20,7 @@ async function fetchCollection() {
             ...game,
             lastPlayed: lastPlayDates[game.objectId] || '',
             designers: designersRes[game.objectId]?.designers || [],
-            // A bestAt in game-overrides.json (already on the game) wins over BGG's poll.
-            bestAt: game.bestAt || bestAtRes[game.objectId]?.bestAt || []
+            bestAt: mergeBestAt(bestAtRes[game.objectId]?.bestAt, game.addBestAt)
         }));
         
         populateDesignerFilter();
