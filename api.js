@@ -128,6 +128,8 @@ async function getCollection(onlyOwned = true) {
                 yearPublished,
                 thumbnail: localThumbnail || thumbnail,
                 image: localImage || image || localThumbnail || thumbnail,
+                // Gallery-sized copy of the full image, made by download-images.js.
+                cover: localImage ? `images/covers/${objectId}.jpg` : '',
                 minPlayers,
                 maxPlayers,
                 playingTime,

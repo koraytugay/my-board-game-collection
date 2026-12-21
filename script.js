@@ -182,11 +182,12 @@ function createGameCard(game) {
     const img = document.createElement('img');
     img.alt = game.name;
     img.loading = 'lazy';
-    img.src = game.image || game.thumbnail || 'https://via.placeholder.com/300x300?text=No+Image';
+    // The small cover first; if it isn't there yet, the full image, then a placeholder.
+    const sources = [game.cover, game.image, game.thumbnail, 'https://via.placeholder.com/300x300?text=No+Image'].filter(Boolean);
+    img.src = sources.shift();
     img.onload = () => card.style.setProperty('--ratio', img.naturalWidth / img.naturalHeight);
     img.onerror = () => {
-        img.onerror = null;
-        img.src = 'https://via.placeholder.com/300x300?text=No+Image';
+        if (sources.length > 0) img.src = sources.shift();
     };
     card.appendChild(img);
     return card;

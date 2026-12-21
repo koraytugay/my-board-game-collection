@@ -1,16 +1,21 @@
 const fs = require('fs');
 const https = require('https');
 const path = require('path');
+const sharp = require('sharp');
 
 const COLLECTION_FILE = 'collection.xml';
 const RECOMMENDATIONS_FILE = 'recommendations.json';
 const IMAGES_DIR = 'images';
 const THUMBNAILS_DIR = path.join(IMAGES_DIR, 'thumbnails');
 const FULL_DIR = path.join(IMAGES_DIR, 'full');
+// Gallery-sized covers made from the full images: always JPEG, longest side COVER_SIZE px,
+// sharp on high-density screens at the gallery's largest row height (280px).
+const COVERS_DIR = path.join(IMAGES_DIR, 'covers');
+const COVER_SIZE = 600;
 const USER_AGENT = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 
 // Ensure directories exist
-[IMAGES_DIR, THUMBNAILS_DIR, FULL_DIR].forEach(dir => {
+[IMAGES_DIR, THUMBNAILS_DIR, FULL_DIR, COVERS_DIR].forEach(dir => {
     if (!fs.existsSync(dir)) {
         fs.mkdirSync(dir, { recursive: true });
     }
@@ -62,7 +67,7 @@ function downloadFile(url, dest, maxRedirects = 3) {
 function pruneOrphanedImages(validIds) {
     if (!validIds || validIds.size === 0) return;
     let prunedCount = 0;
-    [THUMBNAILS_DIR, FULL_DIR].forEach(dir => {
+    [THUMBNAILS_DIR, FULL_DIR, COVERS_DIR].forEach(dir => {
         if (!fs.existsSync(dir)) return;
         const files = fs.readdirSync(dir);
         files.forEach(file => {
@@ -80,6 +85,31 @@ function pruneOrphanedImages(validIds) {
     if (prunedCount > 0) {
         console.log(`Pruned ${prunedCount} orphaned image file(s).`);
     }
+}
+
+// Makes images/covers/<id>.jpg for every full image without one (or with an older one).
+// A full image that can't be read is skipped; the page then falls back to the full image.
+async function makeCovers() {
+    let made = 0;
+    let failed = 0;
+    for (const file of fs.readdirSync(FULL_DIR)) {
+        const source = path.join(FULL_DIR, file);
+        const dest = path.join(COVERS_DIR, `${path.parse(file).name}.jpg`);
+        if (fs.existsSync(dest) && fs.statSync(dest).mtimeMs >= fs.statSync(source).mtimeMs) continue;
+        try {
+            await sharp(source)
+                .rotate()
+                .resize(COVER_SIZE, COVER_SIZE, { fit: 'inside', withoutEnlargement: true })
+                .flatten({ background: '#ffffff' })
+                .jpeg({ quality: 80, mozjpeg: true })
+                .toFile(dest);
+            made++;
+        } catch (e) {
+            failed++;
+            console.error(`Could not make a cover from ${file}: ${e.message}`);
+        }
+    }
+    console.log(`Made ${made} gallery cover(s)${failed ? `, ${failed} failed` : ''}.`);
 }
 
 /**
@@ -171,6 +201,8 @@ async function run() {
     }
 
     console.log(`Finished downloads. Total downloaded: ${downloaded}`);
+
+    await makeCovers();
 
     // Prune orphaned images
     pruneOrphanedImages(validIds);
