@@ -271,7 +271,7 @@ async function checkAvailability() {
                     } else {
                         const res = config.type === 'json' 
                             ? await fetchJson(targetUrl)
-                            : await fetchHtml(targetUrl);
+                            : await fetchHtml(targetUrl, 0, '', 0, config.headers);
 
                         if (res === null) {
                             throw new Error(`Fetch returned null (timeout/error)`);
