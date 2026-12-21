@@ -1,8 +1,9 @@
-// wishlist.js - Shared page logic for Want to Buy and Like to Have.
-// The page picks its list with: <script src="wishlist.js" data-list="wanttobuy|liketohave"></script>
+// wishlist.js - The Wishlist page: Want to Buy, Like to Have and Thinking About.
+// The list comes from the address, wishlist.html?list=wanttobuy|liketohave|thinkingabout.
 
 const WISHLIST_PAGES = {
     wanttobuy: {
+        title: 'Want to Buy',
         collection: 'wanttobuy',
         availabilityFiles: ['availability.json'],
         errorLabel: 'wanted games',
@@ -12,6 +13,7 @@ const WISHLIST_PAGES = {
         metaExtra: 'designers'
     },
     liketohave: {
+        title: 'Like to Have',
         collection: 'liketohave',
         // later files win, so list-specific results override the general file
         availabilityFiles: ['availability.json', 'availability-liketohave.json'],
@@ -20,10 +22,34 @@ const WISHLIST_PAGES = {
         dealBadge: 'simple',
         showTradeBadge: false,
         metaExtra: 'myRating'
+    },
+    thinkingabout: {
+        title: 'Thinking About',
+        collection: 'thinkingabout',
+        // No stock checks of our own for this list; offers come from MeepleTracker only.
+        availabilityFiles: [],
+        errorLabel: 'Thinking About games',
+        sellerSort: 'name',
+        dealBadge: 'simple',
+        showTradeBadge: false,
+        metaExtra: 'myRating',
+        showComment: true
     }
 };
 
-const wishlistConfig = WISHLIST_PAGES[document.currentScript.dataset.list];
+const currentList = WISHLIST_PAGES[new URLSearchParams(location.search).get('list')]
+    ? new URLSearchParams(location.search).get('list') : 'wanttobuy';
+const wishlistConfig = WISHLIST_PAGES[currentList];
+
+function switchList(list) {
+    location.search = `?list=${encodeURIComponent(list)}`;
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+    document.title = `${wishlistConfig.title} - My Board Game Collection`;
+    document.getElementById('page-title').textContent = `${wishlistConfig.title} List`;
+    document.getElementById('list-select').value = currentList;
+});
 
 let allGames = [];
 let filteredGames = [];
@@ -209,7 +235,7 @@ async function fetchCollection() {
 
         loadingEl.hidden = true;
         controlsEl.hidden = false;
-        renderStockStatus(...availabilityResults);
+        if (wishlistConfig.availabilityFiles.length > 0) renderStockStatus(...availabilityResults);
 
 
     } catch (error) {
@@ -466,6 +492,7 @@ function createGameCard(game) {
                 <div class="kt-meta-item"><span>⭐</span> ${game.rating.toFixed(1)}</div>
                 ${buildMetaExtraHtml(game)}
             </div>
+            ${wishlistConfig.showComment && game.comment ? `<div class="kt-fs-sm kt-text-secondary kt-mt-2">${escapeHtml(game.comment)}</div>` : ''}
             ${storeHtml}
         </div>
     `;

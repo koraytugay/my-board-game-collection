@@ -453,8 +453,8 @@ function buildEmailSubject(diff, summary, currentDeals = []) {
 function buildHtmlBody(diff, gamesMap, summary, currentDeals = []) {
     const listTitle = isLikeToHave ? 'Like to Have' : 'Want to Buy';
     const listUrl = isLikeToHave 
-        ? 'https://koraytugay.github.io/my-board-game-collection/liketohave.html' 
-        : 'https://koraytugay.github.io/my-board-game-collection/wanttobuy.html';
+        ? 'https://koraytugay.github.io/my-board-game-collection/wishlist.html?list=liketohave' 
+        : 'https://koraytugay.github.io/my-board-game-collection/wishlist.html?list=wanttobuy';
     const headerTitle = isLikeToHave 
         ? '🎲 Like to Have Games Stock Update' 
         : '🎲 Board Game Stock Update';
@@ -649,8 +649,8 @@ function buildHtmlBody(diff, gamesMap, summary, currentDeals = []) {
 function buildTextBody(diff, summary, currentDeals = []) {
     const listTitle = isLikeToHave ? 'Like to Have' : 'Want to Buy';
     const listUrl = isLikeToHave 
-        ? 'https://koraytugay.github.io/my-board-game-collection/liketohave.html' 
-        : 'https://koraytugay.github.io/my-board-game-collection/wanttobuy.html';
+        ? 'https://koraytugay.github.io/my-board-game-collection/wishlist.html?list=liketohave' 
+        : 'https://koraytugay.github.io/my-board-game-collection/wishlist.html?list=wanttobuy';
     const title = isLikeToHave ? '🎲 Like to Have Games Stock Update' : '🎲 Board Game Stock Update';
     const lines = [`${title} (${new Date().toUTCString()})\n`];
 

@@ -12,13 +12,11 @@
             ['meepletracker.html', 'MeepleTracker']
         ],
         [
-            ['wanttobuy.html', 'Want to Buy'],
+            ['wishlist.html', 'Wishlist'],
             ['wanttoplay.html', 'Want to Play'],
             ['wantintrade.html', 'Want in Trade'],
             ['fortrade.html', 'For Trade'],
             ['sellers.html', 'Sellers'],
-            ['liketohave.html', 'Like to Have'],
-            ['thinkingabout.html', 'Thinking About'],
             ['recommended.html', 'Recommended'],
             ['stores.html', 'Stores'],
             ['smartbuy.html', 'Smart Buy'],
