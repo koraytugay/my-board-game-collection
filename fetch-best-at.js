@@ -218,4 +218,5 @@ async function fetchBestAt() {
 
 fetchBestAt().catch(err => {
     console.error('Fatal error fetching Best At counts:', err);
+    process.exit(1);
 });

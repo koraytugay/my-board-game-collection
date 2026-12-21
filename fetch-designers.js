@@ -172,4 +172,5 @@ async function fetchDesigners() {
 
 fetchDesigners().catch(err => {
     console.error('Fatal error fetching designers:', err);
+    process.exit(1);
 });
