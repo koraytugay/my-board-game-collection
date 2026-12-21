@@ -1,5 +1,5 @@
-// wishlist.js - The Wishlist page: Want to Buy, Like to Have and Thinking About.
-// The list comes from the address, wishlist.html?list=wanttobuy|liketohave|thinkingabout.
+// wishlist.js - Shared script of the Want to Buy, Like to Have and Thinking About pages.
+// Each page sets WISHLIST_LIST to its list before loading this script.
 
 const WISHLIST_PAGES = {
     wanttobuy: {
@@ -37,19 +37,7 @@ const WISHLIST_PAGES = {
     }
 };
 
-const currentList = WISHLIST_PAGES[new URLSearchParams(location.search).get('list')]
-    ? new URLSearchParams(location.search).get('list') : 'wanttobuy';
-const wishlistConfig = WISHLIST_PAGES[currentList];
-
-function switchList(list) {
-    location.search = `?list=${encodeURIComponent(list)}`;
-}
-
-document.addEventListener('DOMContentLoaded', () => {
-    document.title = `${wishlistConfig.title} - My Board Game Collection`;
-    document.getElementById('page-title').textContent = `${wishlistConfig.title} List`;
-    document.getElementById('list-select').value = currentList;
-});
+const wishlistConfig = WISHLIST_PAGES[WISHLIST_LIST];
 
 let allGames = [];
 let filteredGames = [];
