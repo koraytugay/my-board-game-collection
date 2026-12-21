@@ -31,6 +31,37 @@ function parsePlayerCounts(ranges) {
     return counts;
 }
 
+// A game's best and recommended player counts: its best-at.json entry (BGG's poll) plus addBestAt
+// from game-overrides.json. A count that is best is also recommended.
+function playerCounts(bggEntry, override) {
+    const bestAt = mergeBestAt(bggEntry?.bestAt, override?.addBestAt);
+    return { bestAt, recommendedAt: mergeBestAt(bggEntry?.recommendedAt, bestAt) };
+}
+
+// The game filters shared by the collection and sellers pages. Each is 'all' or the value of its
+// <select>: players '3' (supports 3), '1-only'/'2-only' (exactly that), '5' (5 or more);
+// bestAt/recommendedAt a count label; playTime 'min-max' minutes; rating a minimum BGG rating ('7' or '7+').
+function matchesGameFilters(game, { players = 'all', bestAt = 'all', recommendedAt = 'all', playTime = 'all', rating = 'all' } = {}) {
+    if (players !== 'all') {
+        const count = parseInt(players, 10);
+        if (players.endsWith('-only')) {
+            if (game.minPlayers !== count || game.maxPlayers !== count) return false;
+        } else if (players === '5') {
+            if (game.maxPlayers < 5) return false;
+        } else if (count < game.minPlayers || count > game.maxPlayers) {
+            return false;
+        }
+    }
+    if (bestAt !== 'all' && !(game.bestAt || []).includes(bestAt)) return false;
+    if (recommendedAt !== 'all' && !(game.recommendedAt || []).includes(recommendedAt)) return false;
+    if (playTime !== 'all') {
+        const [min, max] = playTime.split('-').map(Number);
+        if (game.playingTime < min || game.playingTime > max) return false;
+    }
+    // parseFloat: the collection page's values are like '7+'.
+    return rating === 'all' || game.rating >= parseFloat(rating);
+}
+
 if (typeof module !== 'undefined') {
-    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts };
+    module.exports = { escapeHtml, playerCountOrder, mergeBestAt, parsePlayerCounts, playerCounts, matchesGameFilters };
 }

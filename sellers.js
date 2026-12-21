@@ -96,26 +96,10 @@ function withOverrides(game, override = {}) {
     return { ...game, ...override, bestAt: mergeBestAt(game.bestAt, override.addBestAt) };
 }
 
-// Same rules as the filters on the collection page. A game without stats only passes unset filters.
-function matchesGame(game, { players, bestAt, playTime, rating }) {
-    if ([players, bestAt, playTime, rating].every(value => value === 'all')) return true;
-    if (!game) return false;
-    if (players !== 'all') {
-        const count = parseInt(players);
-        if (players.endsWith('-only')) {
-            if (game.minPlayers !== count || game.maxPlayers !== count) return false;
-        } else if (players === '5') {
-            if (game.maxPlayers < 5) return false;
-        } else if (count < game.minPlayers || count > game.maxPlayers) {
-            return false;
-        }
-    }
-    if (bestAt !== 'all' && !game.bestAt.includes(bestAt)) return false;
-    if (playTime !== 'all') {
-        const [min, max] = playTime.split('-').map(Number);
-        if (game.playingTime < min || game.playingTime > max) return false;
-    }
-    return rating === 'all' || game.rating >= Number(rating);
+// The collection page's game filters (common.js). A game without stats only passes unset filters.
+function matchesGame(game, filters) {
+    if (Object.values(filters).every(value => value === 'all')) return true;
+    return Boolean(game) && matchesGameFilters(game, filters);
 }
 
 function applyFilters() {

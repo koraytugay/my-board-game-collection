@@ -205,17 +205,10 @@ async function showGameDetails(objectId) {
             : `${game.minPlayers} - ${game.maxPlayers} Players`;
     }
 
-    // Best At player count
-    let bestAtList = [];
-    if (gdCachedBestAt && gdCachedBestAt[objectId] && Array.isArray(gdCachedBestAt[objectId].bestAt)) {
-        bestAtList = gdCachedBestAt[objectId].bestAt;
-    } else if (Array.isArray(game.bestAt)) {
-        bestAtList = game.bestAt;
-    }
+    // Best and recommended player counts, with the overrides of an owned game.
     const ownedEntry = gdCachedCollection.find(g => String(g.objectId) === String(objectId));
-    bestAtList = mergeBestAt(bestAtList, ownedEntry?.addBestAt);
-    // A count that is best is also recommended, overrides included.
-    const recommendedAtList = mergeBestAt(gdCachedBestAt?.[objectId]?.recommendedAt, bestAtList);
+    const { bestAt: bestAtList, recommendedAt: recommendedAtList } =
+        playerCounts(gdCachedBestAt?.[objectId] || { bestAt: game.bestAt, recommendedAt: game.recommendedAt }, ownedEntry);
 
     // Designers text
     const designersText = designersList.length > 0 ? designersList.join(', ') : '';

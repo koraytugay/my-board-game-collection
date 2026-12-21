@@ -22,11 +22,8 @@ async function fetchCollection() {
             ...game,
             lastPlayed: lastPlayDates[game.objectId] || '',
             designers: designersRes[game.objectId]?.designers || [],
-            bestAt: mergeBestAt(bestAtRes[game.objectId]?.bestAt, game.addBestAt)
-        })).map(game => ({
-            ...game,
-            // A game best at a count is also recommended at it, overrides included.
-            recommendedAt: mergeBestAt(bestAtRes[game.objectId]?.recommendedAt, game.bestAt)
+            // The game already carries its game-overrides.json fields (addBestAt).
+            ...playerCounts(bestAtRes[game.objectId], game)
         }));
         
         populateDesignerFilter();
@@ -130,64 +127,23 @@ function sortGames(criteria) {
 }
 
 function applyFilters() {
-    const searchTerm = document.getElementById('search-input').value.toLowerCase();
-    const playerCount = document.getElementById('player-count').value;
-    const bestAtFilter = document.getElementById('best-at-filter');
-    const bestAtVal = bestAtFilter ? bestAtFilter.value : 'all';
-    const recommendedAtVal = document.getElementById('recommended-at-filter').value;
-    const playTime = document.getElementById('play-time').value;
-    const ratingFilter = document.getElementById('rating-filter').value;
-    const designerFilter = document.getElementById('designer-filter');
-    const designerVal = designerFilter ? designerFilter.value : 'all';
+    const value = id => document.getElementById(id).value;
+    const searchTerm = value('search-input').toLowerCase();
+    const designer = value('designer-filter').toLowerCase();
     const unplayedOnly = document.getElementById('unplayed-only').checked;
+    const gameFilters = {
+        players: value('player-count'),
+        bestAt: value('best-at-filter'),
+        recommendedAt: value('recommended-at-filter'),
+        playTime: value('play-time'),
+        rating: value('rating-filter')
+    };
 
-    filteredGames = allGames.filter(game => {
-        const matchesSearch = game.name.toLowerCase().includes(searchTerm);
-        
-        let matchesPlayers = true;
-        if (playerCount !== 'all') {
-            if (playerCount === '1-only') {
-                matchesPlayers = game.minPlayers === 1 && game.maxPlayers === 1;
-            } else if (playerCount === '2-only') {
-                matchesPlayers = game.minPlayers === 2 && game.maxPlayers === 2;
-            } else if (playerCount === '5') {
-                matchesPlayers = game.maxPlayers >= 5;
-            } else {
-                const count = parseInt(playerCount);
-                matchesPlayers = count >= game.minPlayers && count <= game.maxPlayers;
-            }
-        }
-
-        let matchesBestAt = true;
-        if (bestAtVal !== 'all') {
-            const bestAtList = game.bestAt || [];
-            matchesBestAt = bestAtList.includes(bestAtVal);
-        }
-
-        const matchesRecommendedAt = recommendedAtVal === 'all' || game.recommendedAt.includes(recommendedAtVal);
-
-        let matchesTime = true;
-        if (playTime !== 'all') {
-            const [min, max] = playTime.split('-').map(Number);
-            matchesTime = game.playingTime >= min && game.playingTime <= max;
-        }
-
-        let matchesRating = true;
-        if (ratingFilter !== 'all') {
-            const minRating = parseFloat(ratingFilter);
-            matchesRating = game.rating >= minRating;
-        }
-
-        let matchesDesigner = true;
-        if (designerVal !== 'all') {
-            const designers = game.designers || [];
-            matchesDesigner = designers.some(d => d.toLowerCase() === designerVal.toLowerCase());
-        }
-
-        const matchesUnplayed = !unplayedOnly || game.numPlays === 0;
-
-        return matchesSearch && matchesPlayers && matchesBestAt && matchesRecommendedAt && matchesTime && matchesRating && matchesDesigner && matchesUnplayed;
-    });
+    filteredGames = allGames.filter(game =>
+        game.name.toLowerCase().includes(searchTerm) &&
+        matchesGameFilters(game, gameFilters) &&
+        (designer === 'all' || game.designers.some(d => d.toLowerCase() === designer)) &&
+        (!unplayedOnly || game.numPlays === 0));
 
     renderGames();
 }
