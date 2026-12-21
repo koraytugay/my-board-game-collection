@@ -112,24 +112,32 @@ function getAllTargetGames() {
     return Array.from(gameMap.values());
 }
 
-function parseBestAt(res) {
-    const up = res?.item?.polls?.userplayers;
-    const bestAt = [];
-    if (up?.best && Array.isArray(up.best)) {
-        for (const range of up.best) {
+// Player counts from one list of the BGG player-count poll ("best" or "recommended"), as labels.
+function parsePlayerCounts(ranges) {
+    const counts = [];
+    if (Array.isArray(ranges)) {
+        for (const range of ranges) {
             const min = parseInt(range.min, 10);
             const max = parseInt(range.max, 10);
             if (!isNaN(min) && !isNaN(max)) {
                 for (let count = min; count <= max; count++) {
                     const label = count === 1 ? 'Solo' : String(count);
-                    if (!bestAt.includes(label)) {
-                        bestAt.push(label);
+                    if (!counts.includes(label)) {
+                        counts.push(label);
                     }
                 }
             }
         }
     }
-    return bestAt;
+    return counts;
+}
+
+function parsePlayerPoll(res) {
+    const up = res?.item?.polls?.userplayers;
+    return {
+        bestAt: parsePlayerCounts(up?.best),
+        recommendedAt: parsePlayerCounts(up?.recommended)
+    };
 }
 
 async function fetchBestAt() {
@@ -161,7 +169,10 @@ async function fetchBestAt() {
         }
     }
 
-    const missingGames = allGames.filter(g => !cache[g.objectId] || !Array.isArray(cache[g.objectId].bestAt));
+    // Entries saved before recommendedAt was added are fetched again once.
+    const missingGames = allGames.filter(g => !cache[g.objectId]
+        || !Array.isArray(cache[g.objectId].bestAt)
+        || !Array.isArray(cache[g.objectId].recommendedAt));
 
     console.log(`Total target games: ${allGames.length}. Missing from best-at cache: ${missingGames.length}.`);
 
@@ -176,16 +187,17 @@ async function fetchBestAt() {
 
         const res = await fetchJson(`https://api.geekdo.com/api/dynamicinfo?objectid=${game.objectId}&objecttype=thing`);
         if (res && res.item) {
-            const bestAt = parseBestAt(res);
+            const { bestAt, recommendedAt } = parsePlayerPoll(res);
 
             cache[game.objectId] = {
                 name: game.name,
                 bestAt,
+                recommendedAt,
                 lastUpdated: new Date().toISOString()
             };
             fetchedCount++;
             if ((i + 1) % 10 === 0 || i === missingGames.length - 1 || bestAt.length > 0) {
-                console.log(`[${i + 1}/${missingGames.length}] "${game.name}": Best at ${bestAt.length > 0 ? bestAt.join(', ') : 'None'}`);
+                console.log(`[${i + 1}/${missingGames.length}] "${game.name}": Best at ${bestAt.length > 0 ? bestAt.join(', ') : 'None'}, recommended at ${recommendedAt.length > 0 ? recommendedAt.join(', ') : 'None'}`);
             }
         } else {
             console.warn(`  -> Failed to fetch Best At info for "${game.name}" (ID: ${game.objectId}). Will retry on next run.`);

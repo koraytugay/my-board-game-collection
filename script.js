@@ -21,6 +21,10 @@ async function fetchCollection() {
             lastPlayed: lastPlayDates[game.objectId] || '',
             designers: designersRes[game.objectId]?.designers || [],
             bestAt: mergeBestAt(bestAtRes[game.objectId]?.bestAt, game.addBestAt)
+        })).map(game => ({
+            ...game,
+            // A game best at a count is also recommended at it, overrides included.
+            recommendedAt: mergeBestAt(bestAtRes[game.objectId]?.recommendedAt, game.bestAt)
         }));
         
         populateDesignerFilter();
@@ -129,6 +133,7 @@ function applyFilters() {
     const playerCount = document.getElementById('player-count').value;
     const bestAtFilter = document.getElementById('best-at-filter');
     const bestAtVal = bestAtFilter ? bestAtFilter.value : 'all';
+    const recommendedAtVal = document.getElementById('recommended-at-filter').value;
     const playTime = document.getElementById('play-time').value;
     const ratingFilter = document.getElementById('rating-filter').value;
     const designerFilter = document.getElementById('designer-filter');
@@ -158,6 +163,8 @@ function applyFilters() {
             matchesBestAt = bestAtList.includes(bestAtVal);
         }
 
+        const matchesRecommendedAt = recommendedAtVal === 'all' || game.recommendedAt.includes(recommendedAtVal);
+
         let matchesTime = true;
         if (playTime !== 'all') {
             const [min, max] = playTime.split('-').map(Number);
@@ -178,7 +185,7 @@ function applyFilters() {
 
         const matchesUnplayed = !unplayedOnly || game.numPlays === 0;
 
-        return matchesSearch && matchesPlayers && matchesBestAt && matchesTime && matchesRating && matchesDesigner && matchesUnplayed;
+        return matchesSearch && matchesPlayers && matchesBestAt && matchesRecommendedAt && matchesTime && matchesRating && matchesDesigner && matchesUnplayed;
     });
 
     renderGames();
